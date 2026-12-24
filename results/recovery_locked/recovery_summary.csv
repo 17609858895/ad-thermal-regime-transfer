@@ -1,0 +1,10 @@
+,0
+n_unreported,26
+n_checked,15
+point_config,C3_extra
+SEL_variant,MIX2-H
+gate_correct,12
+set_meso_only_MIX2H,2
+set_includes_meso_MIX2H,13
+mean_width_MIX2H,24.10576923076923
+mean_width_INT,24.384615384615383

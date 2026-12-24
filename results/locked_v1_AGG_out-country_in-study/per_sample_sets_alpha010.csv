@@ -1,0 +1,2593 @@
+study,unit,variant,sample,covered,size,nseg,set_str
+Delforno_2020,Brazil,INT,Delforno_2020_CSTR_1,True,24.25,1,24.0-48.0
+Delforno_2020,Brazil,INT,Delforno_2020_CSTR_2,True,24.25,1,24.2-48.2
+Delforno_2020,Brazil,INT,Delforno_2020_CSTR_3,True,24.25,1,23.8-47.8
+Delforno_2020,Brazil,INT-H,Delforno_2020_CSTR_1,True,16.75,1,27.8-44.2
+Delforno_2020,Brazil,INT-H,Delforno_2020_CSTR_2,True,15.5,1,28.5-43.8
+Delforno_2020,Brazil,INT-H,Delforno_2020_CSTR_3,True,22.75,1,24.5-47.0
+Delforno_2020,Brazil,MIX2,Delforno_2020_CSTR_1,True,27.0,1,23.0-49.8
+Delforno_2020,Brazil,MIX2,Delforno_2020_CSTR_2,True,26.75,1,23.0-49.5
+Delforno_2020,Brazil,MIX2,Delforno_2020_CSTR_3,True,27.0,1,24.2-51.0
+Delforno_2020,Brazil,MIX2-H,Delforno_2020_CSTR_1,True,27.5,1,22.8-50.0
+Delforno_2020,Brazil,MIX2-H,Delforno_2020_CSTR_2,True,17.75,1,27.5-45.0
+Delforno_2020,Brazil,MIX2-H,Delforno_2020_CSTR_3,True,28.5,1,23.5-51.8
+Delforno_2020,Brazil,MIX3,Delforno_2020_CSTR_1,True,16.0,1,29.2-45.0
+Delforno_2020,Brazil,MIX3,Delforno_2020_CSTR_2,True,16.0,1,29.5-45.2
+Delforno_2020,Brazil,MIX3,Delforno_2020_CSTR_3,True,16.0,1,29.8-45.5
+Delforno_2020,Brazil,MIX3-H,Delforno_2020_CSTR_1,True,19.75,1,27.5-47.0
+Delforno_2020,Brazil,MIX3-H,Delforno_2020_CSTR_2,True,15.0,1,30.0-44.8
+Delforno_2020,Brazil,MIX3-H,Delforno_2020_CSTR_3,True,16.5,1,29.5-45.8
+Delforno_2020,Brazil,INT-rnd,Delforno_2020_CSTR_1,True,16.25,1,28.0-44.0
+Delforno_2020,Brazil,INT-rnd,Delforno_2020_CSTR_2,True,16.5,1,28.0-44.2
+Delforno_2020,Brazil,INT-rnd,Delforno_2020_CSTR_3,True,16.5,1,27.5-43.8
+Delforno_2020,Brazil,MIX2-rnd,Delforno_2020_CSTR_1,True,17.5,1,27.8-45.0
+Delforno_2020,Brazil,MIX2-rnd,Delforno_2020_CSTR_2,True,17.75,1,27.5-45.0
+Delforno_2020,Brazil,MIX2-rnd,Delforno_2020_CSTR_3,True,17.5,1,29.0-46.2
+Delforno_2020,Brazil,SEL,Delforno_2020_CSTR_1,True,27.5,1,22.8-50.0
+Delforno_2020,Brazil,SEL,Delforno_2020_CSTR_2,True,17.75,1,27.5-45.0
+Delforno_2020,Brazil,SEL,Delforno_2020_CSTR_3,True,28.5,1,23.5-51.8
+Ziels_2018,Canada,INT,Ziels_2018_Batch_1,True,25.5,1,26.0-51.2
+Ziels_2018,Canada,INT,Ziels_2018_Batch_2,True,25.5,1,26.5-51.8
+Ziels_2018,Canada,INT,Ziels_2018_Batch_3,True,25.5,1,23.5-48.8
+Ziels_2018,Canada,INT,Ziels_2018_Batch_4,True,25.5,1,24.5-49.8
+Ziels_2018,Canada,INT,Ziels_2018_Batch_5,True,25.5,1,22.2-47.5
+Ziels_2018,Canada,INT,Ziels_2018_Batch_6,True,25.75,1,24.2-49.8
+Kanger_2020,Canada,INT,Kanger_2020_CSTR_1,True,25.5,1,23.2-48.5
+Kanger_2020,Canada,INT,Kanger_2020_CSTR_2,True,25.5,1,24.5-49.8
+Kanger_2020,Canada,INT,Kanger_2020_CSTR_3,True,25.5,1,25.0-50.2
+Kanger_2020,Canada,INT,Kanger_2020_CSTR_4,True,25.5,1,21.8-47.0
+Kanger_2020,Canada,INT,Kanger_2020_CSTR_5,True,25.5,1,22.8-48.0
+Kanger_2020,Canada,INT,Kanger_2020_CSTR_6,True,25.75,1,24.2-49.8
+Kanger_2020,Canada,INT,Kanger_2020_CSTR_7,True,25.75,1,24.2-49.8
+Ziels_2018,Canada,INT-H,Ziels_2018_Batch_1,True,28.75,1,24.5-53.0
+Ziels_2018,Canada,INT-H,Ziels_2018_Batch_2,True,23.5,1,27.5-50.8
+Ziels_2018,Canada,INT-H,Ziels_2018_Batch_3,True,34.0,1,19.2-53.0
+Ziels_2018,Canada,INT-H,Ziels_2018_Batch_4,True,31.5,1,21.5-52.8
+Ziels_2018,Canada,INT-H,Ziels_2018_Batch_5,True,29.75,1,20.2-49.8
+Ziels_2018,Canada,INT-H,Ziels_2018_Batch_6,True,17.25,1,28.5-45.5
+Kanger_2020,Canada,INT-H,Kanger_2020_CSTR_1,True,70.25,1,0.0-70.0
+Kanger_2020,Canada,INT-H,Kanger_2020_CSTR_2,True,70.25,1,0.0-70.0
+Kanger_2020,Canada,INT-H,Kanger_2020_CSTR_3,True,17.75,1,28.8-46.2
+Kanger_2020,Canada,INT-H,Kanger_2020_CSTR_4,True,18.5,1,25.2-43.5
+Kanger_2020,Canada,INT-H,Kanger_2020_CSTR_5,True,13.0,1,29.0-41.8
+Kanger_2020,Canada,INT-H,Kanger_2020_CSTR_6,True,69.25,1,1.0-70.0
+Kanger_2020,Canada,INT-H,Kanger_2020_CSTR_7,True,70.25,1,0.0-70.0
+Ziels_2018,Canada,MIX2,Ziels_2018_Batch_1,True,31.25,1,20.8-51.8
+Ziels_2018,Canada,MIX2,Ziels_2018_Batch_2,True,31.0,1,17.5-48.2
+Ziels_2018,Canada,MIX2,Ziels_2018_Batch_3,True,31.0,1,21.0-51.8
+Ziels_2018,Canada,MIX2,Ziels_2018_Batch_4,True,31.0,1,19.2-50.0
+Ziels_2018,Canada,MIX2,Ziels_2018_Batch_5,True,31.0,1,20.0-50.8
+Ziels_2018,Canada,MIX2,Ziels_2018_Batch_6,True,31.0,1,19.8-50.5
+Kanger_2020,Canada,MIX2,Kanger_2020_CSTR_1,True,31.0,1,15.8-46.5
+Kanger_2020,Canada,MIX2,Kanger_2020_CSTR_2,True,31.0,1,14.5-45.2
+Kanger_2020,Canada,MIX2,Kanger_2020_CSTR_3,True,31.0,1,16.5-47.2
+Kanger_2020,Canada,MIX2,Kanger_2020_CSTR_4,True,31.0,1,12.8-43.5
+Kanger_2020,Canada,MIX2,Kanger_2020_CSTR_5,True,31.0,1,18.0-48.8
+Kanger_2020,Canada,MIX2,Kanger_2020_CSTR_6,True,31.0,1,14.5-45.2
+Kanger_2020,Canada,MIX2,Kanger_2020_CSTR_7,True,31.0,1,13.0-43.8
+Ziels_2018,Canada,MIX2-H,Ziels_2018_Batch_1,True,31.75,1,20.5-52.0
+Ziels_2018,Canada,MIX2-H,Ziels_2018_Batch_2,True,29.25,1,18.5-47.5
+Ziels_2018,Canada,MIX2-H,Ziels_2018_Batch_3,True,25.5,1,23.8-49.0
+Ziels_2018,Canada,MIX2-H,Ziels_2018_Batch_4,True,25.5,1,22.0-47.2
+Ziels_2018,Canada,MIX2-H,Ziels_2018_Batch_5,True,21.5,1,24.8-46.0
+Ziels_2018,Canada,MIX2-H,Ziels_2018_Batch_6,True,20.0,1,25.2-45.0
+Kanger_2020,Canada,MIX2-H,Kanger_2020_CSTR_1,True,22.5,1,20.0-42.2
+Kanger_2020,Canada,MIX2-H,Kanger_2020_CSTR_2,True,24.75,1,17.5-42.0
+Kanger_2020,Canada,MIX2-H,Kanger_2020_CSTR_3,True,28.25,1,17.8-45.8
+Kanger_2020,Canada,MIX2-H,Kanger_2020_CSTR_4,True,27.25,1,14.5-41.5
+Kanger_2020,Canada,MIX2-H,Kanger_2020_CSTR_5,True,20.5,1,23.2-43.5
+Kanger_2020,Canada,MIX2-H,Kanger_2020_CSTR_6,True,20.0,1,20.0-39.8
+Kanger_2020,Canada,MIX2-H,Kanger_2020_CSTR_7,True,26.0,1,15.5-41.2
+Ziels_2018,Canada,MIX3,Ziels_2018_Batch_1,True,36.25,2,14.0-44.2; 51.2-56.8
+Ziels_2018,Canada,MIX3,Ziels_2018_Batch_2,True,36.5,2,14.0-44.5; 51.2-56.8
+Ziels_2018,Canada,MIX3,Ziels_2018_Batch_3,True,31.0,2,17.5-44.5; 52.2-55.8
+Ziels_2018,Canada,MIX3,Ziels_2018_Batch_4,True,33.0,2,16.0-44.5; 52.0-56.0
+Ziels_2018,Canada,MIX3,Ziels_2018_Batch_5,True,40.75,2,9.5-46.0; 52.0-55.8
+Ziels_2018,Canada,MIX3,Ziels_2018_Batch_6,True,20.0,2,27.8-46.0; 53.2-54.5
+Kanger_2020,Canada,MIX3,Kanger_2020_CSTR_1,True,24.75,2,25.2-43.2; 50.5-56.8
+Kanger_2020,Canada,MIX3,Kanger_2020_CSTR_2,True,24.5,2,25.0-43.0; 50.8-56.8
+Kanger_2020,Canada,MIX3,Kanger_2020_CSTR_3,True,18.0,1,26.8-44.5
+Kanger_2020,Canada,MIX3,Kanger_2020_CSTR_4,True,31.0,1,13.5-44.2
+Kanger_2020,Canada,MIX3,Kanger_2020_CSTR_5,True,17.75,1,27.2-44.8
+Kanger_2020,Canada,MIX3,Kanger_2020_CSTR_6,True,24.0,2,25.2-43.2; 51.2-56.8
+Kanger_2020,Canada,MIX3,Kanger_2020_CSTR_7,True,39.5,3,9.2-23.2; 24.8-43.2; 50.0-56.2
+Ziels_2018,Canada,MIX3-H,Ziels_2018_Batch_1,True,36.0,2,13.8-43.2; 51.0-57.0
+Ziels_2018,Canada,MIX3-H,Ziels_2018_Batch_2,True,33.5,2,15.5-41.8; 50.5-57.2
+Ziels_2018,Canada,MIX3-H,Ziels_2018_Batch_3,True,29.25,2,17.5-42.2; 52.0-56.0
+Ziels_2018,Canada,MIX3-H,Ziels_2018_Batch_4,True,30.25,2,16.8-41.5; 51.5-56.5
+Ziels_2018,Canada,MIX3-H,Ziels_2018_Batch_5,True,42.75,2,9.0-47.0; 51.8-56.0
+Ziels_2018,Canada,MIX3-H,Ziels_2018_Batch_6,True,31.5,1,18.5-49.8
+Kanger_2020,Canada,MIX3-H,Kanger_2020_CSTR_1,True,40.25,1,16.8-56.8
+Kanger_2020,Canada,MIX3-H,Kanger_2020_CSTR_2,True,40.75,1,16.0-56.5
+Kanger_2020,Canada,MIX3-H,Kanger_2020_CSTR_3,True,27.5,1,21.8-49.0
+Kanger_2020,Canada,MIX3-H,Kanger_2020_CSTR_4,True,38.0,1,13.8-51.5
+Kanger_2020,Canada,MIX3-H,Kanger_2020_CSTR_5,True,28.75,1,21.8-50.2
+Kanger_2020,Canada,MIX3-H,Kanger_2020_CSTR_6,True,35.5,2,19.0-48.5; 51.2-56.8
+Kanger_2020,Canada,MIX3-H,Kanger_2020_CSTR_7,True,45.75,2,9.0-48.5; 50.2-56.0
+Ziels_2018,Canada,INT-rnd,Ziels_2018_Batch_1,True,17.5,1,30.0-47.2
+Ziels_2018,Canada,INT-rnd,Ziels_2018_Batch_2,True,17.5,1,30.5-47.8
+Ziels_2018,Canada,INT-rnd,Ziels_2018_Batch_3,True,17.5,1,27.5-44.8
+Ziels_2018,Canada,INT-rnd,Ziels_2018_Batch_4,True,17.5,1,28.5-45.8
+Ziels_2018,Canada,INT-rnd,Ziels_2018_Batch_5,True,17.75,1,26.2-43.8
+Ziels_2018,Canada,INT-rnd,Ziels_2018_Batch_6,True,17.75,1,28.2-45.8
+Kanger_2020,Canada,INT-rnd,Kanger_2020_CSTR_1,True,17.5,1,27.2-44.5
+Kanger_2020,Canada,INT-rnd,Kanger_2020_CSTR_2,True,17.75,1,28.5-46.0
+Kanger_2020,Canada,INT-rnd,Kanger_2020_CSTR_3,True,17.75,1,28.8-46.2
+Kanger_2020,Canada,INT-rnd,Kanger_2020_CSTR_4,True,17.5,1,25.8-43.0
+Kanger_2020,Canada,INT-rnd,Kanger_2020_CSTR_5,True,17.5,1,26.8-44.0
+Kanger_2020,Canada,INT-rnd,Kanger_2020_CSTR_6,True,17.75,1,28.2-45.8
+Kanger_2020,Canada,INT-rnd,Kanger_2020_CSTR_7,True,17.75,1,28.2-45.8
+Ziels_2018,Canada,MIX2-rnd,Ziels_2018_Batch_1,True,17.5,1,27.5-44.8
+Ziels_2018,Canada,MIX2-rnd,Ziels_2018_Batch_2,True,17.5,1,24.2-41.5
+Ziels_2018,Canada,MIX2-rnd,Ziels_2018_Batch_3,True,17.75,1,27.8-45.2
+Ziels_2018,Canada,MIX2-rnd,Ziels_2018_Batch_4,True,17.5,1,26.0-43.2
+Ziels_2018,Canada,MIX2-rnd,Ziels_2018_Batch_5,True,17.5,1,26.8-44.0
+Ziels_2018,Canada,MIX2-rnd,Ziels_2018_Batch_6,True,17.5,1,26.5-43.8
+Kanger_2020,Canada,MIX2-rnd,Kanger_2020_CSTR_1,True,17.5,1,22.5-39.8
+Kanger_2020,Canada,MIX2-rnd,Kanger_2020_CSTR_2,True,17.75,1,21.0-38.5
+Kanger_2020,Canada,MIX2-rnd,Kanger_2020_CSTR_3,True,17.75,1,23.0-40.5
+Kanger_2020,Canada,MIX2-rnd,Kanger_2020_CSTR_4,False,17.75,1,19.2-36.8
+Kanger_2020,Canada,MIX2-rnd,Kanger_2020_CSTR_5,True,17.75,1,24.8-42.2
+Kanger_2020,Canada,MIX2-rnd,Kanger_2020_CSTR_6,True,17.5,1,21.2-38.5
+Kanger_2020,Canada,MIX2-rnd,Kanger_2020_CSTR_7,False,17.5,1,19.8-37.0
+Ziels_2018,Canada,SEL,Ziels_2018_Batch_1,True,31.75,1,20.5-52.0
+Ziels_2018,Canada,SEL,Ziels_2018_Batch_2,True,29.25,1,18.5-47.5
+Ziels_2018,Canada,SEL,Ziels_2018_Batch_3,True,25.5,1,23.8-49.0
+Ziels_2018,Canada,SEL,Ziels_2018_Batch_4,True,25.5,1,22.0-47.2
+Ziels_2018,Canada,SEL,Ziels_2018_Batch_5,True,21.5,1,24.8-46.0
+Ziels_2018,Canada,SEL,Ziels_2018_Batch_6,True,20.0,1,25.2-45.0
+Kanger_2020,Canada,SEL,Kanger_2020_CSTR_1,True,22.5,1,20.0-42.2
+Kanger_2020,Canada,SEL,Kanger_2020_CSTR_2,True,24.75,1,17.5-42.0
+Kanger_2020,Canada,SEL,Kanger_2020_CSTR_3,True,28.25,1,17.8-45.8
+Kanger_2020,Canada,SEL,Kanger_2020_CSTR_4,True,27.25,1,14.5-41.5
+Kanger_2020,Canada,SEL,Kanger_2020_CSTR_5,True,20.5,1,23.2-43.5
+Kanger_2020,Canada,SEL,Kanger_2020_CSTR_6,True,20.0,1,20.0-39.8
+Kanger_2020,Canada,SEL,Kanger_2020_CSTR_7,True,26.0,1,15.5-41.2
+Jing_2017,China,INT,Jing_2017_CSTR_1,True,20.5,1,25.0-45.2
+Jing_2017,China,INT,Jing_2017_CSTR_2,True,20.75,1,25.5-46.0
+Li_2020,China,INT,Li_2020_BGP_1,True,20.75,1,24.0-44.5
+Li_2020,China,INT,Li_2020_BGP_2,True,20.75,1,25.2-45.8
+Li_2020,China,INT,Li_2020_BGP_3,True,20.75,1,24.8-45.2
+Li_2020,China,INT,Li_2020_BGP_4,True,20.75,1,26.5-47.0
+Chen_2020,China,INT,Chen_2020_Batch_1,True,20.75,1,22.8-43.2
+Chen_2020,China,INT,Chen_2020_Batch_2,True,20.75,1,23.2-43.8
+Chen_2020,China,INT,Chen_2020_Batch_3,True,20.75,1,23.0-43.5
+Zhang_2020,China,INT,Zhang_2020_Batch_1,True,20.5,1,22.8-43.0
+Zhang_2020,China,INT,Zhang_2020_Batch_2,True,20.75,1,23.8-44.2
+Zhang_2020,China,INT,Zhang_2020_Batch_3,True,20.5,1,24.2-44.5
+Zhang_2020,China,INT,Zhang_2020_Batch_4,True,20.5,1,24.5-44.8
+Zhang_2020,China,INT,Zhang_2020_Batch_5,True,20.75,1,25.8-46.2
+Zhang_2020,China,INT,Zhang_2020_Batch_6,True,20.75,1,22.0-42.5
+Zhang_2020,China,INT,Zhang_2020_Batch_7,True,20.5,1,25.5-45.8
+Zhang_2020,China,INT,Zhang_2020_Batch_8,True,20.75,1,24.0-44.5
+Zhang_2020,China,INT,Zhang_2020_Batch_9,True,20.75,1,23.5-44.0
+Zhang_2020,China,INT,Zhang_2020_Batch_10,True,20.75,1,23.2-43.8
+Zhang_2020,China,INT,Zhang_2020_Batch_11,True,20.75,1,23.5-44.0
+Zhang_2020,China,INT,Zhang_2020_Batch_12,True,20.75,1,24.8-45.2
+Zhang_2020,China,INT,Zhang_2020_CSTR_1,True,20.75,1,25.0-45.5
+Zhang_2020,China,INT,Zhang_2020_CSTR_2,True,20.75,1,25.2-45.8
+Zhang_2020,China,INT,Zhang_2020_CSTR_3,False,20.75,1,23.5-44.0
+Zhang_2020,China,INT,Zhang_2020_CSTR_4,False,20.75,1,23.5-44.0
+Chen_2020,China,INT,Chen_2020_CSTR_1,True,20.75,1,31.8-52.2
+Jia_2018,China,INT,Jia_2018_Batch_1,True,20.5,1,31.0-51.2
+Jia_2018,China,INT,Jia_2018_Batch_2,False,20.75,1,38.8-59.2
+Jia_2018,China,INT,Jia_2018_Batch_3,True,20.75,1,32.0-52.5
+Jia_2018,China,INT,Jia_2018_Batch_4,True,20.75,1,29.8-50.2
+Jia_2018,China,INT,Jia_2018_Batch_5,False,20.75,1,37.2-57.8
+Jia_2018,China,INT,Jia_2018_Batch_6,True,20.5,1,33.8-54.0
+Jia_2018,China,INT,Jia_2018_Batch_7,True,20.75,1,34.0-54.5
+Jia_2018,China,INT,Jia_2018_Batch_8,False,20.5,1,35.8-56.0
+Jia_2018,China,INT,Jia_2018_Batch_9,False,20.5,1,39.5-59.8
+Jia_2018,China,INT,Jia_2018_Batch_10,False,20.5,1,35.5-55.8
+Jia_2018,China,INT,Jia_2018_Batch_11,False,20.75,1,35.8-56.2
+Jia_2018,China,INT,Jia_2018_Batch_12,True,20.5,1,38.5-58.8
+Jia_2018,China,INT,Jia_2018_Batch_13,True,20.5,1,37.8-58.0
+Jia_2018,China,INT,Jia_2018_Batch_14,False,20.75,1,37.8-58.2
+Jia_2018,China,INT,Jia_2018_Batch_15,True,20.75,1,30.5-51.0
+Jia_2018,China,INT,Jia_2018_Batch_16,False,20.5,1,41.8-62.0
+Ma_2021,China,INT,Ma_2021_BGP_1,True,20.75,1,24.2-44.8
+Ma_2021,China,INT,Ma_2021_BGP_2,True,20.5,1,24.5-44.8
+Ma_2021,China,INT,Ma_2021_BGP_3,True,20.75,1,27.2-47.8
+Ma_2021,China,INT,Ma_2021_BGP_4,True,20.5,1,27.5-47.8
+Ma_2021,China,INT,Ma_2021_BGP_5,True,20.5,1,26.5-46.8
+Ma_2021,China,INT,Ma_2021_BGP_6,False,20.75,1,24.5-45.0
+Ma_2021,China,INT,Ma_2021_BGP_7,False,20.75,1,25.2-45.8
+Ma_2021,China,INT,Ma_2021_BGP_8,True,20.5,1,28.0-48.2
+Ma_2021,China,INT,Ma_2021_BGP_9,False,20.75,1,28.5-49.0
+Ma_2021,China,INT,Ma_2021_BGP_10,True,20.75,1,23.2-43.8
+Ma_2021,China,INT,Ma_2021_BGP_11,False,20.75,1,23.2-43.8
+Ma_2021,China,INT,Ma_2021_BGP_12,True,20.75,1,26.0-46.5
+Ma_2021,China,INT,Ma_2021_BGP_13,True,20.5,1,26.2-46.5
+Ma_2021,China,INT,Ma_2021_BGP_14,True,20.75,1,25.8-46.2
+Ma_2021,China,INT,Ma_2021_BGP_15,True,20.5,1,25.8-46.0
+Ma_2021,China,INT,Ma_2021_BGP_16,True,20.75,1,29.5-50.0
+Ma_2021,China,INT,Ma_2021_BGP_17,False,20.5,1,29.2-49.5
+Ma_2021,China,INT,Ma_2021_BGP_18,True,20.75,1,27.2-47.8
+Ma_2021,China,INT,Ma_2021_BGP_19,True,20.75,1,25.0-45.5
+Ma_2021,China,INT,Ma_2021_BGP_20,True,20.5,1,24.0-44.2
+Ma_2021,China,INT,Ma_2021_BGP_21,True,20.75,1,22.8-43.2
+Ma_2021,China,INT,Ma_2021_BGP_22,True,20.5,1,23.5-43.8
+Ma_2021,China,INT,Ma_2021_BGP_23,True,20.75,1,24.0-44.5
+Ma_2021,China,INT,Ma_2021_BGP_24,False,20.75,1,23.5-44.0
+Ma_2021,China,INT,Ma_2021_BGP_25,True,20.75,1,28.8-49.2
+Ma_2021,China,INT,Ma_2021_BGP_26,True,20.75,1,25.8-46.2
+Ma_2021,China,INT,Ma_2021_BGP_27,False,20.5,1,23.8-44.0
+Ma_2021,China,INT,Ma_2021_BGP_28,False,20.75,1,23.8-44.2
+Ma_2021,China,INT,Ma_2021_BGP_29,False,20.5,1,25.0-45.2
+Ma_2021,China,INT,Ma_2021_BGP_30,False,20.75,1,23.5-44.0
+Ma_2021,China,INT,Ma_2021_BGP_31,False,20.75,1,24.0-44.5
+Ma_2021,China,INT,Ma_2021_BGP_32,True,20.75,1,24.5-45.0
+Ma_2021,China,INT,Ma_2021_BGP_33,False,20.75,1,26.8-47.2
+Ma_2021,China,INT,Ma_2021_BGP_34,False,20.5,1,24.2-44.5
+Ma_2021,China,INT,Ma_2021_BGP_35,False,20.5,1,24.0-44.2
+Ma_2021,China,INT,Ma_2021_BGP_36,False,20.5,1,23.0-43.2
+Ma_2021,China,INT,Ma_2021_BGP_37,True,20.5,1,27.2-47.5
+Ma_2021,China,INT,Ma_2021_BGP_38,True,20.75,1,26.0-46.5
+Ma_2021,China,INT,Ma_2021_BGP_39,False,20.75,1,24.0-44.5
+Ma_2021,China,INT,Ma_2021_BGP_40,True,20.5,1,25.2-45.5
+Ma_2021,China,INT,Ma_2021_BGP_41,True,20.75,1,23.5-44.0
+Ma_2021,China,INT,Ma_2021_BGP_42,True,20.5,1,23.8-44.0
+Ma_2021,China,INT,Ma_2021_BGP_43,True,20.75,1,27.8-48.2
+Ma_2021,China,INT,Ma_2021_BGP_44,False,20.5,1,25.8-46.0
+Ma_2021,China,INT,Ma_2021_BGP_45,True,20.5,1,22.2-42.5
+Ma_2021,China,INT,Ma_2021_BGP_46,True,20.75,1,24.2-44.8
+Ma_2021,China,INT,Ma_2021_BGP_47,True,20.5,1,23.2-43.5
+Ma_2021,China,INT,Ma_2021_BGP_48,False,20.75,1,23.8-44.2
+Ma_2021,China,INT,Ma_2021_BGP_49,False,20.75,1,25.2-45.8
+Ma_2021,China,INT,Ma_2021_BGP_50,True,20.5,1,25.2-45.5
+Ma_2021,China,INT,Ma_2021_BGP_51,True,20.75,1,27.5-48.0
+Ma_2021,China,INT,Ma_2021_BGP_52,True,20.75,1,29.5-50.0
+Ma_2021,China,INT,Ma_2021_BGP_53,True,20.75,1,26.0-46.5
+Ma_2021,China,INT,Ma_2021_BGP_54,False,20.75,1,26.2-46.8
+Ma_2021,China,INT,Ma_2021_BGP_55,True,20.75,1,23.0-43.5
+Ma_2021,China,INT,Ma_2021_BGP_56,True,20.75,1,23.8-44.2
+Ma_2021,China,INT,Ma_2021_BGP_57,False,20.75,1,22.5-43.0
+Ma_2021,China,INT,Ma_2021_BGP_58,False,20.75,1,23.5-44.0
+Ma_2021,China,INT,Ma_2021_BGP_59,True,20.5,1,30.0-50.2
+Shi_2021,China,INT,Shi_2021_Batch_1,True,20.75,1,25.5-46.0
+Shi_2021,China,INT,Shi_2021_Batch_2,True,20.75,1,23.2-43.8
+Shi_2021,China,INT,Shi_2021_Batch_3,True,20.5,1,23.2-43.5
+Shi_2021,China,INT,Shi_2021_Batch_4,True,20.75,1,24.0-44.5
+Shi_2021,China,INT,Shi_2021_Batch_5,True,20.5,1,23.2-43.5
+Shi_2021,China,INT,Shi_2021_Batch_6,True,20.75,1,24.0-44.5
+Shi_2021,China,INT,Shi_2021_Batch_7,True,20.75,1,23.0-43.5
+Jing_2017,China,INT,Jing_2017_Batch_1,True,20.75,1,22.8-43.2
+Jing_2017,China,INT,Jing_2017_Batch_2,True,20.75,1,29.5-50.0
+Jing_2017,China,INT-H,Jing_2017_CSTR_1,True,31.0,1,19.8-50.5
+Jing_2017,China,INT-H,Jing_2017_CSTR_2,True,36.75,1,17.5-54.0
+Li_2020,China,INT-H,Li_2020_BGP_1,True,18.75,1,25.0-43.5
+Li_2020,China,INT-H,Li_2020_BGP_2,True,16.25,1,27.5-43.5
+Li_2020,China,INT-H,Li_2020_BGP_3,True,37.5,1,16.5-53.8
+Li_2020,China,INT-H,Li_2020_BGP_4,True,24.0,1,24.8-48.5
+Chen_2020,China,INT-H,Chen_2020_Batch_1,True,45.25,1,10.5-55.5
+Chen_2020,China,INT-H,Chen_2020_Batch_2,True,41.75,1,12.8-54.2
+Chen_2020,China,INT-H,Chen_2020_Batch_3,True,36.0,1,15.2-51.0
+Zhang_2020,China,INT-H,Zhang_2020_Batch_1,True,32.5,1,16.8-49.0
+Zhang_2020,China,INT-H,Zhang_2020_Batch_2,True,32.5,1,18.0-50.2
+Zhang_2020,China,INT-H,Zhang_2020_Batch_3,True,32.5,1,18.2-50.5
+Zhang_2020,China,INT-H,Zhang_2020_Batch_4,True,28.25,1,20.8-48.8
+Zhang_2020,China,INT-H,Zhang_2020_Batch_5,True,34.75,1,18.8-53.2
+Zhang_2020,China,INT-H,Zhang_2020_Batch_6,True,40.25,1,12.2-52.2
+Zhang_2020,China,INT-H,Zhang_2020_Batch_7,True,36.0,1,17.8-53.5
+Zhang_2020,China,INT-H,Zhang_2020_Batch_8,True,46.25,1,11.2-57.2
+Zhang_2020,China,INT-H,Zhang_2020_Batch_9,True,34.75,1,16.5-51.0
+Zhang_2020,China,INT-H,Zhang_2020_Batch_10,True,35.75,1,15.8-51.2
+Zhang_2020,China,INT-H,Zhang_2020_Batch_11,True,40.75,1,13.5-54.0
+Zhang_2020,China,INT-H,Zhang_2020_Batch_12,True,31.75,1,19.2-50.8
+Zhang_2020,China,INT-H,Zhang_2020_CSTR_1,True,44.75,1,13.0-57.5
+Zhang_2020,China,INT-H,Zhang_2020_CSTR_2,True,42.75,1,14.2-56.8
+Zhang_2020,China,INT-H,Zhang_2020_CSTR_3,False,26.25,1,20.8-46.8
+Zhang_2020,China,INT-H,Zhang_2020_CSTR_4,False,26.75,1,20.5-47.0
+Chen_2020,China,INT-H,Chen_2020_CSTR_1,False,8.0,1,38.2-46.0
+Jia_2018,China,INT-H,Jia_2018_Batch_1,True,35.5,1,23.5-58.8
+Jia_2018,China,INT-H,Jia_2018_Batch_2,False,26.5,1,36.0-62.2
+Jia_2018,China,INT-H,Jia_2018_Batch_3,True,42.25,1,21.2-63.2
+Jia_2018,China,INT-H,Jia_2018_Batch_4,True,47.75,1,16.2-63.8
+Jia_2018,China,INT-H,Jia_2018_Batch_5,True,35.0,1,30.0-64.8
+Jia_2018,China,INT-H,Jia_2018_Batch_6,True,36.0,1,26.0-61.8
+Jia_2018,China,INT-H,Jia_2018_Batch_7,True,48.75,1,20.0-68.5
+Jia_2018,China,INT-H,Jia_2018_Batch_8,True,26.5,1,32.8-59.0
+Jia_2018,China,INT-H,Jia_2018_Batch_9,False,20.5,1,39.5-59.8
+Jia_2018,China,INT-H,Jia_2018_Batch_10,True,32.5,1,29.5-61.8
+Jia_2018,China,INT-H,Jia_2018_Batch_11,True,27.25,1,32.5-59.5
+Jia_2018,China,INT-H,Jia_2018_Batch_12,True,40.0,1,28.8-68.5
+Jia_2018,China,INT-H,Jia_2018_Batch_13,True,46.5,1,23.8-70.0
+Jia_2018,China,INT-H,Jia_2018_Batch_14,True,44.75,1,25.5-70.0
+Jia_2018,China,INT-H,Jia_2018_Batch_15,True,57.5,1,12.0-69.2
+Jia_2018,China,INT-H,Jia_2018_Batch_16,True,46.5,1,23.8-70.0
+Ma_2021,China,INT-H,Ma_2021_BGP_1,True,29.5,1,20.0-49.2
+Ma_2021,China,INT-H,Ma_2021_BGP_2,True,23.5,1,23.0-46.2
+Ma_2021,China,INT-H,Ma_2021_BGP_3,True,22.25,1,26.5-48.5
+Ma_2021,China,INT-H,Ma_2021_BGP_4,True,16.5,1,29.5-45.8
+Ma_2021,China,INT-H,Ma_2021_BGP_5,True,19.25,1,27.2-46.2
+Ma_2021,China,INT-H,Ma_2021_BGP_6,False,28.5,1,20.8-49.0
+Ma_2021,China,INT-H,Ma_2021_BGP_7,False,23.25,1,24.0-47.0
+Ma_2021,China,INT-H,Ma_2021_BGP_8,True,21.75,1,27.2-48.8
+Ma_2021,China,INT-H,Ma_2021_BGP_9,False,35.0,1,21.5-56.2
+Ma_2021,China,INT-H,Ma_2021_BGP_10,True,47.75,1,9.8-57.2
+Ma_2021,China,INT-H,Ma_2021_BGP_11,True,35.5,1,16.0-51.2
+Ma_2021,China,INT-H,Ma_2021_BGP_12,True,32.25,1,20.2-52.2
+Ma_2021,China,INT-H,Ma_2021_BGP_13,True,25.25,1,24.0-49.0
+Ma_2021,China,INT-H,Ma_2021_BGP_14,True,15.5,1,28.2-43.5
+Ma_2021,China,INT-H,Ma_2021_BGP_15,True,59.0,1,6.5-65.2
+Ma_2021,China,INT-H,Ma_2021_BGP_16,True,19.25,1,30.2-49.2
+Ma_2021,China,INT-H,Ma_2021_BGP_17,False,28.5,1,25.2-53.5
+Ma_2021,China,INT-H,Ma_2021_BGP_18,True,49.25,1,13.0-62.0
+Ma_2021,China,INT-H,Ma_2021_BGP_19,True,59.0,1,5.8-64.5
+Ma_2021,China,INT-H,Ma_2021_BGP_20,True,26.5,1,21.0-47.2
+Ma_2021,China,INT-H,Ma_2021_BGP_21,True,22.25,1,22.0-44.0
+Ma_2021,China,INT-H,Ma_2021_BGP_22,True,32.0,1,17.8-49.5
+Ma_2021,China,INT-H,Ma_2021_BGP_23,True,42.75,1,13.0-55.5
+Ma_2021,China,INT-H,Ma_2021_BGP_24,True,43.75,1,12.0-55.5
+Ma_2021,China,INT-H,Ma_2021_BGP_25,True,45.75,1,16.2-61.8
+Ma_2021,China,INT-H,Ma_2021_BGP_26,True,24.75,1,23.8-48.2
+Ma_2021,China,INT-H,Ma_2021_BGP_27,False,21.0,1,23.5-44.2
+Ma_2021,China,INT-H,Ma_2021_BGP_28,False,23.25,1,22.5-45.5
+Ma_2021,China,INT-H,Ma_2021_BGP_29,False,23.0,1,23.8-46.5
+Ma_2021,China,INT-H,Ma_2021_BGP_30,False,19.25,1,24.2-43.2
+Ma_2021,China,INT-H,Ma_2021_BGP_31,True,40.75,1,14.0-54.5
+Ma_2021,China,INT-H,Ma_2021_BGP_32,True,13.75,1,28.0-41.5
+Ma_2021,China,INT-H,Ma_2021_BGP_33,True,47.25,1,13.5-60.5
+Ma_2021,China,INT-H,Ma_2021_BGP_34,False,16.5,1,26.2-42.5
+Ma_2021,China,INT-H,Ma_2021_BGP_35,False,37.0,1,15.8-52.5
+Ma_2021,China,INT-H,Ma_2021_BGP_36,True,27.5,1,19.5-46.8
+Ma_2021,China,INT-H,Ma_2021_BGP_37,True,30.25,1,22.2-52.2
+Ma_2021,China,INT-H,Ma_2021_BGP_38,True,20.0,1,26.2-46.0
+Ma_2021,China,INT-H,Ma_2021_BGP_39,True,26.5,1,21.0-47.2
+Ma_2021,China,INT-H,Ma_2021_BGP_40,True,26.0,1,22.5-48.2
+Ma_2021,China,INT-H,Ma_2021_BGP_41,True,24.25,1,21.8-45.8
+Ma_2021,China,INT-H,Ma_2021_BGP_42,True,40.0,1,14.0-53.8
+Ma_2021,China,INT-H,Ma_2021_BGP_43,True,44.5,1,15.8-60.0
+Ma_2021,China,INT-H,Ma_2021_BGP_44,True,27.0,1,22.5-49.2
+Ma_2021,China,INT-H,Ma_2021_BGP_45,True,25.75,1,19.8-45.2
+Ma_2021,China,INT-H,Ma_2021_BGP_46,True,29.25,1,20.0-49.0
+Ma_2021,China,INT-H,Ma_2021_BGP_47,True,19.25,1,23.8-42.8
+Ma_2021,China,INT-H,Ma_2021_BGP_48,False,17.0,1,25.5-42.2
+Ma_2021,China,INT-H,Ma_2021_BGP_49,True,45.25,1,13.0-58.0
+Ma_2021,China,INT-H,Ma_2021_BGP_50,True,24.0,1,23.5-47.2
+Ma_2021,China,INT-H,Ma_2021_BGP_51,True,30.25,1,22.8-52.8
+Ma_2021,China,INT-H,Ma_2021_BGP_52,True,13.5,1,33.2-46.5
+Ma_2021,China,INT-H,Ma_2021_BGP_53,True,25.0,1,23.8-48.5
+Ma_2021,China,INT-H,Ma_2021_BGP_54,True,37.75,1,17.8-55.2
+Ma_2021,China,INT-H,Ma_2021_BGP_55,True,39.0,1,13.8-52.5
+Ma_2021,China,INT-H,Ma_2021_BGP_56,True,40.5,1,14.0-54.2
+Ma_2021,China,INT-H,Ma_2021_BGP_57,False,33.25,1,16.2-49.2
+Ma_2021,China,INT-H,Ma_2021_BGP_58,False,33.5,1,17.0-50.2
+Ma_2021,China,INT-H,Ma_2021_BGP_59,True,35.0,1,22.8-57.5
+Shi_2021,China,INT-H,Shi_2021_Batch_1,True,34.0,1,18.8-52.5
+Shi_2021,China,INT-H,Shi_2021_Batch_2,True,44.0,1,11.5-55.2
+Shi_2021,China,INT-H,Shi_2021_Batch_3,True,47.5,1,9.8-57.0
+Shi_2021,China,INT-H,Shi_2021_Batch_4,True,45.5,1,11.8-57.0
+Shi_2021,China,INT-H,Shi_2021_Batch_5,True,33.0,1,17.0-49.8
+Shi_2021,China,INT-H,Shi_2021_Batch_6,True,41.5,1,13.8-55.0
+Shi_2021,China,INT-H,Shi_2021_Batch_7,True,37.25,1,14.8-51.8
+Jing_2017,China,INT-H,Jing_2017_Batch_1,True,28.25,1,19.0-47.0
+Jing_2017,China,INT-H,Jing_2017_Batch_2,True,34.75,1,22.5-57.0
+Jing_2017,China,MIX2,Jing_2017_CSTR_1,True,25.0,1,22.0-46.8
+Jing_2017,China,MIX2,Jing_2017_CSTR_2,True,24.75,1,22.0-46.5
+Li_2020,China,MIX2,Li_2020_BGP_1,True,25.0,1,25.0-49.8
+Li_2020,China,MIX2,Li_2020_BGP_2,True,25.0,1,25.8-50.5
+Li_2020,China,MIX2,Li_2020_BGP_3,True,26.25,2,26.2-50.8; 53.5-54.8
+Li_2020,China,MIX2,Li_2020_BGP_4,True,25.0,1,26.0-50.8
+Chen_2020,China,MIX2,Chen_2020_Batch_1,True,24.75,1,18.8-43.2
+Chen_2020,China,MIX2,Chen_2020_Batch_2,True,25.0,1,18.8-43.5
+Chen_2020,China,MIX2,Chen_2020_Batch_3,True,25.0,1,18.5-43.2
+Zhang_2020,China,MIX2,Zhang_2020_Batch_1,True,24.75,1,19.5-44.0
+Zhang_2020,China,MIX2,Zhang_2020_Batch_2,True,25.0,1,20.0-44.8
+Zhang_2020,China,MIX2,Zhang_2020_Batch_3,True,24.75,1,20.0-44.5
+Zhang_2020,China,MIX2,Zhang_2020_Batch_4,True,25.0,1,23.2-48.0
+Zhang_2020,China,MIX2,Zhang_2020_Batch_5,True,27.0,2,20.5-45.0; 52.2-54.2
+Zhang_2020,China,MIX2,Zhang_2020_Batch_6,True,25.0,1,19.0-43.8
+Zhang_2020,China,MIX2,Zhang_2020_Batch_7,True,25.0,1,20.5-45.2
+Zhang_2020,China,MIX2,Zhang_2020_Batch_8,True,24.75,1,20.0-44.5
+Zhang_2020,China,MIX2,Zhang_2020_Batch_9,True,24.75,1,20.5-45.0
+Zhang_2020,China,MIX2,Zhang_2020_Batch_10,True,25.0,1,20.2-45.0
+Zhang_2020,China,MIX2,Zhang_2020_Batch_11,True,24.75,1,20.0-44.5
+Zhang_2020,China,MIX2,Zhang_2020_Batch_12,True,25.0,1,20.2-45.0
+Zhang_2020,China,MIX2,Zhang_2020_CSTR_1,True,25.0,1,21.0-45.8
+Zhang_2020,China,MIX2,Zhang_2020_CSTR_2,True,24.75,1,21.5-46.0
+Zhang_2020,China,MIX2,Zhang_2020_CSTR_3,False,25.0,1,21.2-46.0
+Zhang_2020,China,MIX2,Zhang_2020_CSTR_4,False,25.0,1,21.2-46.0
+Chen_2020,China,MIX2,Chen_2020_CSTR_1,False,6.75,1,51.5-58.0
+Jia_2018,China,MIX2,Jia_2018_Batch_1,True,29.25,2,25.2-48.5; 51.5-57.0
+Jia_2018,China,MIX2,Jia_2018_Batch_2,True,11.5,2,34.2-38.8; 51.5-58.0
+Jia_2018,China,MIX2,Jia_2018_Batch_3,True,28.75,2,25.2-48.0; 51.5-57.0
+Jia_2018,China,MIX2,Jia_2018_Batch_4,True,29.5,2,25.2-49.0; 52.0-57.2
+Jia_2018,China,MIX2,Jia_2018_Batch_5,False,6.75,1,50.8-57.2
+Jia_2018,China,MIX2,Jia_2018_Batch_6,True,23.75,2,29.0-46.0; 51.0-57.2
+Jia_2018,China,MIX2,Jia_2018_Batch_7,True,26.75,2,27.5-47.8; 51.2-57.2
+Jia_2018,China,MIX2,Jia_2018_Batch_8,True,12.25,2,34.8-40.0; 51.5-58.0
+Jia_2018,China,MIX2,Jia_2018_Batch_9,False,6.75,1,51.2-57.8
+Jia_2018,China,MIX2,Jia_2018_Batch_10,False,6.5,1,51.2-57.5
+Jia_2018,China,MIX2,Jia_2018_Batch_11,False,6.75,1,51.0-57.5
+Jia_2018,China,MIX2,Jia_2018_Batch_12,True,6.75,1,51.2-57.8
+Jia_2018,China,MIX2,Jia_2018_Batch_13,True,10.0,2,36.0-39.2; 51.8-58.0
+Jia_2018,China,MIX2,Jia_2018_Batch_14,True,27.75,2,25.8-47.0; 51.5-57.5
+Jia_2018,China,MIX2,Jia_2018_Batch_15,True,28.0,2,25.2-49.8; 53.0-56.0
+Jia_2018,China,MIX2,Jia_2018_Batch_16,False,6.5,1,51.5-57.8
+Ma_2021,China,MIX2,Ma_2021_BGP_1,True,25.0,1,24.8-49.5
+Ma_2021,China,MIX2,Ma_2021_BGP_2,True,25.0,1,24.5-49.2
+Ma_2021,China,MIX2,Ma_2021_BGP_3,True,25.0,1,26.5-51.2
+Ma_2021,China,MIX2,Ma_2021_BGP_4,True,25.0,1,25.0-49.8
+Ma_2021,China,MIX2,Ma_2021_BGP_5,True,25.0,1,25.5-50.2
+Ma_2021,China,MIX2,Ma_2021_BGP_6,False,25.0,1,21.0-45.8
+Ma_2021,China,MIX2,Ma_2021_BGP_7,False,25.0,1,21.2-46.0
+Ma_2021,China,MIX2,Ma_2021_BGP_8,True,25.0,1,21.5-46.2
+Ma_2021,China,MIX2,Ma_2021_BGP_9,False,25.0,1,25.8-50.5
+Ma_2021,China,MIX2,Ma_2021_BGP_10,True,25.0,1,19.8-44.5
+Ma_2021,China,MIX2,Ma_2021_BGP_11,False,25.0,1,20.2-45.0
+Ma_2021,China,MIX2,Ma_2021_BGP_12,True,24.75,1,25.5-50.0
+Ma_2021,China,MIX2,Ma_2021_BGP_13,True,24.75,1,26.0-50.5
+Ma_2021,China,MIX2,Ma_2021_BGP_14,True,25.0,1,23.8-48.5
+Ma_2021,China,MIX2,Ma_2021_BGP_15,True,25.0,1,27.0-51.8
+Ma_2021,China,MIX2,Ma_2021_BGP_16,True,24.75,1,25.5-50.0
+Ma_2021,China,MIX2,Ma_2021_BGP_17,False,25.0,1,26.0-50.8
+Ma_2021,China,MIX2,Ma_2021_BGP_18,True,25.0,1,25.5-50.2
+Ma_2021,China,MIX2,Ma_2021_BGP_19,True,25.0,1,25.8-50.5
+Ma_2021,China,MIX2,Ma_2021_BGP_20,True,25.0,1,20.5-45.2
+Ma_2021,China,MIX2,Ma_2021_BGP_21,True,25.0,1,23.8-48.5
+Ma_2021,China,MIX2,Ma_2021_BGP_22,True,24.75,1,25.2-49.8
+Ma_2021,China,MIX2,Ma_2021_BGP_23,True,25.0,1,23.5-48.2
+Ma_2021,China,MIX2,Ma_2021_BGP_24,False,25.0,1,24.8-49.5
+Ma_2021,China,MIX2,Ma_2021_BGP_25,True,24.75,1,24.0-48.5
+Ma_2021,China,MIX2,Ma_2021_BGP_26,True,25.0,1,24.8-49.5
+Ma_2021,China,MIX2,Ma_2021_BGP_27,False,24.75,1,25.2-49.8
+Ma_2021,China,MIX2,Ma_2021_BGP_28,False,25.0,1,22.5-47.2
+Ma_2021,China,MIX2,Ma_2021_BGP_29,False,25.0,1,24.2-49.0
+Ma_2021,China,MIX2,Ma_2021_BGP_30,False,25.0,1,22.2-47.0
+Ma_2021,China,MIX2,Ma_2021_BGP_31,False,24.75,1,23.2-47.8
+Ma_2021,China,MIX2,Ma_2021_BGP_32,True,25.0,1,23.8-48.5
+Ma_2021,China,MIX2,Ma_2021_BGP_33,False,25.0,1,23.2-48.0
+Ma_2021,China,MIX2,Ma_2021_BGP_34,False,25.0,1,25.8-50.5
+Ma_2021,China,MIX2,Ma_2021_BGP_35,False,24.75,1,26.5-51.0
+Ma_2021,China,MIX2,Ma_2021_BGP_36,False,25.0,1,20.8-45.5
+Ma_2021,China,MIX2,Ma_2021_BGP_37,True,24.75,1,23.8-48.2
+Ma_2021,China,MIX2,Ma_2021_BGP_38,True,25.0,1,26.2-51.0
+Ma_2021,China,MIX2,Ma_2021_BGP_39,False,24.75,1,23.0-47.5
+Ma_2021,China,MIX2,Ma_2021_BGP_40,True,24.75,1,24.8-49.2
+Ma_2021,China,MIX2,Ma_2021_BGP_41,False,24.75,1,24.8-49.2
+Ma_2021,China,MIX2,Ma_2021_BGP_42,True,25.0,1,24.8-49.5
+Ma_2021,China,MIX2,Ma_2021_BGP_43,True,25.0,1,24.8-49.5
+Ma_2021,China,MIX2,Ma_2021_BGP_44,True,24.75,1,24.8-49.2
+Ma_2021,China,MIX2,Ma_2021_BGP_45,True,24.75,1,22.2-46.8
+Ma_2021,China,MIX2,Ma_2021_BGP_46,True,25.0,1,24.8-49.5
+Ma_2021,China,MIX2,Ma_2021_BGP_47,True,24.75,1,22.5-47.0
+Ma_2021,China,MIX2,Ma_2021_BGP_48,False,25.0,1,21.2-46.0
+Ma_2021,China,MIX2,Ma_2021_BGP_49,False,25.0,1,23.8-48.5
+Ma_2021,China,MIX2,Ma_2021_BGP_50,True,25.0,1,23.8-48.5
+Ma_2021,China,MIX2,Ma_2021_BGP_51,True,25.0,1,25.0-49.8
+Ma_2021,China,MIX2,Ma_2021_BGP_52,True,24.75,1,25.5-50.0
+Ma_2021,China,MIX2,Ma_2021_BGP_53,True,25.0,1,24.5-49.2
+Ma_2021,China,MIX2,Ma_2021_BGP_54,False,25.0,1,25.8-50.5
+Ma_2021,China,MIX2,Ma_2021_BGP_55,True,25.0,1,22.2-47.0
+Ma_2021,China,MIX2,Ma_2021_BGP_56,True,25.0,1,24.2-49.0
+Ma_2021,China,MIX2,Ma_2021_BGP_57,False,25.0,1,19.8-44.5
+Ma_2021,China,MIX2,Ma_2021_BGP_58,False,24.75,1,25.5-50.0
+Ma_2021,China,MIX2,Ma_2021_BGP_59,True,27.5,2,24.2-49.0; 52.2-54.5
+Shi_2021,China,MIX2,Shi_2021_Batch_1,True,24.75,1,19.0-43.5
+Shi_2021,China,MIX2,Shi_2021_Batch_2,True,25.0,1,20.2-45.0
+Shi_2021,China,MIX2,Shi_2021_Batch_3,True,26.75,2,18.8-43.5; 52.5-54.0
+Shi_2021,China,MIX2,Shi_2021_Batch_4,True,27.5,2,19.5-44.2; 52.5-54.8
+Shi_2021,China,MIX2,Shi_2021_Batch_5,True,25.0,1,17.8-42.5
+Shi_2021,China,MIX2,Shi_2021_Batch_6,True,25.0,2,17.8-42.2; 53.8-53.8
+Shi_2021,China,MIX2,Shi_2021_Batch_7,True,25.0,1,19.8-44.5
+Jing_2017,China,MIX2,Jing_2017_Batch_1,True,25.0,1,19.5-44.2
+Jing_2017,China,MIX2,Jing_2017_Batch_2,True,24.75,1,19.8-44.2
+Jing_2017,China,MIX2-H,Jing_2017_CSTR_1,True,55.0,1,7.0-61.8
+Jing_2017,China,MIX2-H,Jing_2017_CSTR_2,True,44.25,1,12.2-56.2
+Li_2020,China,MIX2-H,Li_2020_BGP_1,True,32.5,1,21.2-53.5
+Li_2020,China,MIX2-H,Li_2020_BGP_2,True,33.5,1,21.5-54.8
+Li_2020,China,MIX2-H,Li_2020_BGP_3,True,37.25,1,20.2-57.2
+Li_2020,China,MIX2-H,Li_2020_BGP_4,True,17.0,1,30.0-46.8
+Chen_2020,China,MIX2-H,Chen_2020_Batch_1,True,36.75,1,12.8-49.2
+Chen_2020,China,MIX2-H,Chen_2020_Batch_2,True,25.5,1,18.5-43.8
+Chen_2020,China,MIX2-H,Chen_2020_Batch_3,True,25.0,1,18.5-43.2
+Zhang_2020,China,MIX2-H,Zhang_2020_Batch_1,True,27.25,1,18.2-45.2
+Zhang_2020,China,MIX2-H,Zhang_2020_Batch_2,True,28.0,1,18.5-46.2
+Zhang_2020,China,MIX2-H,Zhang_2020_Batch_3,True,27.25,1,18.8-45.8
+Zhang_2020,China,MIX2-H,Zhang_2020_Batch_4,True,26.25,1,22.5-48.5
+Zhang_2020,China,MIX2-H,Zhang_2020_Batch_5,True,47.25,1,9.8-56.8
+Zhang_2020,China,MIX2-H,Zhang_2020_Batch_6,True,31.0,1,16.0-46.8
+Zhang_2020,China,MIX2-H,Zhang_2020_Batch_7,True,31.5,1,17.2-48.5
+Zhang_2020,China,MIX2-H,Zhang_2020_Batch_8,True,36.25,1,14.5-50.5
+Zhang_2020,China,MIX2-H,Zhang_2020_Batch_9,True,32.75,1,16.5-49.0
+Zhang_2020,China,MIX2-H,Zhang_2020_Batch_10,True,28.25,1,18.5-46.5
+Zhang_2020,China,MIX2-H,Zhang_2020_Batch_11,True,48.25,1,8.5-56.5
+Zhang_2020,China,MIX2-H,Zhang_2020_Batch_12,True,29.0,1,18.2-47.0
+Zhang_2020,China,MIX2-H,Zhang_2020_CSTR_1,True,32.25,1,17.2-49.2
+Zhang_2020,China,MIX2-H,Zhang_2020_CSTR_2,True,31.75,1,18.0-49.5
+Zhang_2020,China,MIX2-H,Zhang_2020_CSTR_3,True,34.5,1,16.8-51.0
+Zhang_2020,China,MIX2-H,Zhang_2020_CSTR_4,True,33.5,1,17.0-50.2
+Chen_2020,China,MIX2-H,Chen_2020_CSTR_1,False,4.5,1,52.8-57.0
+Jia_2018,China,MIX2-H,Jia_2018_Batch_1,True,25.5,2,26.5-47.2; 52.2-56.5
+Jia_2018,China,MIX2-H,Jia_2018_Batch_2,True,9.0,2,34.2-39.0; 53.0-56.8
+Jia_2018,China,MIX2-H,Jia_2018_Batch_3,True,22.0,2,28.0-45.2; 52.2-56.5
+Jia_2018,China,MIX2-H,Jia_2018_Batch_4,True,27.5,2,25.8-48.8; 52.8-56.8
+Jia_2018,China,MIX2-H,Jia_2018_Batch_5,False,5.25,1,51.5-56.5
+Jia_2018,China,MIX2-H,Jia_2018_Batch_6,True,19.75,2,30.5-44.8; 51.8-56.8
+Jia_2018,China,MIX2-H,Jia_2018_Batch_7,True,23.0,2,29.0-46.5; 51.8-56.8
+Jia_2018,China,MIX2-H,Jia_2018_Batch_8,False,8.25,2,35.8-39.0; 52.5-57.0
+Jia_2018,China,MIX2-H,Jia_2018_Batch_9,False,4.75,1,52.2-56.8
+Jia_2018,China,MIX2-H,Jia_2018_Batch_10,False,5.5,1,51.8-57.0
+Jia_2018,China,MIX2-H,Jia_2018_Batch_11,False,4.75,1,52.0-56.5
+Jia_2018,China,MIX2-H,Jia_2018_Batch_12,True,4.75,1,52.2-56.8
+Jia_2018,China,MIX2-H,Jia_2018_Batch_13,True,10.75,2,35.2-40.0; 52.0-57.5
+Jia_2018,China,MIX2-H,Jia_2018_Batch_14,True,22.25,2,27.8-45.0; 52.2-56.8
+Jia_2018,China,MIX2-H,Jia_2018_Batch_15,True,22.25,2,27.8-47.2; 53.5-55.8
+Jia_2018,China,MIX2-H,Jia_2018_Batch_16,False,4.75,1,52.2-56.8
+Ma_2021,China,MIX2-H,Ma_2021_BGP_1,True,31.5,1,21.5-52.8
+Ma_2021,China,MIX2-H,Ma_2021_BGP_2,True,29.0,1,22.5-51.2
+Ma_2021,China,MIX2-H,Ma_2021_BGP_3,True,21.0,1,28.5-49.2
+Ma_2021,China,MIX2-H,Ma_2021_BGP_4,True,22.75,1,26.0-48.5
+Ma_2021,China,MIX2-H,Ma_2021_BGP_5,True,27.5,1,24.2-51.5
+Ma_2021,China,MIX2-H,Ma_2021_BGP_6,True,57.25,1,4.8-61.8
+Ma_2021,China,MIX2-H,Ma_2021_BGP_7,True,45.0,1,11.2-56.0
+Ma_2021,China,MIX2-H,Ma_2021_BGP_8,True,37.75,1,15.2-52.8
+Ma_2021,China,MIX2-H,Ma_2021_BGP_9,False,37.0,1,19.8-56.5
+Ma_2021,China,MIX2-H,Ma_2021_BGP_10,True,28.75,1,18.0-46.5
+Ma_2021,China,MIX2-H,Ma_2021_BGP_11,True,25.5,1,20.0-45.2
+Ma_2021,China,MIX2-H,Ma_2021_BGP_12,True,22.75,1,26.5-49.0
+Ma_2021,China,MIX2-H,Ma_2021_BGP_13,True,21.75,1,27.5-49.0
+Ma_2021,China,MIX2-H,Ma_2021_BGP_14,True,17.5,1,27.5-44.8
+Ma_2021,China,MIX2-H,Ma_2021_BGP_15,True,21.0,1,29.0-49.8
+Ma_2021,China,MIX2-H,Ma_2021_BGP_16,True,26.25,1,24.8-50.8
+Ma_2021,China,MIX2-H,Ma_2021_BGP_17,False,28.25,1,24.5-52.5
+Ma_2021,China,MIX2-H,Ma_2021_BGP_18,True,25.25,1,25.5-50.5
+Ma_2021,China,MIX2-H,Ma_2021_BGP_19,True,23.25,1,26.8-49.8
+Ma_2021,China,MIX2-H,Ma_2021_BGP_20,True,24.25,1,20.8-44.8
+Ma_2021,China,MIX2-H,Ma_2021_BGP_21,True,24.5,1,24.0-48.2
+Ma_2021,China,MIX2-H,Ma_2021_BGP_22,True,27.25,1,24.0-51.0
+Ma_2021,China,MIX2-H,Ma_2021_BGP_23,True,25.25,1,23.2-48.2
+Ma_2021,China,MIX2-H,Ma_2021_BGP_24,False,29.25,1,22.5-51.5
+Ma_2021,China,MIX2-H,Ma_2021_BGP_25,True,29.75,1,21.5-51.0
+Ma_2021,China,MIX2-H,Ma_2021_BGP_26,True,25.5,1,24.5-49.8
+Ma_2021,China,MIX2-H,Ma_2021_BGP_27,False,18.75,1,28.2-46.8
+Ma_2021,China,MIX2-H,Ma_2021_BGP_28,False,24.25,1,22.8-46.8
+Ma_2021,China,MIX2-H,Ma_2021_BGP_29,False,23.0,1,25.2-48.0
+Ma_2021,China,MIX2-H,Ma_2021_BGP_30,True,26.0,1,21.8-47.5
+Ma_2021,China,MIX2-H,Ma_2021_BGP_31,True,40.25,1,15.5-55.5
+Ma_2021,China,MIX2-H,Ma_2021_BGP_32,True,18.5,1,27.0-45.2
+Ma_2021,China,MIX2-H,Ma_2021_BGP_33,False,28.75,1,21.5-50.0
+Ma_2021,China,MIX2-H,Ma_2021_BGP_34,False,27.0,1,24.8-51.5
+Ma_2021,China,MIX2-H,Ma_2021_BGP_35,False,29.5,1,24.2-53.5
+Ma_2021,China,MIX2-H,Ma_2021_BGP_36,False,25.0,1,20.8-45.5
+Ma_2021,China,MIX2-H,Ma_2021_BGP_37,True,32.5,1,20.0-52.2
+Ma_2021,China,MIX2-H,Ma_2021_BGP_38,True,32.75,1,22.5-55.0
+Ma_2021,China,MIX2-H,Ma_2021_BGP_39,False,25.75,1,22.5-48.0
+Ma_2021,China,MIX2-H,Ma_2021_BGP_40,True,33.25,1,20.5-53.5
+Ma_2021,China,MIX2-H,Ma_2021_BGP_41,False,22.75,1,25.8-48.2
+Ma_2021,China,MIX2-H,Ma_2021_BGP_42,True,18.25,1,28.2-46.2
+Ma_2021,China,MIX2-H,Ma_2021_BGP_43,True,20.75,1,27.0-47.5
+Ma_2021,China,MIX2-H,Ma_2021_BGP_44,True,24.25,1,25.0-49.0
+Ma_2021,China,MIX2-H,Ma_2021_BGP_45,True,25.25,1,22.0-47.0
+Ma_2021,China,MIX2-H,Ma_2021_BGP_46,True,33.25,1,20.8-53.8
+Ma_2021,China,MIX2-H,Ma_2021_BGP_47,True,24.75,1,22.5-47.0
+Ma_2021,China,MIX2-H,Ma_2021_BGP_48,True,33.5,1,17.0-50.2
+Ma_2021,China,MIX2-H,Ma_2021_BGP_49,False,34.0,1,19.2-53.0
+Ma_2021,China,MIX2-H,Ma_2021_BGP_50,True,39.5,1,16.5-55.8
+Ma_2021,China,MIX2-H,Ma_2021_BGP_51,True,22.0,1,26.5-48.2
+Ma_2021,China,MIX2-H,Ma_2021_BGP_52,True,15.0,1,30.2-45.0
+Ma_2021,China,MIX2-H,Ma_2021_BGP_53,True,25.0,1,24.5-49.2
+Ma_2021,China,MIX2-H,Ma_2021_BGP_54,True,41.5,1,17.5-58.8
+Ma_2021,China,MIX2-H,Ma_2021_BGP_55,True,37.75,1,16.0-53.5
+Ma_2021,China,MIX2-H,Ma_2021_BGP_56,True,40.25,1,16.8-56.8
+Ma_2021,China,MIX2-H,Ma_2021_BGP_57,True,54.75,1,4.8-59.2
+Ma_2021,China,MIX2-H,Ma_2021_BGP_58,False,34.75,1,20.5-55.0
+Ma_2021,China,MIX2-H,Ma_2021_BGP_59,True,51.5,1,11.0-62.2
+Shi_2021,China,MIX2-H,Shi_2021_Batch_1,True,61.75,1,0.5-62.0
+Shi_2021,China,MIX2-H,Shi_2021_Batch_2,True,55.0,1,5.2-60.0
+Shi_2021,China,MIX2-H,Shi_2021_Batch_3,True,54.25,1,4.0-58.0
+Shi_2021,China,MIX2-H,Shi_2021_Batch_4,True,59.5,1,2.2-61.5
+Shi_2021,China,MIX2-H,Shi_2021_Batch_5,True,48.25,1,6.8-54.8
+Shi_2021,China,MIX2-H,Shi_2021_Batch_6,True,61.5,1,0.0-61.2
+Shi_2021,China,MIX2-H,Shi_2021_Batch_7,True,65.25,1,0.0-65.0
+Jing_2017,China,MIX2-H,Jing_2017_Batch_1,True,28.25,1,18.0-46.0
+Jing_2017,China,MIX2-H,Jing_2017_Batch_2,True,28.75,1,17.8-46.2
+Jing_2017,China,MIX3,Jing_2017_CSTR_1,True,15.25,1,27.2-42.2
+Jing_2017,China,MIX3,Jing_2017_CSTR_2,True,15.25,1,27.0-42.0
+Li_2020,China,MIX3,Li_2020_BGP_1,True,15.25,1,29.5-44.5
+Li_2020,China,MIX3,Li_2020_BGP_2,True,15.25,1,29.8-44.8
+Li_2020,China,MIX3,Li_2020_BGP_3,True,15.0,1,31.0-45.8
+Li_2020,China,MIX3,Li_2020_BGP_4,True,15.25,1,30.8-45.8
+Chen_2020,China,MIX3,Chen_2020_Batch_1,True,15.25,1,26.0-41.0
+Chen_2020,China,MIX3,Chen_2020_Batch_2,True,15.25,1,26.0-41.0
+Chen_2020,China,MIX3,Chen_2020_Batch_3,True,15.25,1,26.8-41.8
+Zhang_2020,China,MIX3,Zhang_2020_Batch_1,True,15.25,1,26.5-41.5
+Zhang_2020,China,MIX3,Zhang_2020_Batch_2,True,19.25,2,27.5-42.5; 51.5-55.2
+Zhang_2020,China,MIX3,Zhang_2020_Batch_3,True,19.0,2,27.2-42.2; 51.8-55.2
+Zhang_2020,China,MIX3,Zhang_2020_Batch_4,True,15.25,1,27.2-42.2
+Zhang_2020,China,MIX3,Zhang_2020_Batch_5,True,20.0,2,27.2-42.2; 51.0-55.5
+Zhang_2020,China,MIX3,Zhang_2020_Batch_6,True,19.5,2,27.5-42.8; 51.8-55.5
+Zhang_2020,China,MIX3,Zhang_2020_Batch_7,True,19.25,2,27.2-42.5; 51.8-55.2
+Zhang_2020,China,MIX3,Zhang_2020_Batch_8,True,18.75,2,27.0-42.0; 51.2-54.5
+Zhang_2020,China,MIX3,Zhang_2020_Batch_9,True,17.75,2,27.0-42.0; 52.2-54.5
+Zhang_2020,China,MIX3,Zhang_2020_Batch_10,True,18.25,2,26.5-41.5; 52.0-54.8
+Zhang_2020,China,MIX3,Zhang_2020_Batch_11,True,19.25,2,26.8-42.0; 51.8-55.2
+Zhang_2020,China,MIX3,Zhang_2020_Batch_12,True,19.25,2,28.5-43.5; 50.8-54.5
+Zhang_2020,China,MIX3,Zhang_2020_CSTR_1,True,16.0,2,28.0-43.0; 53.5-54.0
+Zhang_2020,China,MIX3,Zhang_2020_CSTR_2,True,17.0,2,27.8-43.0; 53.0-54.2
+Zhang_2020,China,MIX3,Zhang_2020_CSTR_3,False,19.5,2,27.2-42.2; 51.0-55.0
+Zhang_2020,China,MIX3,Zhang_2020_CSTR_4,False,19.5,2,27.2-42.2; 51.0-55.0
+Chen_2020,China,MIX3,Chen_2020_CSTR_1,False,7.5,1,51.2-58.5
+Jia_2018,China,MIX3,Jia_2018_Batch_1,True,21.25,2,28.2-43.0; 51.2-57.2
+Jia_2018,China,MIX3,Jia_2018_Batch_2,True,13.0,2,32.5-37.8; 51.2-58.5
+Jia_2018,China,MIX3,Jia_2018_Batch_3,True,21.5,2,28.0-42.5; 51.0-57.5
+Jia_2018,China,MIX3,Jia_2018_Batch_4,True,21.5,2,28.2-42.8; 51.5-58.0
+Jia_2018,China,MIX3,Jia_2018_Batch_5,False,7.75,1,50.2-57.8
+Jia_2018,China,MIX3,Jia_2018_Batch_6,True,19.0,2,31.8-43.0; 50.5-57.8
+Jia_2018,China,MIX3,Jia_2018_Batch_7,True,21.5,2,31.8-45.8; 50.8-57.8
+Jia_2018,China,MIX3,Jia_2018_Batch_8,True,18.75,2,33.0-44.0; 51.0-58.2
+Jia_2018,China,MIX3,Jia_2018_Batch_9,False,7.75,1,50.8-58.2
+Jia_2018,China,MIX3,Jia_2018_Batch_10,True,15.75,2,34.0-42.0; 50.8-58.0
+Jia_2018,China,MIX3,Jia_2018_Batch_11,True,17.75,2,32.8-42.8; 50.8-58.0
+Jia_2018,China,MIX3,Jia_2018_Batch_12,True,10.75,2,36.8-39.8; 51.0-58.2
+Jia_2018,China,MIX3,Jia_2018_Batch_13,True,20.25,2,32.2-44.8; 51.2-58.5
+Jia_2018,China,MIX3,Jia_2018_Batch_14,True,21.0,2,28.8-42.2; 51.0-58.0
+Jia_2018,China,MIX3,Jia_2018_Batch_15,True,18.75,2,30.5-45.5; 53.0-56.2
+Jia_2018,China,MIX3,Jia_2018_Batch_16,False,7.5,1,51.0-58.2
+Ma_2021,China,MIX3,Ma_2021_BGP_1,True,15.25,1,30.8-45.8
+Ma_2021,China,MIX3,Ma_2021_BGP_2,True,15.25,1,29.5-44.5
+Ma_2021,China,MIX3,Ma_2021_BGP_3,True,15.25,1,30.2-45.2
+Ma_2021,China,MIX3,Ma_2021_BGP_4,True,15.25,1,30.5-45.5
+Ma_2021,China,MIX3,Ma_2021_BGP_5,True,15.25,1,30.5-45.5
+Ma_2021,China,MIX3,Ma_2021_BGP_6,False,15.75,1,29.5-45.0
+Ma_2021,China,MIX3,Ma_2021_BGP_7,False,15.75,1,30.0-45.5
+Ma_2021,China,MIX3,Ma_2021_BGP_8,True,15.25,1,30.5-45.5
+Ma_2021,China,MIX3,Ma_2021_BGP_9,False,15.25,1,29.8-44.8
+Ma_2021,China,MIX3,Ma_2021_BGP_10,False,15.25,1,29.5-44.5
+Ma_2021,China,MIX3,Ma_2021_BGP_11,False,15.25,1,27.0-42.0
+Ma_2021,China,MIX3,Ma_2021_BGP_12,True,15.25,1,29.8-44.8
+Ma_2021,China,MIX3,Ma_2021_BGP_13,True,15.25,1,30.2-45.2
+Ma_2021,China,MIX3,Ma_2021_BGP_14,True,15.25,1,27.2-42.2
+Ma_2021,China,MIX3,Ma_2021_BGP_15,True,15.25,1,31.5-46.5
+Ma_2021,China,MIX3,Ma_2021_BGP_16,True,15.25,1,30.5-45.5
+Ma_2021,China,MIX3,Ma_2021_BGP_17,False,15.25,1,30.8-45.8
+Ma_2021,China,MIX3,Ma_2021_BGP_18,True,15.25,1,30.5-45.5
+Ma_2021,China,MIX3,Ma_2021_BGP_19,True,15.25,1,30.5-45.5
+Ma_2021,China,MIX3,Ma_2021_BGP_20,True,15.25,1,30.2-45.2
+Ma_2021,China,MIX3,Ma_2021_BGP_21,True,15.25,1,29.0-44.0
+Ma_2021,China,MIX3,Ma_2021_BGP_22,True,15.25,1,29.2-44.2
+Ma_2021,China,MIX3,Ma_2021_BGP_23,True,15.25,1,28.8-43.8
+Ma_2021,China,MIX3,Ma_2021_BGP_24,False,15.25,1,28.2-43.2
+Ma_2021,China,MIX3,Ma_2021_BGP_25,True,15.25,1,29.5-44.5
+Ma_2021,China,MIX3,Ma_2021_BGP_26,True,15.25,1,29.8-44.8
+Ma_2021,China,MIX3,Ma_2021_BGP_27,False,15.25,1,26.8-41.8
+Ma_2021,China,MIX3,Ma_2021_BGP_28,False,15.25,1,29.8-44.8
+Ma_2021,China,MIX3,Ma_2021_BGP_29,False,15.25,1,29.5-44.5
+Ma_2021,China,MIX3,Ma_2021_BGP_30,False,15.5,1,30.2-45.5
+Ma_2021,China,MIX3,Ma_2021_BGP_31,False,15.25,1,27.8-42.8
+Ma_2021,China,MIX3,Ma_2021_BGP_32,True,15.25,1,27.8-42.8
+Ma_2021,China,MIX3,Ma_2021_BGP_33,False,15.25,1,28.8-43.8
+Ma_2021,China,MIX3,Ma_2021_BGP_34,False,15.25,1,30.2-45.2
+Ma_2021,China,MIX3,Ma_2021_BGP_35,False,15.25,1,30.8-45.8
+Ma_2021,China,MIX3,Ma_2021_BGP_36,False,25.0,1,20.5-45.2
+Ma_2021,China,MIX3,Ma_2021_BGP_37,True,15.25,1,29.0-44.0
+Ma_2021,China,MIX3,Ma_2021_BGP_38,True,15.25,1,30.2-45.2
+Ma_2021,China,MIX3,Ma_2021_BGP_39,False,15.25,1,28.8-43.8
+Ma_2021,China,MIX3,Ma_2021_BGP_40,True,15.25,1,29.5-44.5
+Ma_2021,China,MIX3,Ma_2021_BGP_41,False,15.25,1,28.8-43.8
+Ma_2021,China,MIX3,Ma_2021_BGP_42,True,15.25,1,29.8-44.8
+Ma_2021,China,MIX3,Ma_2021_BGP_43,True,15.25,1,29.5-44.5
+Ma_2021,China,MIX3,Ma_2021_BGP_44,False,15.25,1,28.5-43.5
+Ma_2021,China,MIX3,Ma_2021_BGP_45,False,15.5,1,30.2-45.5
+Ma_2021,China,MIX3,Ma_2021_BGP_46,True,15.25,1,30.2-45.2
+Ma_2021,China,MIX3,Ma_2021_BGP_47,True,15.25,1,26.5-41.5
+Ma_2021,China,MIX3,Ma_2021_BGP_48,False,15.5,1,28.8-44.0
+Ma_2021,China,MIX3,Ma_2021_BGP_49,False,15.25,1,26.8-41.8
+Ma_2021,China,MIX3,Ma_2021_BGP_50,True,15.25,1,28.0-43.0
+Ma_2021,China,MIX3,Ma_2021_BGP_51,True,15.25,1,28.8-43.8
+Ma_2021,China,MIX3,Ma_2021_BGP_52,True,15.25,1,30.5-45.5
+Ma_2021,China,MIX3,Ma_2021_BGP_53,True,15.25,1,29.2-44.2
+Ma_2021,China,MIX3,Ma_2021_BGP_54,False,15.25,1,30.0-45.0
+Ma_2021,China,MIX3,Ma_2021_BGP_55,False,15.5,1,28.8-44.0
+Ma_2021,China,MIX3,Ma_2021_BGP_56,True,15.25,1,28.5-43.5
+Ma_2021,China,MIX3,Ma_2021_BGP_57,True,29.5,1,14.8-44.0
+Ma_2021,China,MIX3,Ma_2021_BGP_58,False,15.25,1,30.0-45.0
+Ma_2021,China,MIX3,Ma_2021_BGP_59,True,21.25,2,29.2-44.2; 50.8-56.5
+Shi_2021,China,MIX3,Shi_2021_Batch_1,True,20.5,2,26.5-42.0; 51.0-55.5
+Shi_2021,China,MIX3,Shi_2021_Batch_2,True,22.25,2,29.0-44.5; 50.5-56.8
+Shi_2021,China,MIX3,Shi_2021_Batch_3,True,22.0,2,29.2-44.0; 49.8-56.5
+Shi_2021,China,MIX3,Shi_2021_Batch_4,True,24.25,3,24.0-26.0; 29.2-44.0; 50.2-57.0
+Shi_2021,China,MIX3,Shi_2021_Batch_5,True,26.5,2,22.0-44.8; 52.2-55.5
+Shi_2021,China,MIX3,Shi_2021_Batch_6,True,37.0,2,14.0-44.2; 50.8-57.0
+Shi_2021,China,MIX3,Shi_2021_Batch_7,True,24.5,3,24.2-26.0; 28.8-44.5; 50.5-56.8
+Jing_2017,China,MIX3,Jing_2017_Batch_1,True,15.75,1,28.8-44.2
+Jing_2017,China,MIX3,Jing_2017_Batch_2,True,15.5,1,29.2-44.5
+Jing_2017,China,MIX3-H,Jing_2017_CSTR_1,True,27.25,1,21.2-48.2
+Jing_2017,China,MIX3-H,Jing_2017_CSTR_2,True,24.5,1,22.5-46.8
+Li_2020,China,MIX3-H,Li_2020_BGP_1,True,14.25,1,30.0-44.0
+Li_2020,China,MIX3-H,Li_2020_BGP_2,True,13.0,1,31.0-43.8
+Li_2020,China,MIX3-H,Li_2020_BGP_3,True,19.5,1,28.8-48.0
+Li_2020,China,MIX3-H,Li_2020_BGP_4,True,17.25,1,29.8-46.8
+Chen_2020,China,MIX3-H,Chen_2020_Batch_1,True,33.5,1,17.0-50.2
+Chen_2020,China,MIX3-H,Chen_2020_Batch_2,True,29.75,1,18.8-48.2
+Chen_2020,China,MIX3-H,Chen_2020_Batch_3,True,28.0,1,20.2-48.0
+Zhang_2020,China,MIX3-H,Zhang_2020_Batch_1,True,17.25,1,25.5-42.5
+Zhang_2020,China,MIX3-H,Zhang_2020_Batch_2,True,20.25,2,26.8-43.2; 51.8-55.0
+Zhang_2020,China,MIX3-H,Zhang_2020_Batch_3,True,19.5,2,27.0-42.5; 51.8-55.2
+Zhang_2020,China,MIX3-H,Zhang_2020_Batch_4,True,26.5,1,21.5-47.8
+Zhang_2020,China,MIX3-H,Zhang_2020_Batch_5,True,29.75,2,23.5-46.0; 49.8-56.5
+Zhang_2020,China,MIX3-H,Zhang_2020_Batch_6,True,25.0,2,25.0-45.2; 51.5-55.8
+Zhang_2020,China,MIX3-H,Zhang_2020_Batch_7,True,20.5,2,26.5-43.2; 51.8-55.0
+Zhang_2020,China,MIX3-H,Zhang_2020_Batch_8,True,32.0,2,20.8-48.5; 50.8-54.5
+Zhang_2020,China,MIX3-H,Zhang_2020_Batch_9,True,22.0,1,23.5-45.2
+Zhang_2020,China,MIX3-H,Zhang_2020_Batch_10,True,21.75,1,23.2-44.8
+Zhang_2020,China,MIX3-H,Zhang_2020_Batch_11,True,36.75,1,18.8-55.2
+Zhang_2020,China,MIX3-H,Zhang_2020_Batch_12,True,27.75,2,24.2-47.5; 50.5-54.5
+Zhang_2020,China,MIX3-H,Zhang_2020_CSTR_1,True,19.75,1,25.8-45.2
+Zhang_2020,China,MIX3-H,Zhang_2020_CSTR_2,True,18.25,1,26.5-44.5
+Zhang_2020,China,MIX3-H,Zhang_2020_CSTR_3,False,25.0,2,24.5-45.0; 51.0-55.0
+Zhang_2020,China,MIX3-H,Zhang_2020_CSTR_4,False,23.0,2,25.5-44.0; 51.0-55.0
+Chen_2020,China,MIX3-H,Chen_2020_CSTR_1,False,5.0,1,52.5-57.2
+Jia_2018,China,MIX3-H,Jia_2018_Batch_1,True,15.75,2,30.2-41.0; 52.0-56.5
+Jia_2018,China,MIX3-H,Jia_2018_Batch_2,True,8.25,2,33.5-37.0; 52.8-57.0
+Jia_2018,China,MIX3-H,Jia_2018_Batch_3,True,18.75,2,28.5-42.0; 52.0-56.8
+Jia_2018,China,MIX3-H,Jia_2018_Batch_4,True,19.75,2,28.2-42.5; 52.2-57.2
+Jia_2018,China,MIX3-H,Jia_2018_Batch_5,False,5.75,1,51.2-56.8
+Jia_2018,China,MIX3-H,Jia_2018_Batch_6,True,18.0,2,31.5-43.2; 51.2-57.0
+Jia_2018,China,MIX3-H,Jia_2018_Batch_7,True,19.0,2,32.2-45.2; 51.5-57.0
+Jia_2018,China,MIX3-H,Jia_2018_Batch_8,True,14.5,2,34.0-43.0; 52.2-57.2
+Jia_2018,China,MIX3-H,Jia_2018_Batch_9,False,5.25,1,52.0-57.0
+Jia_2018,China,MIX3-H,Jia_2018_Batch_10,True,12.75,2,34.8-41.2; 51.5-57.2
+Jia_2018,China,MIX3-H,Jia_2018_Batch_11,True,15.0,2,33.0-42.5; 51.8-56.8
+Jia_2018,China,MIX3-H,Jia_2018_Batch_12,True,5.25,1,52.0-57.0
+Jia_2018,China,MIX3-H,Jia_2018_Batch_13,True,15.25,2,34.2-43.0; 51.8-57.8
+Jia_2018,China,MIX3-H,Jia_2018_Batch_14,True,16.75,2,30.0-41.0; 51.8-57.0
+Jia_2018,China,MIX3-H,Jia_2018_Batch_15,True,14.75,2,32.0-44.0; 53.5-55.8
+Jia_2018,China,MIX3-H,Jia_2018_Batch_16,False,5.5,1,52.0-57.2
+Ma_2021,China,MIX3-H,Ma_2021_BGP_1,True,22.75,1,27.0-49.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_2,True,23.5,1,25.5-48.8
+Ma_2021,China,MIX3-H,Ma_2021_BGP_3,True,16.5,1,29.5-45.8
+Ma_2021,China,MIX3-H,Ma_2021_BGP_4,True,21.25,1,27.5-48.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_5,True,21.0,1,27.5-48.2
+Ma_2021,China,MIX3-H,Ma_2021_BGP_6,False,23.5,1,25.5-48.8
+Ma_2021,China,MIX3-H,Ma_2021_BGP_7,False,23.75,1,25.8-49.2
+Ma_2021,China,MIX3-H,Ma_2021_BGP_8,True,22.5,1,27.0-49.2
+Ma_2021,China,MIX3-H,Ma_2021_BGP_9,False,30.75,1,22.0-52.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_10,True,26.5,1,24.0-50.2
+Ma_2021,China,MIX3-H,Ma_2021_BGP_11,False,23.25,1,23.0-46.0
+Ma_2021,China,MIX3-H,Ma_2021_BGP_12,True,19.0,1,28.0-46.8
+Ma_2021,China,MIX3-H,Ma_2021_BGP_13,True,17.0,1,29.2-46.0
+Ma_2021,China,MIX3-H,Ma_2021_BGP_14,True,12.5,1,28.5-40.8
+Ma_2021,China,MIX3-H,Ma_2021_BGP_15,True,15.0,1,31.8-46.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_16,True,18.25,1,29.0-47.0
+Ma_2021,China,MIX3-H,Ma_2021_BGP_17,False,19.0,1,28.8-47.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_18,True,20.75,1,27.8-48.2
+Ma_2021,China,MIX3-H,Ma_2021_BGP_19,True,16.0,1,30.0-45.8
+Ma_2021,China,MIX3-H,Ma_2021_BGP_20,True,15.5,1,30.2-45.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_21,True,10.0,1,31.5-41.2
+Ma_2021,China,MIX3-H,Ma_2021_BGP_22,True,11.5,1,31.2-42.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_23,True,10.75,1,31.0-41.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_24,False,20.0,1,25.8-45.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_25,True,16.0,1,29.0-44.8
+Ma_2021,China,MIX3-H,Ma_2021_BGP_26,True,14.0,1,30.2-44.0
+Ma_2021,China,MIX3-H,Ma_2021_BGP_27,False,14.75,1,27.0-41.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_28,False,12.75,1,31.0-43.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_29,False,15.5,1,29.2-44.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_30,False,9.25,1,33.5-42.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_31,False,22.0,1,24.2-46.0
+Ma_2021,China,MIX3-H,Ma_2021_BGP_32,True,13.0,1,28.8-41.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_33,False,17.0,1,27.8-44.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_34,False,12.75,1,31.5-44.0
+Ma_2021,China,MIX3-H,Ma_2021_BGP_35,False,12.5,1,32.2-44.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_36,False,12.5,2,24.0-26.0; 32.8-42.8
+Ma_2021,China,MIX3-H,Ma_2021_BGP_37,True,19.75,1,26.8-46.2
+Ma_2021,China,MIX3-H,Ma_2021_BGP_38,True,16.25,1,29.8-45.8
+Ma_2021,China,MIX3-H,Ma_2021_BGP_39,False,18.25,1,27.2-45.2
+Ma_2021,China,MIX3-H,Ma_2021_BGP_40,True,15.25,1,29.5-44.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_41,False,17.5,1,27.8-45.0
+Ma_2021,China,MIX3-H,Ma_2021_BGP_42,False,12.0,1,31.2-43.0
+Ma_2021,China,MIX3-H,Ma_2021_BGP_43,True,13.75,1,30.2-43.8
+Ma_2021,China,MIX3-H,Ma_2021_BGP_44,False,21.5,1,25.5-46.8
+Ma_2021,China,MIX3-H,Ma_2021_BGP_45,False,15.0,1,30.5-45.2
+Ma_2021,China,MIX3-H,Ma_2021_BGP_46,True,14.0,1,31.0-44.8
+Ma_2021,China,MIX3-H,Ma_2021_BGP_47,True,22.25,1,23.0-45.0
+Ma_2021,China,MIX3-H,Ma_2021_BGP_48,False,24.5,1,24.2-48.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_49,False,28.75,1,20.0-48.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_50,True,16.75,1,27.2-43.8
+Ma_2021,China,MIX3-H,Ma_2021_BGP_51,True,13.75,1,29.5-43.0
+Ma_2021,China,MIX3-H,Ma_2021_BGP_52,True,11.5,1,32.2-43.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_53,True,16.75,1,28.5-45.0
+Ma_2021,China,MIX3-H,Ma_2021_BGP_54,False,16.25,1,29.5-45.5
+Ma_2021,China,MIX3-H,Ma_2021_BGP_55,False,17.0,1,28.0-44.8
+Ma_2021,China,MIX3-H,Ma_2021_BGP_56,True,23.0,1,24.5-47.2
+Ma_2021,China,MIX3-H,Ma_2021_BGP_57,True,33.25,1,15.8-48.8
+Ma_2021,China,MIX3-H,Ma_2021_BGP_58,False,21.75,1,26.8-48.2
+Ma_2021,China,MIX3-H,Ma_2021_BGP_59,True,33.25,1,24.0-57.0
+Shi_2021,China,MIX3-H,Shi_2021_Batch_1,True,30.75,2,21.8-46.8; 50.5-55.8
+Shi_2021,China,MIX3-H,Shi_2021_Batch_2,True,23.0,2,29.8-44.0; 49.5-57.8
+Shi_2021,China,MIX3-H,Shi_2021_Batch_3,True,22.25,2,30.2-43.5; 49.0-57.5
+Shi_2021,China,MIX3-H,Shi_2021_Batch_4,True,20.75,2,30.8-43.2; 49.8-57.5
+Shi_2021,China,MIX3-H,Shi_2021_Batch_5,True,17.75,2,30.0-44.0; 52.2-55.5
+Shi_2021,China,MIX3-H,Shi_2021_Batch_6,True,37.0,2,15.0-43.5; 49.8-57.8
+Shi_2021,China,MIX3-H,Shi_2021_Batch_7,True,22.0,2,30.0-43.8; 49.8-57.5
+Jing_2017,China,MIX3-H,Jing_2017_Batch_1,True,23.75,1,24.8-48.2
+Jing_2017,China,MIX3-H,Jing_2017_Batch_2,True,23.5,1,25.2-48.5
+Jing_2017,China,INT-rnd,Jing_2017_CSTR_1,True,9.5,1,30.5-39.8
+Jing_2017,China,INT-rnd,Jing_2017_CSTR_2,True,9.25,1,31.2-40.2
+Li_2020,China,INT-rnd,Li_2020_BGP_1,True,9.25,1,29.8-38.8
+Li_2020,China,INT-rnd,Li_2020_BGP_2,True,9.5,1,30.8-40.0
+Li_2020,China,INT-rnd,Li_2020_BGP_3,True,9.25,1,30.5-39.5
+Li_2020,China,INT-rnd,Li_2020_BGP_4,True,9.5,1,32.0-41.2
+Chen_2020,China,INT-rnd,Chen_2020_Batch_1,True,9.25,1,28.5-37.5
+Chen_2020,China,INT-rnd,Chen_2020_Batch_2,True,9.25,1,29.0-38.0
+Chen_2020,China,INT-rnd,Chen_2020_Batch_3,True,9.25,1,28.8-37.8
+Zhang_2020,China,INT-rnd,Zhang_2020_Batch_1,True,9.5,1,28.2-37.5
+Zhang_2020,China,INT-rnd,Zhang_2020_Batch_2,True,9.25,1,29.5-38.5
+Zhang_2020,China,INT-rnd,Zhang_2020_Batch_3,True,9.5,1,29.8-39.0
+Zhang_2020,China,INT-rnd,Zhang_2020_Batch_4,True,9.5,1,30.0-39.2
+Zhang_2020,China,INT-rnd,Zhang_2020_Batch_5,True,9.25,1,31.5-40.5
+Zhang_2020,China,INT-rnd,Zhang_2020_Batch_6,False,9.5,1,27.5-36.8
+Zhang_2020,China,INT-rnd,Zhang_2020_Batch_7,True,9.5,1,31.0-40.2
+Zhang_2020,China,INT-rnd,Zhang_2020_Batch_8,True,9.25,1,29.8-38.8
+Zhang_2020,China,INT-rnd,Zhang_2020_Batch_9,True,9.25,1,29.2-38.2
+Zhang_2020,China,INT-rnd,Zhang_2020_Batch_10,True,9.5,1,29.0-38.2
+Zhang_2020,China,INT-rnd,Zhang_2020_Batch_11,True,9.25,1,29.2-38.2
+Zhang_2020,China,INT-rnd,Zhang_2020_Batch_12,True,9.25,1,30.5-39.5
+Zhang_2020,China,INT-rnd,Zhang_2020_CSTR_1,True,9.25,1,30.8-39.8
+Zhang_2020,China,INT-rnd,Zhang_2020_CSTR_2,True,9.5,1,30.8-40.0
+Zhang_2020,China,INT-rnd,Zhang_2020_CSTR_3,False,9.5,1,29.0-38.2
+Zhang_2020,China,INT-rnd,Zhang_2020_CSTR_4,False,9.25,1,29.2-38.2
+Chen_2020,China,INT-rnd,Chen_2020_CSTR_1,False,9.5,1,37.5-46.8
+Jia_2018,China,INT-rnd,Jia_2018_Batch_1,False,9.5,1,36.5-45.8
+Jia_2018,China,INT-rnd,Jia_2018_Batch_2,False,9.5,1,44.5-53.8
+Jia_2018,China,INT-rnd,Jia_2018_Batch_3,False,9.25,1,37.8-46.8
+Jia_2018,China,INT-rnd,Jia_2018_Batch_4,False,9.25,1,35.5-44.5
+Jia_2018,China,INT-rnd,Jia_2018_Batch_5,False,9.25,1,43.0-52.0
+Jia_2018,China,INT-rnd,Jia_2018_Batch_6,False,9.5,1,39.2-48.5
+Jia_2018,China,INT-rnd,Jia_2018_Batch_7,False,9.25,1,39.8-48.8
+Jia_2018,China,INT-rnd,Jia_2018_Batch_8,False,9.5,1,41.2-50.5
+Jia_2018,China,INT-rnd,Jia_2018_Batch_9,False,9.5,1,45.0-54.2
+Jia_2018,China,INT-rnd,Jia_2018_Batch_10,False,9.5,1,41.0-50.2
+Jia_2018,China,INT-rnd,Jia_2018_Batch_11,False,9.25,1,41.5-50.5
+Jia_2018,China,INT-rnd,Jia_2018_Batch_12,False,9.5,1,44.0-53.2
+Jia_2018,China,INT-rnd,Jia_2018_Batch_13,False,9.5,1,43.2-52.5
+Jia_2018,China,INT-rnd,Jia_2018_Batch_14,False,9.25,1,43.5-52.5
+Jia_2018,China,INT-rnd,Jia_2018_Batch_15,False,9.5,1,36.0-45.2
+Jia_2018,China,INT-rnd,Jia_2018_Batch_16,False,9.5,1,47.2-56.5
+Ma_2021,China,INT-rnd,Ma_2021_BGP_1,True,9.5,1,30.0-39.2
+Ma_2021,China,INT-rnd,Ma_2021_BGP_2,True,9.5,1,30.0-39.2
+Ma_2021,China,INT-rnd,Ma_2021_BGP_3,True,9.25,1,33.0-42.0
+Ma_2021,China,INT-rnd,Ma_2021_BGP_4,True,9.5,1,33.0-42.2
+Ma_2021,China,INT-rnd,Ma_2021_BGP_5,True,9.5,1,32.0-41.2
+Ma_2021,China,INT-rnd,Ma_2021_BGP_6,False,9.5,1,30.2-39.5
+Ma_2021,China,INT-rnd,Ma_2021_BGP_7,False,9.25,1,31.0-40.0
+Ma_2021,China,INT-rnd,Ma_2021_BGP_8,True,9.5,1,33.5-42.8
+Ma_2021,China,INT-rnd,Ma_2021_BGP_9,False,9.5,1,34.2-43.5
+Ma_2021,China,INT-rnd,Ma_2021_BGP_10,False,9.25,1,29.0-38.0
+Ma_2021,China,INT-rnd,Ma_2021_BGP_11,False,9.5,1,29.0-38.2
+Ma_2021,China,INT-rnd,Ma_2021_BGP_12,True,9.25,1,31.8-40.8
+Ma_2021,China,INT-rnd,Ma_2021_BGP_13,True,9.5,1,31.8-41.0
+Ma_2021,China,INT-rnd,Ma_2021_BGP_14,True,9.25,1,31.5-40.5
+Ma_2021,China,INT-rnd,Ma_2021_BGP_15,True,9.5,1,31.2-40.5
+Ma_2021,China,INT-rnd,Ma_2021_BGP_16,False,9.25,1,35.2-44.2
+Ma_2021,China,INT-rnd,Ma_2021_BGP_17,False,9.5,1,34.8-44.0
+Ma_2021,China,INT-rnd,Ma_2021_BGP_18,True,9.25,1,33.0-42.0
+Ma_2021,China,INT-rnd,Ma_2021_BGP_19,True,9.25,1,30.8-39.8
+Ma_2021,China,INT-rnd,Ma_2021_BGP_20,True,9.5,1,29.5-38.8
+Ma_2021,China,INT-rnd,Ma_2021_BGP_21,True,9.25,1,28.5-37.5
+Ma_2021,China,INT-rnd,Ma_2021_BGP_22,True,9.5,1,29.0-38.2
+Ma_2021,China,INT-rnd,Ma_2021_BGP_23,True,9.25,1,29.8-38.8
+Ma_2021,China,INT-rnd,Ma_2021_BGP_24,False,9.5,1,29.0-38.2
+Ma_2021,China,INT-rnd,Ma_2021_BGP_25,True,9.25,1,34.5-43.5
+Ma_2021,China,INT-rnd,Ma_2021_BGP_26,True,9.5,1,31.2-40.5
+Ma_2021,China,INT-rnd,Ma_2021_BGP_27,False,9.5,1,29.2-38.5
+Ma_2021,China,INT-rnd,Ma_2021_BGP_28,False,9.25,1,29.5-38.5
+Ma_2021,China,INT-rnd,Ma_2021_BGP_29,False,9.5,1,30.5-39.8
+Ma_2021,China,INT-rnd,Ma_2021_BGP_30,False,9.25,1,29.2-38.2
+Ma_2021,China,INT-rnd,Ma_2021_BGP_31,False,9.25,1,29.8-38.8
+Ma_2021,China,INT-rnd,Ma_2021_BGP_32,True,9.25,1,30.2-39.2
+Ma_2021,China,INT-rnd,Ma_2021_BGP_33,False,9.25,1,32.5-41.5
+Ma_2021,China,INT-rnd,Ma_2021_BGP_34,False,9.5,1,29.8-39.0
+Ma_2021,China,INT-rnd,Ma_2021_BGP_35,False,9.5,1,29.5-38.8
+Ma_2021,China,INT-rnd,Ma_2021_BGP_36,False,9.5,1,28.5-37.8
+Ma_2021,China,INT-rnd,Ma_2021_BGP_37,True,9.5,1,32.8-42.0
+Ma_2021,China,INT-rnd,Ma_2021_BGP_38,True,9.5,1,31.5-40.8
+Ma_2021,China,INT-rnd,Ma_2021_BGP_39,False,9.5,1,29.5-38.8
+Ma_2021,China,INT-rnd,Ma_2021_BGP_40,True,9.5,1,30.8-40.0
+Ma_2021,China,INT-rnd,Ma_2021_BGP_41,False,9.5,1,29.0-38.2
+Ma_2021,China,INT-rnd,Ma_2021_BGP_42,True,9.5,1,29.2-38.5
+Ma_2021,China,INT-rnd,Ma_2021_BGP_43,False,9.25,1,33.5-42.5
+Ma_2021,China,INT-rnd,Ma_2021_BGP_44,False,9.5,1,31.2-40.5
+Ma_2021,China,INT-rnd,Ma_2021_BGP_45,False,9.5,1,27.8-37.0
+Ma_2021,China,INT-rnd,Ma_2021_BGP_46,True,9.25,1,30.0-39.0
+Ma_2021,China,INT-rnd,Ma_2021_BGP_47,True,9.5,1,28.8-38.0
+Ma_2021,China,INT-rnd,Ma_2021_BGP_48,False,9.25,1,29.5-38.5
+Ma_2021,China,INT-rnd,Ma_2021_BGP_49,False,9.25,1,31.0-40.0
+Ma_2021,China,INT-rnd,Ma_2021_BGP_50,True,9.5,1,30.8-40.0
+Ma_2021,China,INT-rnd,Ma_2021_BGP_51,True,9.25,1,33.2-42.2
+Ma_2021,China,INT-rnd,Ma_2021_BGP_52,True,9.25,1,35.2-44.2
+Ma_2021,China,INT-rnd,Ma_2021_BGP_53,True,9.25,1,31.8-40.8
+Ma_2021,China,INT-rnd,Ma_2021_BGP_54,False,9.25,1,32.0-41.0
+Ma_2021,China,INT-rnd,Ma_2021_BGP_55,False,9.25,1,28.8-37.8
+Ma_2021,China,INT-rnd,Ma_2021_BGP_56,True,9.25,1,29.5-38.5
+Ma_2021,China,INT-rnd,Ma_2021_BGP_57,False,9.25,1,28.2-37.2
+Ma_2021,China,INT-rnd,Ma_2021_BGP_58,False,9.25,1,29.2-38.2
+Ma_2021,China,INT-rnd,Ma_2021_BGP_59,False,9.5,1,35.5-44.8
+Shi_2021,China,INT-rnd,Shi_2021_Batch_1,True,9.25,1,31.2-40.2
+Shi_2021,China,INT-rnd,Shi_2021_Batch_2,True,9.5,1,28.8-38.0
+Shi_2021,China,INT-rnd,Shi_2021_Batch_3,True,9.5,1,28.8-38.0
+Shi_2021,China,INT-rnd,Shi_2021_Batch_4,True,9.25,1,29.8-38.8
+Shi_2021,China,INT-rnd,Shi_2021_Batch_5,True,9.5,1,28.8-38.0
+Shi_2021,China,INT-rnd,Shi_2021_Batch_6,True,9.5,1,29.8-39.0
+Shi_2021,China,INT-rnd,Shi_2021_Batch_7,True,9.25,1,28.8-37.8
+Jing_2017,China,INT-rnd,Jing_2017_Batch_1,True,9.5,1,28.5-37.8
+Jing_2017,China,INT-rnd,Jing_2017_Batch_2,True,9.25,1,35.2-44.2
+Jing_2017,China,MIX2-rnd,Jing_2017_CSTR_1,True,5.5,1,31.8-37.0
+Jing_2017,China,MIX2-rnd,Jing_2017_CSTR_2,True,5.75,1,31.5-37.0
+Li_2020,China,MIX2-rnd,Li_2020_BGP_1,True,5.5,1,34.8-40.0
+Li_2020,China,MIX2-rnd,Li_2020_BGP_2,True,5.5,1,35.5-40.8
+Li_2020,China,MIX2-rnd,Li_2020_BGP_3,True,5.75,1,35.8-41.2
+Li_2020,China,MIX2-rnd,Li_2020_BGP_4,True,5.5,1,35.8-41.0
+Chen_2020,China,MIX2-rnd,Chen_2020_Batch_1,False,5.75,1,28.2-33.8
+Chen_2020,China,MIX2-rnd,Chen_2020_Batch_2,False,5.75,1,28.5-34.0
+Chen_2020,China,MIX2-rnd,Chen_2020_Batch_3,False,5.75,1,28.2-33.8
+Zhang_2020,China,MIX2-rnd,Zhang_2020_Batch_1,False,5.75,1,29.0-34.5
+Zhang_2020,China,MIX2-rnd,Zhang_2020_Batch_2,False,5.5,1,29.8-35.0
+Zhang_2020,China,MIX2-rnd,Zhang_2020_Batch_3,False,5.75,1,29.5-35.0
+Zhang_2020,China,MIX2-rnd,Zhang_2020_Batch_4,True,5.75,1,32.8-38.2
+Zhang_2020,China,MIX2-rnd,Zhang_2020_Batch_5,False,5.5,1,30.0-35.2
+Zhang_2020,China,MIX2-rnd,Zhang_2020_Batch_6,False,5.5,1,28.8-34.0
+Zhang_2020,China,MIX2-rnd,Zhang_2020_Batch_7,False,5.75,1,30.0-35.5
+Zhang_2020,China,MIX2-rnd,Zhang_2020_Batch_8,False,5.75,1,29.5-35.0
+Zhang_2020,China,MIX2-rnd,Zhang_2020_Batch_9,False,5.75,1,30.0-35.5
+Zhang_2020,China,MIX2-rnd,Zhang_2020_Batch_10,False,5.5,1,30.0-35.2
+Zhang_2020,China,MIX2-rnd,Zhang_2020_Batch_11,False,5.75,1,29.5-35.0
+Zhang_2020,China,MIX2-rnd,Zhang_2020_Batch_12,False,5.5,1,30.0-35.2
+Zhang_2020,China,MIX2-rnd,Zhang_2020_CSTR_1,False,5.75,1,30.5-36.0
+Zhang_2020,China,MIX2-rnd,Zhang_2020_CSTR_2,False,5.75,1,31.0-36.5
+Zhang_2020,China,MIX2-rnd,Zhang_2020_CSTR_3,False,5.5,1,31.0-36.2
+Zhang_2020,China,MIX2-rnd,Zhang_2020_CSTR_4,False,5.75,1,30.8-36.2
+Chen_2020,China,MIX2-rnd,Chen_2020_CSTR_1,False,3.5,1,53.2-56.5
+Jia_2018,China,MIX2-rnd,Jia_2018_Batch_1,True,7.25,2,34.5-39.2; 53.2-55.2
+Jia_2018,China,MIX2-rnd,Jia_2018_Batch_2,False,3.5,1,53.2-56.5
+Jia_2018,China,MIX2-rnd,Jia_2018_Batch_3,True,7.5,2,34.2-39.0; 53.2-55.5
+Jia_2018,China,MIX2-rnd,Jia_2018_Batch_4,True,7.0,2,34.8-39.8; 54.0-55.5
+Jia_2018,China,MIX2-rnd,Jia_2018_Batch_5,False,3.25,1,52.5-55.5
+Jia_2018,China,MIX2-rnd,Jia_2018_Batch_6,False,3.25,1,52.8-55.8
+Jia_2018,China,MIX2-rnd,Jia_2018_Batch_7,False,6.5,2,36.2-39.2; 52.8-55.8
+Jia_2018,China,MIX2-rnd,Jia_2018_Batch_8,False,3.25,1,53.2-56.2
+Jia_2018,China,MIX2-rnd,Jia_2018_Batch_9,False,3.25,1,53.0-56.0
+Jia_2018,China,MIX2-rnd,Jia_2018_Batch_10,False,3.5,1,52.8-56.0
+Jia_2018,China,MIX2-rnd,Jia_2018_Batch_11,False,3.25,1,52.8-55.8
+Jia_2018,China,MIX2-rnd,Jia_2018_Batch_12,True,3.5,1,53.0-56.2
+Jia_2018,China,MIX2-rnd,Jia_2018_Batch_13,True,3.5,1,53.2-56.5
+Jia_2018,China,MIX2-rnd,Jia_2018_Batch_14,True,6.75,2,34.5-38.2; 53.2-55.8
+Jia_2018,China,MIX2-rnd,Jia_2018_Batch_15,True,5.5,1,35.0-40.2
+Jia_2018,China,MIX2-rnd,Jia_2018_Batch_16,False,3.5,1,53.0-56.2
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_1,True,5.75,1,34.2-39.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_2,True,5.75,1,34.2-39.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_3,False,5.75,1,36.0-41.5
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_4,False,5.75,1,34.5-40.0
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_5,True,5.75,1,35.0-40.5
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_6,False,5.5,1,30.8-36.0
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_7,False,5.5,1,31.0-36.2
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_8,True,5.5,1,31.2-36.5
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_9,False,5.5,1,35.5-40.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_10,False,5.75,1,29.5-35.0
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_11,False,5.75,1,29.8-35.2
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_12,True,5.75,1,35.0-40.5
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_13,False,5.75,1,35.5-41.0
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_14,True,5.5,1,33.5-38.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_15,False,5.5,1,36.8-42.0
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_16,True,5.75,1,35.0-40.5
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_17,False,5.75,1,35.5-41.0
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_18,True,5.75,1,35.2-40.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_19,True,5.5,1,35.5-40.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_20,True,5.5,1,30.2-35.5
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_21,True,5.5,1,33.5-38.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_22,True,5.75,1,34.8-40.2
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_23,True,5.75,1,33.0-38.5
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_24,False,5.5,1,34.5-39.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_25,True,5.75,1,33.5-39.0
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_26,False,5.5,1,34.5-39.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_27,False,5.75,1,34.8-40.2
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_28,False,5.75,1,32.0-37.5
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_29,False,5.5,1,34.0-39.2
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_30,False,5.75,1,32.0-37.5
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_31,False,5.75,1,32.8-38.2
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_32,True,5.5,1,33.5-38.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_33,False,5.75,1,33.0-38.5
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_34,False,5.5,1,35.5-40.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_35,False,5.75,1,36.0-41.5
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_36,False,5.5,1,30.5-35.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_37,True,5.75,1,33.2-38.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_38,True,5.5,1,36.0-41.2
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_39,False,5.75,1,32.5-38.0
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_40,False,5.75,1,34.2-39.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_41,False,5.75,1,34.2-39.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_42,False,5.5,1,34.5-39.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_43,False,5.75,1,34.5-40.0
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_44,False,5.75,1,34.2-39.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_45,False,5.75,1,31.8-37.2
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_46,True,5.5,1,34.5-39.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_47,True,5.75,1,32.0-37.5
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_48,False,5.5,1,31.0-36.2
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_49,False,5.5,1,33.5-38.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_50,True,5.5,1,33.5-38.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_51,True,5.5,1,34.8-40.0
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_52,True,5.75,1,35.0-40.5
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_53,True,5.5,1,34.2-39.5
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_54,False,5.75,1,35.2-40.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_55,False,5.5,1,32.0-37.2
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_56,True,5.75,1,34.0-39.5
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_57,False,5.75,1,29.2-34.8
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_58,False,5.75,1,35.0-40.5
+Ma_2021,China,MIX2-rnd,Ma_2021_BGP_59,False,5.5,1,34.0-39.2
+Shi_2021,China,MIX2-rnd,Shi_2021_Batch_1,False,5.75,1,28.5-34.0
+Shi_2021,China,MIX2-rnd,Shi_2021_Batch_2,True,5.5,1,30.0-35.2
+Shi_2021,China,MIX2-rnd,Shi_2021_Batch_3,False,5.5,1,28.5-33.8
+Shi_2021,China,MIX2-rnd,Shi_2021_Batch_4,False,5.5,1,29.2-34.5
+Shi_2021,China,MIX2-rnd,Shi_2021_Batch_5,False,5.5,1,27.5-32.8
+Shi_2021,China,MIX2-rnd,Shi_2021_Batch_6,False,5.75,1,27.2-32.8
+Shi_2021,China,MIX2-rnd,Shi_2021_Batch_7,False,5.5,1,29.5-34.8
+Jing_2017,China,MIX2-rnd,Jing_2017_Batch_1,False,5.5,1,29.2-34.5
+Jing_2017,China,MIX2-rnd,Jing_2017_Batch_2,False,5.75,1,29.2-34.8
+Jing_2017,China,SEL,Jing_2017_CSTR_1,True,27.25,1,21.2-48.2
+Jing_2017,China,SEL,Jing_2017_CSTR_2,True,24.5,1,22.5-46.8
+Li_2020,China,SEL,Li_2020_BGP_1,True,14.25,1,30.0-44.0
+Li_2020,China,SEL,Li_2020_BGP_2,True,13.0,1,31.0-43.8
+Li_2020,China,SEL,Li_2020_BGP_3,True,19.5,1,28.8-48.0
+Li_2020,China,SEL,Li_2020_BGP_4,True,17.25,1,29.8-46.8
+Chen_2020,China,SEL,Chen_2020_Batch_1,True,33.5,1,17.0-50.2
+Chen_2020,China,SEL,Chen_2020_Batch_2,True,29.75,1,18.8-48.2
+Chen_2020,China,SEL,Chen_2020_Batch_3,True,28.0,1,20.2-48.0
+Zhang_2020,China,SEL,Zhang_2020_Batch_1,True,17.25,1,25.5-42.5
+Zhang_2020,China,SEL,Zhang_2020_Batch_2,True,20.25,2,26.8-43.2; 51.8-55.0
+Zhang_2020,China,SEL,Zhang_2020_Batch_3,True,19.5,2,27.0-42.5; 51.8-55.2
+Zhang_2020,China,SEL,Zhang_2020_Batch_4,True,26.5,1,21.5-47.8
+Zhang_2020,China,SEL,Zhang_2020_Batch_5,True,29.75,2,23.5-46.0; 49.8-56.5
+Zhang_2020,China,SEL,Zhang_2020_Batch_6,True,25.0,2,25.0-45.2; 51.5-55.8
+Zhang_2020,China,SEL,Zhang_2020_Batch_7,True,20.5,2,26.5-43.2; 51.8-55.0
+Zhang_2020,China,SEL,Zhang_2020_Batch_8,True,32.0,2,20.8-48.5; 50.8-54.5
+Zhang_2020,China,SEL,Zhang_2020_Batch_9,True,22.0,1,23.5-45.2
+Zhang_2020,China,SEL,Zhang_2020_Batch_10,True,21.75,1,23.2-44.8
+Zhang_2020,China,SEL,Zhang_2020_Batch_11,True,36.75,1,18.8-55.2
+Zhang_2020,China,SEL,Zhang_2020_Batch_12,True,27.75,2,24.2-47.5; 50.5-54.5
+Zhang_2020,China,SEL,Zhang_2020_CSTR_1,True,19.75,1,25.8-45.2
+Zhang_2020,China,SEL,Zhang_2020_CSTR_2,True,18.25,1,26.5-44.5
+Zhang_2020,China,SEL,Zhang_2020_CSTR_3,False,25.0,2,24.5-45.0; 51.0-55.0
+Zhang_2020,China,SEL,Zhang_2020_CSTR_4,False,23.0,2,25.5-44.0; 51.0-55.0
+Chen_2020,China,SEL,Chen_2020_CSTR_1,False,5.0,1,52.5-57.2
+Jia_2018,China,SEL,Jia_2018_Batch_1,True,15.75,2,30.2-41.0; 52.0-56.5
+Jia_2018,China,SEL,Jia_2018_Batch_2,True,8.25,2,33.5-37.0; 52.8-57.0
+Jia_2018,China,SEL,Jia_2018_Batch_3,True,18.75,2,28.5-42.0; 52.0-56.8
+Jia_2018,China,SEL,Jia_2018_Batch_4,True,19.75,2,28.2-42.5; 52.2-57.2
+Jia_2018,China,SEL,Jia_2018_Batch_5,False,5.75,1,51.2-56.8
+Jia_2018,China,SEL,Jia_2018_Batch_6,True,18.0,2,31.5-43.2; 51.2-57.0
+Jia_2018,China,SEL,Jia_2018_Batch_7,True,19.0,2,32.2-45.2; 51.5-57.0
+Jia_2018,China,SEL,Jia_2018_Batch_8,True,14.5,2,34.0-43.0; 52.2-57.2
+Jia_2018,China,SEL,Jia_2018_Batch_9,False,5.25,1,52.0-57.0
+Jia_2018,China,SEL,Jia_2018_Batch_10,True,12.75,2,34.8-41.2; 51.5-57.2
+Jia_2018,China,SEL,Jia_2018_Batch_11,True,15.0,2,33.0-42.5; 51.8-56.8
+Jia_2018,China,SEL,Jia_2018_Batch_12,True,5.25,1,52.0-57.0
+Jia_2018,China,SEL,Jia_2018_Batch_13,True,15.25,2,34.2-43.0; 51.8-57.8
+Jia_2018,China,SEL,Jia_2018_Batch_14,True,16.75,2,30.0-41.0; 51.8-57.0
+Jia_2018,China,SEL,Jia_2018_Batch_15,True,14.75,2,32.0-44.0; 53.5-55.8
+Jia_2018,China,SEL,Jia_2018_Batch_16,False,5.5,1,52.0-57.2
+Ma_2021,China,SEL,Ma_2021_BGP_1,True,22.75,1,27.0-49.5
+Ma_2021,China,SEL,Ma_2021_BGP_2,True,23.5,1,25.5-48.8
+Ma_2021,China,SEL,Ma_2021_BGP_3,True,16.5,1,29.5-45.8
+Ma_2021,China,SEL,Ma_2021_BGP_4,True,21.25,1,27.5-48.5
+Ma_2021,China,SEL,Ma_2021_BGP_5,True,21.0,1,27.5-48.2
+Ma_2021,China,SEL,Ma_2021_BGP_6,False,23.5,1,25.5-48.8
+Ma_2021,China,SEL,Ma_2021_BGP_7,False,23.75,1,25.8-49.2
+Ma_2021,China,SEL,Ma_2021_BGP_8,True,22.5,1,27.0-49.2
+Ma_2021,China,SEL,Ma_2021_BGP_9,False,30.75,1,22.0-52.5
+Ma_2021,China,SEL,Ma_2021_BGP_10,True,26.5,1,24.0-50.2
+Ma_2021,China,SEL,Ma_2021_BGP_11,False,23.25,1,23.0-46.0
+Ma_2021,China,SEL,Ma_2021_BGP_12,True,19.0,1,28.0-46.8
+Ma_2021,China,SEL,Ma_2021_BGP_13,True,17.0,1,29.2-46.0
+Ma_2021,China,SEL,Ma_2021_BGP_14,True,12.5,1,28.5-40.8
+Ma_2021,China,SEL,Ma_2021_BGP_15,True,15.0,1,31.8-46.5
+Ma_2021,China,SEL,Ma_2021_BGP_16,True,18.25,1,29.0-47.0
+Ma_2021,China,SEL,Ma_2021_BGP_17,False,19.0,1,28.8-47.5
+Ma_2021,China,SEL,Ma_2021_BGP_18,True,20.75,1,27.8-48.2
+Ma_2021,China,SEL,Ma_2021_BGP_19,True,16.0,1,30.0-45.8
+Ma_2021,China,SEL,Ma_2021_BGP_20,True,15.5,1,30.2-45.5
+Ma_2021,China,SEL,Ma_2021_BGP_21,True,10.0,1,31.5-41.2
+Ma_2021,China,SEL,Ma_2021_BGP_22,True,11.5,1,31.2-42.5
+Ma_2021,China,SEL,Ma_2021_BGP_23,True,10.75,1,31.0-41.5
+Ma_2021,China,SEL,Ma_2021_BGP_24,False,20.0,1,25.8-45.5
+Ma_2021,China,SEL,Ma_2021_BGP_25,True,16.0,1,29.0-44.8
+Ma_2021,China,SEL,Ma_2021_BGP_26,True,14.0,1,30.2-44.0
+Ma_2021,China,SEL,Ma_2021_BGP_27,False,14.75,1,27.0-41.5
+Ma_2021,China,SEL,Ma_2021_BGP_28,False,12.75,1,31.0-43.5
+Ma_2021,China,SEL,Ma_2021_BGP_29,False,15.5,1,29.2-44.5
+Ma_2021,China,SEL,Ma_2021_BGP_30,False,9.25,1,33.5-42.5
+Ma_2021,China,SEL,Ma_2021_BGP_31,False,22.0,1,24.2-46.0
+Ma_2021,China,SEL,Ma_2021_BGP_32,True,13.0,1,28.8-41.5
+Ma_2021,China,SEL,Ma_2021_BGP_33,False,17.0,1,27.8-44.5
+Ma_2021,China,SEL,Ma_2021_BGP_34,False,12.75,1,31.5-44.0
+Ma_2021,China,SEL,Ma_2021_BGP_35,False,12.5,1,32.2-44.5
+Ma_2021,China,SEL,Ma_2021_BGP_36,False,12.5,2,24.0-26.0; 32.8-42.8
+Ma_2021,China,SEL,Ma_2021_BGP_37,True,19.75,1,26.8-46.2
+Ma_2021,China,SEL,Ma_2021_BGP_38,True,16.25,1,29.8-45.8
+Ma_2021,China,SEL,Ma_2021_BGP_39,False,18.25,1,27.2-45.2
+Ma_2021,China,SEL,Ma_2021_BGP_40,True,15.25,1,29.5-44.5
+Ma_2021,China,SEL,Ma_2021_BGP_41,False,17.5,1,27.8-45.0
+Ma_2021,China,SEL,Ma_2021_BGP_42,False,12.0,1,31.2-43.0
+Ma_2021,China,SEL,Ma_2021_BGP_43,True,13.75,1,30.2-43.8
+Ma_2021,China,SEL,Ma_2021_BGP_44,False,21.5,1,25.5-46.8
+Ma_2021,China,SEL,Ma_2021_BGP_45,False,15.0,1,30.5-45.2
+Ma_2021,China,SEL,Ma_2021_BGP_46,True,14.0,1,31.0-44.8
+Ma_2021,China,SEL,Ma_2021_BGP_47,True,22.25,1,23.0-45.0
+Ma_2021,China,SEL,Ma_2021_BGP_48,False,24.5,1,24.2-48.5
+Ma_2021,China,SEL,Ma_2021_BGP_49,False,28.75,1,20.0-48.5
+Ma_2021,China,SEL,Ma_2021_BGP_50,True,16.75,1,27.2-43.8
+Ma_2021,China,SEL,Ma_2021_BGP_51,True,13.75,1,29.5-43.0
+Ma_2021,China,SEL,Ma_2021_BGP_52,True,11.5,1,32.2-43.5
+Ma_2021,China,SEL,Ma_2021_BGP_53,True,16.75,1,28.5-45.0
+Ma_2021,China,SEL,Ma_2021_BGP_54,False,16.25,1,29.5-45.5
+Ma_2021,China,SEL,Ma_2021_BGP_55,False,17.0,1,28.0-44.8
+Ma_2021,China,SEL,Ma_2021_BGP_56,True,23.0,1,24.5-47.2
+Ma_2021,China,SEL,Ma_2021_BGP_57,True,33.25,1,15.8-48.8
+Ma_2021,China,SEL,Ma_2021_BGP_58,False,21.75,1,26.8-48.2
+Ma_2021,China,SEL,Ma_2021_BGP_59,True,33.25,1,24.0-57.0
+Shi_2021,China,SEL,Shi_2021_Batch_1,True,30.75,2,21.8-46.8; 50.5-55.8
+Shi_2021,China,SEL,Shi_2021_Batch_2,True,23.0,2,29.8-44.0; 49.5-57.8
+Shi_2021,China,SEL,Shi_2021_Batch_3,True,22.25,2,30.2-43.5; 49.0-57.5
+Shi_2021,China,SEL,Shi_2021_Batch_4,True,20.75,2,30.8-43.2; 49.8-57.5
+Shi_2021,China,SEL,Shi_2021_Batch_5,True,17.75,2,30.0-44.0; 52.2-55.5
+Shi_2021,China,SEL,Shi_2021_Batch_6,True,37.0,2,15.0-43.5; 49.8-57.8
+Shi_2021,China,SEL,Shi_2021_Batch_7,True,22.0,2,30.0-43.8; 49.8-57.5
+Jing_2017,China,SEL,Jing_2017_Batch_1,True,23.75,1,24.8-48.2
+Jing_2017,China,SEL,Jing_2017_Batch_2,True,23.5,1,25.2-48.5
+Campanaro_2018,Denmark,INT,Campanaro_2018_BGP_1,True,23.25,1,22.0-45.0
+Campanaro_2018,Denmark,INT,Campanaro_2018_BGP_2,True,23.25,1,36.8-59.8
+Campanaro_2018,Denmark,INT,Campanaro_2018_BGP_3,True,23.5,1,23.5-46.8
+Campanaro_2018,Denmark,INT,Campanaro_2018_BGP_4,True,23.5,1,41.8-65.0
+Campanaro_2018,Denmark,INT,Campanaro_2018_BGP_5,True,23.25,1,39.2-62.2
+Campanaro_2018,Denmark,INT,Campanaro_2018_BGP_6,True,23.25,1,23.8-46.8
+Campanaro_2018,Denmark,INT,Campanaro_2018_BGP_7,True,23.25,1,29.8-52.8
+Campanaro_2018,Denmark,INT,Campanaro_2018_BGP_8,True,23.25,1,22.0-45.0
+Campanaro_2018,Denmark,INT,Campanaro_2018_BGP_9,True,23.25,1,23.5-46.5
+Campanaro_2018,Denmark,INT,Campanaro_2018_BGP_10,True,23.25,1,22.5-45.5
+Campanaro_2018,Denmark,INT,Campanaro_2018_BGP_11,True,23.5,1,38.8-62.0
+Campanaro_2018,Denmark,INT,Campanaro_2018_BGP_12,True,23.25,1,41.2-64.2
+Campanaro_2018,Denmark,INT,Campanaro_2018_BGP_13,True,23.25,1,34.2-57.2
+Campanaro_2018,Denmark,INT,Campanaro_2018_BGP_14,True,23.25,1,34.8-57.8
+Fontana_2018,Denmark,INT,Fontana_2018_CSTR_1,True,23.25,1,42.5-65.5
+Fontana_2018,Denmark,INT,Fontana_2018_CSTR_2,False,23.5,1,29.0-52.2
+Fontana_2018,Denmark,INT,Fontana_2018_CSTR_3,True,23.25,1,42.5-65.5
+Fontana_2018,Denmark,INT,Fontana_2018_CSTR_4,True,23.25,1,43.8-66.8
+Fontana_2018,Denmark,INT,Fontana_2018_CSTR_5,False,23.25,1,28.8-51.8
+Fontana_2018,Denmark,INT,Fontana_2018_CSTR_6,True,23.25,1,41.5-64.5
+Kougias_2018,Denmark,INT,Kougias_2018_CSTR_1,True,23.5,1,33.2-56.5
+Kougias_2018,Denmark,INT,Kougias_2018_CSTR_2,False,23.25,1,29.0-52.0
+Kougias_2018,Denmark,INT,Kougias_2018_CSTR_3,False,23.25,1,30.0-53.0
+Campanaro_2016,Denmark,INT,Campanaro_2016_CSTR_1,True,23.25,1,31.2-54.2
+Campanaro_2016,Denmark,INT,Campanaro_2016_CSTR_2,True,23.25,1,32.8-55.8
+Campanaro_2016,Denmark,INT,Campanaro_2016_CSTR_3,True,23.25,1,31.8-54.8
+Campanaro_2016,Denmark,INT,Campanaro_2016_CSTR_4,False,23.5,1,29.5-52.8
+Campanaro_2016,Denmark,INT,Campanaro_2016_CSTR_5,False,23.25,1,30.5-53.5
+Campanaro_2016,Denmark,INT,Campanaro_2016_CSTR_6,False,23.25,1,30.0-53.0
+Campanaro_2016,Denmark,INT,Campanaro_2016_CSTR_7,False,23.25,1,29.8-52.8
+Campanaro_2016,Denmark,INT,Campanaro_2016_CSTR_8,False,23.25,1,28.2-51.2
+Campanaro_2016,Denmark,INT,Campanaro_2016_CSTR_9,False,23.5,1,28.2-51.5
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_1,True,23.25,1,37.5-60.5
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_2,True,23.25,1,42.5-65.5
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_3,True,23.25,1,38.0-61.0
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_4,True,23.25,1,42.5-65.5
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_5,True,23.5,1,41.8-65.0
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_6,True,23.5,1,43.2-66.5
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_7,True,23.5,1,39.2-62.5
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_8,True,23.25,1,39.0-62.0
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_9,True,23.5,1,34.5-57.8
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_10,True,23.25,1,43.0-66.0
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_11,True,23.25,1,38.8-61.8
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_12,True,23.25,1,43.5-66.5
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_13,True,23.25,1,39.0-62.0
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_14,True,23.5,1,42.0-65.2
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_15,True,23.5,1,38.5-61.8
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_16,True,23.25,1,41.5-64.5
+Kougias_2016,Denmark,INT,Kougias_2016_Batch_17,True,23.5,1,33.5-56.8
+Zhu_2019,Denmark,INT,Zhu_2019_CSTR_1,True,23.25,1,33.2-56.2
+Zhu_2019,Denmark,INT,Zhu_2019_CSTR_2,True,23.5,1,41.8-65.0
+Zhu_2019,Denmark,INT,Zhu_2019_CSTR_3,True,23.5,1,38.2-61.5
+Zhu_2019,Denmark,INT,Zhu_2019_CSTR_4,True,23.5,1,41.0-64.2
+Zhu_2019,Denmark,INT,Zhu_2019_CSTR_5,True,23.25,1,39.8-62.8
+Zhu_2019,Denmark,INT,Zhu_2019_CSTR_6,True,23.25,1,40.8-63.8
+Zhu_2019,Denmark,INT,Zhu_2019_CSTR_7,True,23.5,1,39.5-62.8
+Zhu_2019,Denmark,INT,Zhu_2019_CSTR_8,True,23.5,1,39.5-62.8
+Mosbaek_2016,Denmark,INT,Mosbaek_2016_Batch_1,True,23.25,1,38.8-61.8
+Mosbaek_2016,Denmark,INT,Mosbaek_2016_Batch_2,True,23.25,1,33.0-56.0
+Treu_2018,Denmark,INT,Treu_2018_CSTR_1,True,23.25,1,15.0-38.0
+Treu_2018,Denmark,INT,Treu_2018_CSTR_2,True,23.25,1,13.2-36.2
+Treu_2018,Denmark,INT,Treu_2018_CSTR_3,True,23.5,1,38.8-62.0
+Treu_2018,Denmark,INT,Treu_2018_CSTR_4,True,23.25,1,34.8-57.8
+Hao_2020,Denmark,INT,Hao_2020_Batch_1,True,23.25,1,31.0-54.0
+Hao_2020,Denmark,INT,Hao_2020_CSTR_1,True,23.25,1,30.0-53.0
+Hao_2020,Denmark,INT,Hao_2020_Batch_2,True,23.25,1,32.5-55.5
+Hao_2020,Denmark,INT,Hao_2020_CSTR_2,True,23.25,1,32.5-55.5
+Hao_2020,Denmark,INT,Hao_2020_Batch_3,True,23.25,1,24.5-47.5
+Hao_2020,Denmark,INT,Hao_2020_CSTR_3,True,23.5,1,22.0-45.2
+Hao_2020,Denmark,INT,Hao_2020_Batch_4,True,23.5,1,23.5-46.8
+Hao_2020,Denmark,INT,Hao_2020_CSTR_4,True,23.5,1,21.5-44.8
+Zhu_2020,Denmark,INT,Zhu_2020_CSTR_1,True,23.25,1,37.2-60.2
+Zhu_2020,Denmark,INT,Zhu_2020_CSTR_2,True,23.5,1,39.0-62.2
+Zhu_2020,Denmark,INT,Zhu_2020_CSTR_3,True,23.25,1,35.5-58.5
+Zhu_2020,Denmark,INT,Zhu_2020_CSTR_4,True,23.5,1,36.8-60.0
+Zhu_2020,Denmark,INT,Zhu_2020_CSTR_5,True,23.25,1,38.8-61.8
+Zhu_2020,Denmark,INT,Zhu_2020_CSTR_6,True,23.25,1,39.8-62.8
+Zhu_2020,Denmark,INT,Zhu_2020_CSTR_7,True,23.5,1,37.0-60.2
+Zhu_2020,Denmark,INT,Zhu_2020_CSTR_8,True,23.25,1,39.2-62.2
+Zhu_2020,Denmark,INT,Zhu_2020_CSTR_9,True,23.5,1,37.5-60.8
+Yan_2020,Denmark,INT,Yan_2020_CSTR_1,True,23.5,1,32.5-55.8
+Yan_2020,Denmark,INT,Yan_2020_CSTR_2,True,23.5,1,30.2-53.5
+Yan_2020,Denmark,INT,Yan_2020_CSTR_3,True,23.5,1,28.2-51.5
+Yan_2020,Denmark,INT,Yan_2020_CSTR_4,True,23.5,1,33.8-57.0
+Yan_2020,Denmark,INT,Yan_2020_Batch_1,True,23.5,1,44.2-67.5
+Yan_2020,Denmark,INT,Yan_2020_Batch_2,True,23.25,1,41.5-64.5
+Yan_2020,Denmark,INT,Yan_2020_Batch_3,True,23.5,1,40.2-63.5
+Yan_2020,Denmark,INT,Yan_2020_Batch_4,True,23.25,1,42.0-65.0
+Yan_2020,Denmark,INT,Yan_2020_Batch_5,True,23.25,1,39.2-62.2
+Tsapekos_2021,Denmark,INT,Tsapekos_2021_CSTR_1,True,23.5,1,34.8-58.0
+Tsapekos_2021,Denmark,INT,Tsapekos_2021_CSTR_2,True,23.25,1,34.0-57.0
+Tsapekos_2021,Denmark,INT,Tsapekos_2021_CSTR_3,True,23.5,1,28.8-52.0
+Tsapekos_2021,Denmark,INT,Tsapekos_2021_CSTR_4,True,23.5,1,35.2-58.5
+Tsapekos_2021,Denmark,INT,Tsapekos_2021_CSTR_5,True,23.5,1,35.0-58.2
+DeBernardini_2022,Denmark,INT,DeBernardini_2022_CSTR_1,True,23.5,1,34.5-57.8
+DeBernardini_2022,Denmark,INT,DeBernardini_2022_CSTR_2,True,23.5,1,37.0-60.2
+DeBernardini_2022,Denmark,INT,DeBernardini_2022_CSTR_3,True,23.5,1,38.8-62.0
+DeBernardini_2022,Denmark,INT,DeBernardini_2022_CSTR_4,True,23.5,1,38.2-61.5
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_1,True,23.5,1,32.8-56.0
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_2,True,23.25,1,40.8-63.8
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_3,True,23.25,1,42.2-65.2
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_4,True,23.5,1,41.8-65.0
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_5,True,23.5,1,42.2-65.5
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_6,True,23.5,1,40.0-63.2
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_7,True,23.5,1,38.2-61.5
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_8,True,23.5,1,32.8-56.0
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_9,True,23.25,1,35.5-58.5
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_10,True,23.5,1,33.2-56.5
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_11,True,23.25,1,34.8-57.8
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_12,True,23.25,1,35.8-58.8
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_13,True,23.25,1,39.5-62.5
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_14,True,23.5,1,38.8-62.0
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_15,True,23.25,1,36.0-59.0
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_16,True,23.5,1,37.5-60.8
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_17,True,23.25,1,34.5-57.5
+Unpublished_np,Denmark,INT,Unpublished_np_Batch_18,True,23.25,1,32.8-55.8
+Campanaro_2018,Denmark,INT-H,Campanaro_2018_BGP_1,True,48.5,1,9.2-57.5
+Campanaro_2018,Denmark,INT-H,Campanaro_2018_BGP_2,False,14.75,1,41.0-55.5
+Campanaro_2018,Denmark,INT-H,Campanaro_2018_BGP_3,True,19.5,1,25.5-44.8
+Campanaro_2018,Denmark,INT-H,Campanaro_2018_BGP_4,True,29.5,1,38.8-68.0
+Campanaro_2018,Denmark,INT-H,Campanaro_2018_BGP_5,True,27.5,1,37.2-64.5
+Campanaro_2018,Denmark,INT-H,Campanaro_2018_BGP_6,True,31.75,1,19.5-51.0
+Campanaro_2018,Denmark,INT-H,Campanaro_2018_BGP_7,True,31.0,1,26.0-56.8
+Campanaro_2018,Denmark,INT-H,Campanaro_2018_BGP_8,True,26.25,1,20.5-46.5
+Campanaro_2018,Denmark,INT-H,Campanaro_2018_BGP_9,True,36.75,1,16.8-53.2
+Campanaro_2018,Denmark,INT-H,Campanaro_2018_BGP_10,True,46.75,1,10.8-57.2
+Campanaro_2018,Denmark,INT-H,Campanaro_2018_BGP_11,True,38.5,1,31.2-69.5
+Campanaro_2018,Denmark,INT-H,Campanaro_2018_BGP_12,True,38.0,1,32.2-70.0
+Campanaro_2018,Denmark,INT-H,Campanaro_2018_BGP_13,True,20.25,1,35.8-55.8
+Campanaro_2018,Denmark,INT-H,Campanaro_2018_BGP_14,True,21.25,1,35.8-56.8
+Fontana_2018,Denmark,INT-H,Fontana_2018_CSTR_1,True,37.75,1,32.5-70.0
+Fontana_2018,Denmark,INT-H,Fontana_2018_CSTR_2,True,29.5,1,26.0-55.2
+Fontana_2018,Denmark,INT-H,Fontana_2018_CSTR_3,True,34.5,1,35.8-70.0
+Fontana_2018,Denmark,INT-H,Fontana_2018_CSTR_4,True,37.75,1,32.5-70.0
+Fontana_2018,Denmark,INT-H,Fontana_2018_CSTR_5,False,27.0,1,26.8-53.5
+Fontana_2018,Denmark,INT-H,Fontana_2018_CSTR_6,True,36.75,1,33.5-70.0
+Kougias_2018,Denmark,INT-H,Kougias_2018_CSTR_1,True,43.75,1,23.0-66.5
+Kougias_2018,Denmark,INT-H,Kougias_2018_CSTR_2,False,19.25,1,31.0-50.0
+Kougias_2018,Denmark,INT-H,Kougias_2018_CSTR_3,True,26.25,1,28.5-54.5
+Campanaro_2016,Denmark,INT-H,Campanaro_2016_CSTR_1,False,18.5,1,33.8-52.0
+Campanaro_2016,Denmark,INT-H,Campanaro_2016_CSTR_2,True,24.25,1,32.2-56.2
+Campanaro_2016,Denmark,INT-H,Campanaro_2016_CSTR_3,False,17.25,1,34.8-51.8
+Campanaro_2016,Denmark,INT-H,Campanaro_2016_CSTR_4,False,17.75,1,32.5-50.0
+Campanaro_2016,Denmark,INT-H,Campanaro_2016_CSTR_5,False,22.0,1,31.0-52.8
+Campanaro_2016,Denmark,INT-H,Campanaro_2016_CSTR_6,False,16.75,1,33.2-49.8
+Campanaro_2016,Denmark,INT-H,Campanaro_2016_CSTR_7,False,21.75,1,30.5-52.0
+Campanaro_2016,Denmark,INT-H,Campanaro_2016_CSTR_8,False,19.25,1,30.2-49.2
+Campanaro_2016,Denmark,INT-H,Campanaro_2016_CSTR_9,False,22.0,1,29.0-50.8
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_1,True,20.0,1,39.2-59.0
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_2,True,18.0,1,45.2-63.0
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_3,True,16.25,1,41.5-57.5
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_4,True,12.25,1,48.0-60.0
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_5,True,23.5,1,41.8-65.0
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_6,True,25.5,1,42.2-67.5
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_7,True,19.5,1,41.2-60.5
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_8,True,25.75,1,37.8-63.2
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_9,True,28.75,1,32.0-60.5
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_10,True,18.25,1,45.5-63.5
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_11,True,26.75,1,37.0-63.5
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_12,True,28.75,1,40.8-69.2
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_13,True,29.25,1,36.0-65.0
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_14,True,22.0,1,42.8-64.5
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_15,True,29.5,1,35.5-64.8
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_16,True,18.5,1,43.8-62.0
+Kougias_2016,Denmark,INT-H,Kougias_2016_Batch_17,True,24.75,1,32.8-57.2
+Zhu_2019,Denmark,INT-H,Zhu_2019_CSTR_1,True,37.25,1,26.2-63.2
+Zhu_2019,Denmark,INT-H,Zhu_2019_CSTR_2,True,37.5,1,32.8-70.0
+Zhu_2019,Denmark,INT-H,Zhu_2019_CSTR_3,True,30.5,1,34.8-65.0
+Zhu_2019,Denmark,INT-H,Zhu_2019_CSTR_4,True,49.0,1,21.2-70.0
+Zhu_2019,Denmark,INT-H,Zhu_2019_CSTR_5,True,30.5,1,36.2-66.5
+Zhu_2019,Denmark,INT-H,Zhu_2019_CSTR_6,True,33.75,1,35.5-69.0
+Zhu_2019,Denmark,INT-H,Zhu_2019_CSTR_7,True,38.5,1,31.8-70.0
+Zhu_2019,Denmark,INT-H,Zhu_2019_CSTR_8,True,33.0,1,34.8-67.5
+Mosbaek_2016,Denmark,INT-H,Mosbaek_2016_Batch_1,True,17.25,1,41.8-58.8
+Mosbaek_2016,Denmark,INT-H,Mosbaek_2016_Batch_2,True,26.75,1,31.2-57.8
+Treu_2018,Denmark,INT-H,Treu_2018_CSTR_1,True,44.25,1,4.5-48.5
+Treu_2018,Denmark,INT-H,Treu_2018_CSTR_2,True,40.75,1,4.5-45.0
+Treu_2018,Denmark,INT-H,Treu_2018_CSTR_3,True,21.25,1,39.8-60.8
+Treu_2018,Denmark,INT-H,Treu_2018_CSTR_4,True,19.75,1,36.5-56.0
+Hao_2020,Denmark,INT-H,Hao_2020_Batch_1,True,41.0,1,22.0-62.8
+Hao_2020,Denmark,INT-H,Hao_2020_CSTR_1,True,26.75,1,28.2-54.8
+Hao_2020,Denmark,INT-H,Hao_2020_Batch_2,False,11.5,1,38.2-49.5
+Hao_2020,Denmark,INT-H,Hao_2020_CSTR_2,True,16.5,1,35.8-52.0
+Hao_2020,Denmark,INT-H,Hao_2020_Batch_3,True,33.25,1,19.5-52.5
+Hao_2020,Denmark,INT-H,Hao_2020_CSTR_3,True,31.0,1,18.2-49.0
+Hao_2020,Denmark,INT-H,Hao_2020_Batch_4,True,24.75,1,23.0-47.5
+Hao_2020,Denmark,INT-H,Hao_2020_CSTR_4,True,24.0,1,21.2-45.0
+Zhu_2020,Denmark,INT-H,Zhu_2020_CSTR_1,True,24.5,1,36.8-61.0
+Zhu_2020,Denmark,INT-H,Zhu_2020_CSTR_2,True,23.0,1,39.2-62.0
+Zhu_2020,Denmark,INT-H,Zhu_2020_CSTR_3,True,25.75,1,34.2-59.8
+Zhu_2020,Denmark,INT-H,Zhu_2020_CSTR_4,True,19.0,1,39.0-57.8
+Zhu_2020,Denmark,INT-H,Zhu_2020_CSTR_5,True,21.5,1,39.8-61.0
+Zhu_2020,Denmark,INT-H,Zhu_2020_CSTR_6,True,34.25,1,34.2-68.2
+Zhu_2020,Denmark,INT-H,Zhu_2020_CSTR_7,True,30.5,1,33.5-63.8
+Zhu_2020,Denmark,INT-H,Zhu_2020_CSTR_8,True,32.75,1,34.5-67.0
+Zhu_2020,Denmark,INT-H,Zhu_2020_CSTR_9,True,41.0,1,28.8-69.5
+Yan_2020,Denmark,INT-H,Yan_2020_CSTR_1,True,42.0,1,23.2-65.0
+Yan_2020,Denmark,INT-H,Yan_2020_CSTR_2,True,21.5,1,31.2-52.5
+Yan_2020,Denmark,INT-H,Yan_2020_CSTR_3,True,26.5,1,26.8-53.0
+Yan_2020,Denmark,INT-H,Yan_2020_CSTR_4,True,34.0,1,28.5-62.2
+Yan_2020,Denmark,INT-H,Yan_2020_Batch_1,True,30.0,1,40.2-70.0
+Yan_2020,Denmark,INT-H,Yan_2020_Batch_2,True,23.75,1,41.2-64.8
+Yan_2020,Denmark,INT-H,Yan_2020_Batch_3,True,20.0,1,42.0-61.8
+Yan_2020,Denmark,INT-H,Yan_2020_Batch_4,True,18.25,1,44.5-62.5
+Yan_2020,Denmark,INT-H,Yan_2020_Batch_5,True,24.25,1,38.8-62.8
+Tsapekos_2021,Denmark,INT-H,Tsapekos_2021_CSTR_1,True,45.5,1,23.8-69.0
+Tsapekos_2021,Denmark,INT-H,Tsapekos_2021_CSTR_2,True,16.5,1,37.5-53.8
+Tsapekos_2021,Denmark,INT-H,Tsapekos_2021_CSTR_3,True,36.0,1,22.5-58.2
+Tsapekos_2021,Denmark,INT-H,Tsapekos_2021_CSTR_4,True,27.0,1,33.5-60.2
+Tsapekos_2021,Denmark,INT-H,Tsapekos_2021_CSTR_5,True,24.5,1,34.5-58.8
+DeBernardini_2022,Denmark,INT-H,DeBernardini_2022_CSTR_1,True,26.5,1,33.0-59.2
+DeBernardini_2022,Denmark,INT-H,DeBernardini_2022_CSTR_2,True,28.5,1,34.5-62.8
+DeBernardini_2022,Denmark,INT-H,DeBernardini_2022_CSTR_3,True,32.5,1,34.2-66.5
+DeBernardini_2022,Denmark,INT-H,DeBernardini_2022_CSTR_4,True,28.0,1,36.0-63.8
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_1,True,65.0,1,5.2-70.0
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_2,True,32.25,1,36.2-68.2
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_3,True,27.25,1,40.2-67.2
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_4,True,34.75,1,35.5-70.0
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_5,True,30.5,1,38.8-69.0
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_6,True,36.75,1,33.5-70.0
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_7,True,41.0,1,29.2-70.0
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_8,True,32.0,1,28.5-60.2
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_9,False,15.25,1,39.5-54.5
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_10,True,26.0,1,32.0-57.8
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_11,False,15.25,1,38.8-53.8
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_12,False,15.0,1,40.0-54.8
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_13,True,24.75,1,38.8-63.2
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_14,True,21.5,1,39.8-61.0
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_15,True,22.25,1,36.5-58.5
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_16,True,17.25,1,40.5-57.5
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_17,True,31.75,1,30.2-61.8
+Unpublished_np,Denmark,INT-H,Unpublished_np_Batch_18,True,36.25,1,26.2-62.2
+Campanaro_2018,Denmark,MIX2,Campanaro_2018_BGP_1,True,32.25,1,19.0-51.0
+Campanaro_2018,Denmark,MIX2,Campanaro_2018_BGP_2,True,34.0,1,22.0-55.8
+Campanaro_2018,Denmark,MIX2,Campanaro_2018_BGP_3,True,32.25,1,20.5-52.5
+Campanaro_2018,Denmark,MIX2,Campanaro_2018_BGP_4,False,29.0,2,22.2-47.8; 53.5-56.5
+Campanaro_2018,Denmark,MIX2,Campanaro_2018_BGP_5,False,33.5,2,20.5-50.8; 53.5-56.2
+Campanaro_2018,Denmark,MIX2,Campanaro_2018_BGP_6,True,32.25,1,18.8-50.8
+Campanaro_2018,Denmark,MIX2,Campanaro_2018_BGP_7,True,32.25,1,18.5-50.5
+Campanaro_2018,Denmark,MIX2,Campanaro_2018_BGP_8,True,32.25,1,16.5-48.5
+Campanaro_2018,Denmark,MIX2,Campanaro_2018_BGP_9,True,32.25,1,16.0-48.0
+Campanaro_2018,Denmark,MIX2,Campanaro_2018_BGP_10,True,32.25,1,17.5-49.5
+Campanaro_2018,Denmark,MIX2,Campanaro_2018_BGP_11,True,32.25,2,21.5-50.5; 53.5-56.2
+Campanaro_2018,Denmark,MIX2,Campanaro_2018_BGP_12,False,18.5,2,28.8-43.8; 53.5-56.5
+Campanaro_2018,Denmark,MIX2,Campanaro_2018_BGP_13,True,34.25,2,20.5-52.2; 53.8-55.8
+Campanaro_2018,Denmark,MIX2,Campanaro_2018_BGP_14,True,34.25,2,20.5-52.2; 53.8-55.8
+Fontana_2018,Denmark,MIX2,Fontana_2018_CSTR_1,True,3.25,1,53.5-56.5
+Fontana_2018,Denmark,MIX2,Fontana_2018_CSTR_2,False,32.25,1,20.8-52.8
+Fontana_2018,Denmark,MIX2,Fontana_2018_CSTR_3,True,3.25,1,53.5-56.5
+Fontana_2018,Denmark,MIX2,Fontana_2018_CSTR_4,True,3.25,1,53.8-56.8
+Fontana_2018,Denmark,MIX2,Fontana_2018_CSTR_5,False,32.25,1,20.8-52.8
+Fontana_2018,Denmark,MIX2,Fontana_2018_CSTR_6,True,3.5,1,53.2-56.5
+Kougias_2018,Denmark,MIX2,Kougias_2018_CSTR_1,True,28.75,2,20.2-45.5; 53.5-56.5
+Kougias_2018,Denmark,MIX2,Kougias_2018_CSTR_2,True,34.5,2,14.2-46.0; 53.5-55.8
+Kougias_2018,Denmark,MIX2,Kougias_2018_CSTR_3,True,34.0,2,13.0-44.0; 53.8-56.2
+Campanaro_2016,Denmark,MIX2,Campanaro_2016_CSTR_1,False,32.25,1,20.5-52.5
+Campanaro_2016,Denmark,MIX2,Campanaro_2016_CSTR_2,True,34.0,2,18.8-50.0; 53.8-56.0
+Campanaro_2016,Denmark,MIX2,Campanaro_2016_CSTR_3,False,32.25,1,20.0-52.0
+Campanaro_2016,Denmark,MIX2,Campanaro_2016_CSTR_4,False,32.25,1,18.5-50.5
+Campanaro_2016,Denmark,MIX2,Campanaro_2016_CSTR_5,False,32.25,1,18.8-50.8
+Campanaro_2016,Denmark,MIX2,Campanaro_2016_CSTR_6,False,32.25,1,19.0-51.0
+Campanaro_2016,Denmark,MIX2,Campanaro_2016_CSTR_7,False,32.25,1,17.5-49.5
+Campanaro_2016,Denmark,MIX2,Campanaro_2016_CSTR_8,False,32.25,1,20.0-52.0
+Campanaro_2016,Denmark,MIX2,Campanaro_2016_CSTR_9,False,32.25,1,17.8-49.8
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_1,True,34.25,2,20.2-52.0; 53.8-55.8
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_2,True,3.5,1,53.0-56.2
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_3,True,33.0,2,20.8-50.2; 53.0-56.0
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_4,True,3.25,1,53.5-56.5
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_5,True,3.25,1,53.0-56.0
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_6,True,3.25,1,53.2-56.2
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_7,True,30.0,2,23.8-50.2; 53.0-56.0
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_8,True,3.25,1,53.2-56.2
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_9,True,23.75,2,26.0-46.2; 53.0-56.0
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_10,True,3.5,1,53.5-56.8
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_11,True,27.0,2,21.8-45.2; 53.5-56.5
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_12,True,3.5,1,53.2-56.5
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_13,True,25.5,2,23.2-45.2; 53.2-56.2
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_14,True,3.5,1,53.0-56.2
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_15,True,27.0,2,22.8-46.2; 53.5-56.5
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_16,True,3.25,1,53.5-56.5
+Kougias_2016,Denmark,MIX2,Kougias_2016_Batch_17,False,32.25,1,18.2-50.2
+Zhu_2019,Denmark,MIX2,Zhu_2019_CSTR_1,True,34.25,2,20.0-51.5; 53.8-56.0
+Zhu_2019,Denmark,MIX2,Zhu_2019_CSTR_2,True,3.25,1,53.8-56.8
+Zhu_2019,Denmark,MIX2,Zhu_2019_CSTR_3,True,33.75,2,22.0-52.2; 53.0-56.0
+Zhu_2019,Denmark,MIX2,Zhu_2019_CSTR_4,True,3.25,1,53.8-56.8
+Zhu_2019,Denmark,MIX2,Zhu_2019_CSTR_5,True,9.0,2,33.5-38.8; 53.0-56.2
+Zhu_2019,Denmark,MIX2,Zhu_2019_CSTR_6,True,3.25,1,53.8-56.8
+Zhu_2019,Denmark,MIX2,Zhu_2019_CSTR_7,True,3.5,1,53.5-56.8
+Zhu_2019,Denmark,MIX2,Zhu_2019_CSTR_8,True,5.0,2,36.2-37.8; 53.2-56.2
+Mosbaek_2016,Denmark,MIX2,Mosbaek_2016_Batch_1,True,34.5,1,21.0-55.2
+Mosbaek_2016,Denmark,MIX2,Mosbaek_2016_Batch_2,False,32.25,1,19.8-51.8
+Treu_2018,Denmark,MIX2,Treu_2018_CSTR_1,True,32.25,1,16.8-48.8
+Treu_2018,Denmark,MIX2,Treu_2018_CSTR_2,True,32.25,1,11.8-43.8
+Treu_2018,Denmark,MIX2,Treu_2018_CSTR_3,True,16.75,2,29.0-42.2; 53.5-56.5
+Treu_2018,Denmark,MIX2,Treu_2018_CSTR_4,True,33.75,2,19.0-51.0; 54.2-55.5
+Hao_2020,Denmark,MIX2,Hao_2020_Batch_1,True,32.25,1,21.8-53.8
+Hao_2020,Denmark,MIX2,Hao_2020_CSTR_1,True,32.25,1,21.5-53.5
+Hao_2020,Denmark,MIX2,Hao_2020_Batch_2,True,32.25,1,21.2-53.2
+Hao_2020,Denmark,MIX2,Hao_2020_CSTR_2,True,32.25,1,21.5-53.5
+Hao_2020,Denmark,MIX2,Hao_2020_Batch_3,True,32.25,1,20.5-52.5
+Hao_2020,Denmark,MIX2,Hao_2020_CSTR_3,True,32.25,1,19.2-51.2
+Hao_2020,Denmark,MIX2,Hao_2020_Batch_4,True,32.25,1,19.8-51.8
+Hao_2020,Denmark,MIX2,Hao_2020_CSTR_4,True,32.0,1,19.8-51.5
+Zhu_2020,Denmark,MIX2,Zhu_2020_CSTR_1,False,32.75,2,21.8-54.0; 54.5-54.5
+Zhu_2020,Denmark,MIX2,Zhu_2020_CSTR_2,True,34.5,1,21.5-55.8
+Zhu_2020,Denmark,MIX2,Zhu_2020_CSTR_3,False,32.25,1,21.2-53.2
+Zhu_2020,Denmark,MIX2,Zhu_2020_CSTR_4,False,32.75,1,21.8-54.2
+Zhu_2020,Denmark,MIX2,Zhu_2020_CSTR_5,True,34.0,1,21.8-55.5
+Zhu_2020,Denmark,MIX2,Zhu_2020_CSTR_6,True,32.5,2,22.8-51.8; 53.0-56.0
+Zhu_2020,Denmark,MIX2,Zhu_2020_CSTR_7,True,29.25,2,24.0-49.8; 53.0-56.0
+Zhu_2020,Denmark,MIX2,Zhu_2020_CSTR_8,True,32.0,2,22.8-51.2; 53.0-56.0
+Zhu_2020,Denmark,MIX2,Zhu_2020_CSTR_9,True,31.25,2,23.0-50.8; 53.0-56.0
+Yan_2020,Denmark,MIX2,Yan_2020_CSTR_1,True,29.75,2,21.8-48.0; 53.5-56.5
+Yan_2020,Denmark,MIX2,Yan_2020_CSTR_2,True,34.0,2,19.5-50.5; 53.8-56.2
+Yan_2020,Denmark,MIX2,Yan_2020_CSTR_3,True,34.5,2,19.5-51.0; 53.8-56.2
+Yan_2020,Denmark,MIX2,Yan_2020_CSTR_4,True,34.25,2,19.2-51.0; 54.0-56.0
+Yan_2020,Denmark,MIX2,Yan_2020_Batch_1,True,3.25,1,53.5-56.5
+Yan_2020,Denmark,MIX2,Yan_2020_Batch_2,True,3.25,1,53.8-56.8
+Yan_2020,Denmark,MIX2,Yan_2020_Batch_3,True,3.25,1,53.5-56.5
+Yan_2020,Denmark,MIX2,Yan_2020_Batch_4,True,3.25,1,53.5-56.5
+Yan_2020,Denmark,MIX2,Yan_2020_Batch_5,True,3.25,1,53.5-56.5
+Tsapekos_2021,Denmark,MIX2,Tsapekos_2021_CSTR_1,False,20.75,2,24.2-41.5; 53.5-56.5
+Tsapekos_2021,Denmark,MIX2,Tsapekos_2021_CSTR_2,False,3.25,1,53.2-56.2
+Tsapekos_2021,Denmark,MIX2,Tsapekos_2021_CSTR_3,True,34.5,2,20.8-52.2; 53.5-56.0
+Tsapekos_2021,Denmark,MIX2,Tsapekos_2021_CSTR_4,False,30.25,2,23.8-50.5; 53.5-56.5
+Tsapekos_2021,Denmark,MIX2,Tsapekos_2021_CSTR_5,False,29.5,2,23.8-49.8; 53.5-56.5
+DeBernardini_2022,Denmark,MIX2,DeBernardini_2022_CSTR_1,True,3.25,1,53.5-56.5
+DeBernardini_2022,Denmark,MIX2,DeBernardini_2022_CSTR_2,True,3.25,1,53.5-56.5
+DeBernardini_2022,Denmark,MIX2,DeBernardini_2022_CSTR_3,True,3.25,1,53.5-56.5
+DeBernardini_2022,Denmark,MIX2,DeBernardini_2022_CSTR_4,True,3.25,1,53.5-56.5
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_1,True,33.5,2,21.2-51.5; 53.8-56.5
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_2,True,3.25,1,53.2-56.2
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_3,True,3.25,1,53.8-56.8
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_4,True,3.25,1,53.5-56.5
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_5,True,3.25,1,53.8-56.8
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_6,True,3.25,1,53.5-56.5
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_7,True,3.25,1,53.5-56.5
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_8,True,33.0,1,22.2-55.0
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_9,True,32.75,1,22.5-55.0
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_10,True,31.25,2,24.5-52.0; 53.2-56.5
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_11,True,32.75,1,23.0-55.5
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_12,False,33.5,1,21.5-54.8
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_13,True,32.0,1,24.2-56.0
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_14,True,33.0,1,22.8-55.5
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_15,True,33.25,1,22.8-55.8
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_16,True,32.75,1,23.0-55.5
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_17,True,34.25,2,17.2-48.5; 53.8-56.2
+Unpublished_np,Denmark,MIX2,Unpublished_np_Batch_18,True,15.0,2,27.8-39.2; 53.5-56.5
+Campanaro_2018,Denmark,MIX2-H,Campanaro_2018_BGP_1,True,34.5,1,17.8-52.0
+Campanaro_2018,Denmark,MIX2-H,Campanaro_2018_BGP_2,True,12.0,1,32.2-44.0
+Campanaro_2018,Denmark,MIX2-H,Campanaro_2018_BGP_3,True,21.5,1,26.0-47.2
+Campanaro_2018,Denmark,MIX2-H,Campanaro_2018_BGP_4,False,12.25,2,30.5-39.8; 53.8-56.2
+Campanaro_2018,Denmark,MIX2-H,Campanaro_2018_BGP_5,False,10.5,2,31.8-39.5; 53.8-56.0
+Campanaro_2018,Denmark,MIX2-H,Campanaro_2018_BGP_6,True,27.25,1,21.2-48.2
+Campanaro_2018,Denmark,MIX2-H,Campanaro_2018_BGP_7,True,20.75,1,24.2-44.8
+Campanaro_2018,Denmark,MIX2-H,Campanaro_2018_BGP_8,True,27.0,1,19.2-46.0
+Campanaro_2018,Denmark,MIX2-H,Campanaro_2018_BGP_9,True,28.75,1,17.8-46.2
+Campanaro_2018,Denmark,MIX2-H,Campanaro_2018_BGP_10,True,26.0,1,20.5-46.2
+Campanaro_2018,Denmark,MIX2-H,Campanaro_2018_BGP_11,False,12.75,2,31.0-41.0; 53.8-56.0
+Campanaro_2018,Denmark,MIX2-H,Campanaro_2018_BGP_12,False,7.5,2,34.0-38.5; 53.8-56.2
+Campanaro_2018,Denmark,MIX2-H,Campanaro_2018_BGP_13,False,14.0,2,30.0-42.8; 54.5-55.2
+Campanaro_2018,Denmark,MIX2-H,Campanaro_2018_BGP_14,False,13.0,2,30.8-42.0; 54.2-55.5
+Fontana_2018,Denmark,MIX2-H,Fontana_2018_CSTR_1,True,3.0,1,53.8-56.5
+Fontana_2018,Denmark,MIX2-H,Fontana_2018_CSTR_2,False,16.25,1,28.8-44.8
+Fontana_2018,Denmark,MIX2-H,Fontana_2018_CSTR_3,True,3.0,1,53.5-56.2
+Fontana_2018,Denmark,MIX2-H,Fontana_2018_CSTR_4,True,3.0,1,53.8-56.5
+Fontana_2018,Denmark,MIX2-H,Fontana_2018_CSTR_5,False,17.0,1,28.2-45.0
+Fontana_2018,Denmark,MIX2-H,Fontana_2018_CSTR_6,True,3.0,1,53.5-56.2
+Kougias_2018,Denmark,MIX2-H,Kougias_2018_CSTR_1,True,13.25,2,27.8-38.0; 53.8-56.2
+Kougias_2018,Denmark,MIX2-H,Kougias_2018_CSTR_2,True,27.0,2,17.8-42.5; 53.8-55.5
+Kougias_2018,Denmark,MIX2-H,Kougias_2018_CSTR_3,True,20.25,2,19.5-37.2; 54.0-56.0
+Campanaro_2016,Denmark,MIX2-H,Campanaro_2016_CSTR_1,False,15.0,1,29.0-43.8
+Campanaro_2016,Denmark,MIX2-H,Campanaro_2016_CSTR_2,True,17.5,2,26.8-42.0; 54.0-55.8
+Campanaro_2016,Denmark,MIX2-H,Campanaro_2016_CSTR_3,False,17.0,1,27.5-44.2
+Campanaro_2016,Denmark,MIX2-H,Campanaro_2016_CSTR_4,False,17.0,1,26.2-43.0
+Campanaro_2016,Denmark,MIX2-H,Campanaro_2016_CSTR_5,False,15.75,1,27.0-42.5
+Campanaro_2016,Denmark,MIX2-H,Campanaro_2016_CSTR_6,False,18.0,1,26.0-43.8
+Campanaro_2016,Denmark,MIX2-H,Campanaro_2016_CSTR_7,False,22.0,1,22.8-44.5
+Campanaro_2016,Denmark,MIX2-H,Campanaro_2016_CSTR_8,False,17.0,1,27.5-44.2
+Campanaro_2016,Denmark,MIX2-H,Campanaro_2016_CSTR_9,False,21.75,1,23.0-44.5
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_1,False,10.0,2,31.8-40.2; 54.2-55.2
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_2,True,3.0,1,53.2-56.0
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_3,True,16.5,2,28.8-42.2; 53.2-55.8
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_4,True,3.0,1,53.5-56.2
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_5,True,3.0,1,53.2-56.0
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_6,True,2.75,1,53.5-56.0
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_7,True,11.0,2,33.0-41.0; 53.2-55.8
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_8,True,3.0,1,53.2-56.0
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_9,True,9.0,2,33.2-39.0; 53.2-56.0
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_10,True,3.0,1,53.8-56.5
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_11,True,11.5,2,29.5-37.8; 53.5-56.2
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_12,True,3.0,1,53.5-56.2
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_13,True,10.25,2,30.8-37.8; 53.2-56.0
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_14,True,3.0,1,53.2-56.0
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_15,True,9.75,2,31.2-37.8; 53.5-56.2
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_16,True,3.0,1,53.5-56.2
+Kougias_2016,Denmark,MIX2-H,Kougias_2016_Batch_17,False,21.25,1,23.8-44.8
+Zhu_2019,Denmark,MIX2-H,Zhu_2019_CSTR_1,True,14.25,2,29.8-41.8; 54.0-55.8
+Zhu_2019,Denmark,MIX2-H,Zhu_2019_CSTR_2,True,3.0,1,53.8-56.5
+Zhu_2019,Denmark,MIX2-H,Zhu_2019_CSTR_3,True,13.0,2,32.0-42.2; 53.5-55.8
+Zhu_2019,Denmark,MIX2-H,Zhu_2019_CSTR_4,True,3.0,1,53.8-56.5
+Zhu_2019,Denmark,MIX2-H,Zhu_2019_CSTR_5,True,5.5,2,35.0-37.2; 53.2-56.0
+Zhu_2019,Denmark,MIX2-H,Zhu_2019_CSTR_6,True,3.0,1,53.8-56.5
+Zhu_2019,Denmark,MIX2-H,Zhu_2019_CSTR_7,True,4.5,2,36.2-37.5; 53.8-56.5
+Zhu_2019,Denmark,MIX2-H,Zhu_2019_CSTR_8,True,3.0,1,53.5-56.2
+Mosbaek_2016,Denmark,MIX2-H,Mosbaek_2016_Batch_1,False,12.0,2,31.8-42.0; 53.8-55.0
+Mosbaek_2016,Denmark,MIX2-H,Mosbaek_2016_Batch_2,False,18.5,1,26.5-44.8
+Treu_2018,Denmark,MIX2-H,Treu_2018_CSTR_1,True,21.5,1,22.0-43.2
+Treu_2018,Denmark,MIX2-H,Treu_2018_CSTR_2,True,29.0,1,13.5-42.2
+Treu_2018,Denmark,MIX2-H,Treu_2018_CSTR_3,True,7.0,2,33.5-37.5; 53.8-56.2
+Treu_2018,Denmark,MIX2-H,Treu_2018_CSTR_4,False,13.25,1,28.5-41.5
+Hao_2020,Denmark,MIX2-H,Hao_2020_Batch_1,True,19.25,1,28.2-47.2
+Hao_2020,Denmark,MIX2-H,Hao_2020_CSTR_1,True,20.0,1,27.8-47.5
+Hao_2020,Denmark,MIX2-H,Hao_2020_Batch_2,True,15.0,1,30.0-44.8
+Hao_2020,Denmark,MIX2-H,Hao_2020_CSTR_2,True,11.75,1,31.8-43.2
+Hao_2020,Denmark,MIX2-H,Hao_2020_Batch_3,True,20.5,1,26.2-46.5
+Hao_2020,Denmark,MIX2-H,Hao_2020_CSTR_3,True,22.75,1,24.0-46.5
+Hao_2020,Denmark,MIX2-H,Hao_2020_Batch_4,True,31.75,1,20.0-51.5
+Hao_2020,Denmark,MIX2-H,Hao_2020_CSTR_4,True,22.5,1,24.5-46.8
+Zhu_2020,Denmark,MIX2-H,Zhu_2020_CSTR_1,False,7.75,1,34.0-41.5
+Zhu_2020,Denmark,MIX2-H,Zhu_2020_CSTR_2,False,11.5,1,32.0-43.2
+Zhu_2020,Denmark,MIX2-H,Zhu_2020_CSTR_3,False,8.25,1,33.2-41.2
+Zhu_2020,Denmark,MIX2-H,Zhu_2020_CSTR_4,False,8.0,1,33.8-41.5
+Zhu_2020,Denmark,MIX2-H,Zhu_2020_CSTR_5,False,11.75,1,32.0-43.5
+Zhu_2020,Denmark,MIX2-H,Zhu_2020_CSTR_6,True,14.75,2,31.2-43.2; 53.5-55.8
+Zhu_2020,Denmark,MIX2-H,Zhu_2020_CSTR_7,True,14.25,2,31.5-42.5; 53.2-56.0
+Zhu_2020,Denmark,MIX2-H,Zhu_2020_CSTR_8,True,14.0,2,31.5-42.8; 53.5-55.8
+Zhu_2020,Denmark,MIX2-H,Zhu_2020_CSTR_9,True,14.0,2,31.5-42.5; 53.2-55.8
+Yan_2020,Denmark,MIX2-H,Yan_2020_CSTR_1,True,14.75,2,29.0-40.8; 53.8-56.2
+Yan_2020,Denmark,MIX2-H,Yan_2020_CSTR_2,True,13.25,2,29.5-40.2; 54.0-56.0
+Yan_2020,Denmark,MIX2-H,Yan_2020_CSTR_3,True,12.5,2,30.0-40.2; 54.2-56.0
+Yan_2020,Denmark,MIX2-H,Yan_2020_CSTR_4,True,13.25,2,29.2-41.0; 54.5-55.5
+Yan_2020,Denmark,MIX2-H,Yan_2020_Batch_1,True,3.0,1,53.5-56.2
+Yan_2020,Denmark,MIX2-H,Yan_2020_Batch_2,True,3.0,1,53.8-56.5
+Yan_2020,Denmark,MIX2-H,Yan_2020_Batch_3,True,3.0,1,53.5-56.2
+Yan_2020,Denmark,MIX2-H,Yan_2020_Batch_4,True,3.0,1,53.8-56.5
+Yan_2020,Denmark,MIX2-H,Yan_2020_Batch_5,True,3.0,1,53.5-56.2
+Tsapekos_2021,Denmark,MIX2-H,Tsapekos_2021_CSTR_1,False,2.75,1,53.8-56.2
+Tsapekos_2021,Denmark,MIX2-H,Tsapekos_2021_CSTR_2,False,2.75,1,53.5-56.0
+Tsapekos_2021,Denmark,MIX2-H,Tsapekos_2021_CSTR_3,False,15.0,2,30.0-43.0; 54.0-55.5
+Tsapekos_2021,Denmark,MIX2-H,Tsapekos_2021_CSTR_4,False,15.75,2,30.8-43.5; 53.8-56.2
+Tsapekos_2021,Denmark,MIX2-H,Tsapekos_2021_CSTR_5,False,12.0,2,32.2-41.2; 53.8-56.2
+DeBernardini_2022,Denmark,MIX2-H,DeBernardini_2022_CSTR_1,True,3.0,1,53.8-56.5
+DeBernardini_2022,Denmark,MIX2-H,DeBernardini_2022_CSTR_2,True,3.0,1,53.8-56.5
+DeBernardini_2022,Denmark,MIX2-H,DeBernardini_2022_CSTR_3,True,3.0,1,53.8-56.5
+DeBernardini_2022,Denmark,MIX2-H,DeBernardini_2022_CSTR_4,True,3.0,1,53.8-56.5
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_1,True,17.5,2,29.0-43.8; 54.0-56.2
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_2,True,3.0,1,53.5-56.2
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_3,True,3.0,1,53.8-56.5
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_4,True,3.0,1,53.8-56.5
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_5,True,2.75,1,54.0-56.5
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_6,True,3.0,1,53.8-56.5
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_7,True,2.75,1,53.8-56.2
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_8,False,14.0,1,31.5-45.2
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_9,False,10.75,1,33.2-43.8
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_10,True,11.5,2,34.0-42.5; 53.8-56.2
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_11,False,10.25,1,34.0-44.0
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_12,False,10.75,1,32.2-42.8
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_13,True,14.0,2,33.8-45.0; 53.5-55.8
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_14,False,11.0,1,33.2-44.0
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_15,True,13.25,2,32.5-44.8; 54.5-55.0
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_16,False,11.75,1,33.2-44.8
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_17,True,19.75,2,24.2-41.5; 54.0-56.0
+Unpublished_np,Denmark,MIX2-H,Unpublished_np_Batch_18,True,2.75,1,53.8-56.2
+Campanaro_2018,Denmark,MIX3,Campanaro_2018_BGP_1,True,33.5,3,11.5-23.2; 26.5-45.8; 54.2-56.0
+Campanaro_2018,Denmark,MIX3,Campanaro_2018_BGP_2,True,36.75,3,11.0-24.8; 28.5-47.5; 53.2-56.5
+Campanaro_2018,Denmark,MIX3,Campanaro_2018_BGP_3,True,19.0,1,28.2-47.0
+Campanaro_2018,Denmark,MIX3,Campanaro_2018_BGP_4,False,20.5,2,30.5-46.5; 53.0-57.0
+Campanaro_2018,Denmark,MIX3,Campanaro_2018_BGP_5,True,43.25,2,7.8-46.5; 52.8-56.8
+Campanaro_2018,Denmark,MIX3,Campanaro_2018_BGP_6,True,19.0,1,26.0-44.8
+Campanaro_2018,Denmark,MIX3,Campanaro_2018_BGP_7,True,19.75,2,24.8-43.8; 54.8-55.0
+Campanaro_2018,Denmark,MIX3,Campanaro_2018_BGP_8,True,33.0,1,13.2-46.0
+Campanaro_2018,Denmark,MIX3,Campanaro_2018_BGP_9,True,38.25,1,7.2-45.2
+Campanaro_2018,Denmark,MIX3,Campanaro_2018_BGP_10,True,36.75,1,9.5-46.0
+Campanaro_2018,Denmark,MIX3,Campanaro_2018_BGP_11,False,41.75,3,6.8-26.8; 29.2-46.0; 52.8-57.0
+Campanaro_2018,Denmark,MIX3,Campanaro_2018_BGP_12,False,17.5,2,31.5-44.5; 53.0-57.0
+Campanaro_2018,Denmark,MIX3,Campanaro_2018_BGP_13,False,44.5,2,6.8-47.0; 53.0-56.8
+Campanaro_2018,Denmark,MIX3,Campanaro_2018_BGP_14,False,43.75,2,7.5-47.0; 53.0-56.8
+Fontana_2018,Denmark,MIX3,Fontana_2018_CSTR_1,True,12.25,2,32.0-39.8; 53.0-57.0
+Fontana_2018,Denmark,MIX3,Fontana_2018_CSTR_2,True,20.75,2,27.2-46.0; 54.2-55.8
+Fontana_2018,Denmark,MIX3,Fontana_2018_CSTR_3,True,17.0,2,30.2-42.8; 53.0-57.0
+Fontana_2018,Denmark,MIX3,Fontana_2018_CSTR_4,True,14.0,2,31.2-40.5; 53.0-57.2
+Fontana_2018,Denmark,MIX3,Fontana_2018_CSTR_5,True,20.0,2,27.2-46.0; 54.8-55.5
+Fontana_2018,Denmark,MIX3,Fontana_2018_CSTR_6,True,16.25,2,30.0-41.5; 52.8-57.0
+Kougias_2018,Denmark,MIX3,Kougias_2018_CSTR_1,True,40.0,2,8.8-44.2; 53.0-57.0
+Kougias_2018,Denmark,MIX3,Kougias_2018_CSTR_2,True,49.5,2,0.0-45.2; 52.8-56.5
+Kougias_2018,Denmark,MIX3,Kougias_2018_CSTR_3,True,48.75,2,0.2-44.8; 53.0-56.8
+Campanaro_2016,Denmark,MIX3,Campanaro_2016_CSTR_1,True,47.5,2,3.2-47.0; 53.0-56.2
+Campanaro_2016,Denmark,MIX3,Campanaro_2016_CSTR_2,True,42.75,2,7.0-45.2; 53.0-57.0
+Campanaro_2016,Denmark,MIX3,Campanaro_2016_CSTR_3,True,47.5,2,2.2-46.0; 53.2-56.5
+Campanaro_2016,Denmark,MIX3,Campanaro_2016_CSTR_4,True,49.0,2,1.5-46.8; 53.2-56.5
+Campanaro_2016,Denmark,MIX3,Campanaro_2016_CSTR_5,True,50.5,2,0.8-47.5; 53.2-56.5
+Campanaro_2016,Denmark,MIX3,Campanaro_2016_CSTR_6,True,49.5,2,0.0-45.8; 53.0-56.2
+Campanaro_2016,Denmark,MIX3,Campanaro_2016_CSTR_7,True,50.25,2,1.2-47.2; 53.0-56.8
+Campanaro_2016,Denmark,MIX3,Campanaro_2016_CSTR_8,True,48.75,2,2.0-47.0; 53.2-56.5
+Campanaro_2016,Denmark,MIX3,Campanaro_2016_CSTR_9,True,50.75,2,0.0-47.0; 53.0-56.2
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_1,True,46.5,2,5.8-47.8; 52.8-56.8
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_2,True,17.25,2,32.5-45.0; 52.5-56.8
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_3,True,35.0,3,9.8-25.0; 31.0-46.0; 52.5-56.5
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_4,True,17.5,2,32.2-45.0; 52.8-57.0
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_5,True,16.25,2,33.2-44.8; 52.5-56.8
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_6,True,10.0,2,36.0-41.5; 52.8-56.8
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_7,True,38.5,3,9.2-27.0; 30.2-46.2; 52.5-56.5
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_8,True,11.25,2,35.5-42.2; 52.8-56.8
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_9,True,16.0,2,33.0-44.2; 52.5-56.8
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_10,True,15.25,2,33.5-44.0; 53.0-57.2
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_11,True,27.5,3,12.2-21.2; 31.0-44.5; 52.8-57.0
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_12,True,11.75,2,35.2-42.2; 52.8-57.0
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_13,True,18.75,2,31.8-45.8; 52.5-56.8
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_14,True,15.0,2,33.8-44.0; 52.5-56.8
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_15,True,19.0,2,30.5-44.8; 52.8-57.0
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_16,True,14.25,2,32.8-42.2; 52.8-57.0
+Kougias_2016,Denmark,MIX3,Kougias_2016_Batch_17,True,49.25,2,1.8-47.0; 53.2-56.8
+Zhu_2019,Denmark,MIX3,Zhu_2019_CSTR_1,True,22.5,2,27.0-45.8; 53.2-56.5
+Zhu_2019,Denmark,MIX3,Zhu_2019_CSTR_2,True,13.0,2,31.8-40.2; 53.2-57.2
+Zhu_2019,Denmark,MIX3,Zhu_2019_CSTR_3,True,36.5,3,11.0-24.2; 28.2-47.0; 52.8-56.5
+Zhu_2019,Denmark,MIX3,Zhu_2019_CSTR_4,True,13.0,2,31.8-40.0; 53.0-57.2
+Zhu_2019,Denmark,MIX3,Zhu_2019_CSTR_5,True,21.25,2,29.5-46.0; 52.5-56.8
+Zhu_2019,Denmark,MIX3,Zhu_2019_CSTR_6,True,15.5,2,31.8-42.5; 53.0-57.2
+Zhu_2019,Denmark,MIX3,Zhu_2019_CSTR_7,True,19.25,2,28.8-43.2; 53.0-57.2
+Zhu_2019,Denmark,MIX3,Zhu_2019_CSTR_8,True,21.0,2,28.5-45.0; 52.8-56.8
+Mosbaek_2016,Denmark,MIX3,Mosbaek_2016_Batch_1,False,33.25,3,12.0-22.5; 28.2-47.0; 52.8-56.0
+Mosbaek_2016,Denmark,MIX3,Mosbaek_2016_Batch_2,False,32.75,3,16.0-26.2; 28.0-47.5; 53.8-56.0
+Treu_2018,Denmark,MIX3,Treu_2018_CSTR_1,True,46.5,2,0.8-44.5; 53.8-56.0
+Treu_2018,Denmark,MIX3,Treu_2018_CSTR_2,True,44.5,2,0.5-43.8; 54.5-55.2
+Treu_2018,Denmark,MIX3,Treu_2018_CSTR_3,True,23.0,3,14.8-20.2; 31.5-44.2; 53.0-57.0
+Treu_2018,Denmark,MIX3,Treu_2018_CSTR_4,True,48.5,2,2.5-46.8; 53.0-56.8
+Hao_2020,Denmark,MIX3,Hao_2020_Batch_1,True,19.0,1,27.2-46.0
+Hao_2020,Denmark,MIX3,Hao_2020_CSTR_1,True,21.0,2,27.0-46.0; 54.2-55.8
+Hao_2020,Denmark,MIX3,Hao_2020_Batch_2,True,20.75,2,27.8-46.5; 54.2-55.8
+Hao_2020,Denmark,MIX3,Hao_2020_CSTR_2,True,20.75,2,27.8-46.5; 54.2-55.8
+Hao_2020,Denmark,MIX3,Hao_2020_Batch_3,True,19.0,1,27.5-46.2
+Hao_2020,Denmark,MIX3,Hao_2020_CSTR_3,True,19.0,1,27.2-46.0
+Hao_2020,Denmark,MIX3,Hao_2020_Batch_4,True,19.0,1,27.5-46.2
+Hao_2020,Denmark,MIX3,Hao_2020_CSTR_4,True,19.25,1,27.0-46.0
+Zhu_2020,Denmark,MIX3,Zhu_2020_CSTR_1,True,21.5,2,28.0-46.8; 53.8-56.0
+Zhu_2020,Denmark,MIX3,Zhu_2020_CSTR_2,True,22.25,2,27.8-46.5; 53.5-56.5
+Zhu_2020,Denmark,MIX3,Zhu_2020_CSTR_3,True,21.5,2,27.8-46.5; 53.8-56.0
+Zhu_2020,Denmark,MIX3,Zhu_2020_CSTR_4,True,21.25,2,29.2-48.0; 53.5-55.5
+Zhu_2020,Denmark,MIX3,Zhu_2020_CSTR_5,True,22.0,2,28.8-47.5; 53.2-56.0
+Zhu_2020,Denmark,MIX3,Zhu_2020_CSTR_6,True,22.5,2,28.0-46.2; 52.8-56.5
+Zhu_2020,Denmark,MIX3,Zhu_2020_CSTR_7,True,22.0,2,28.2-46.0; 52.8-56.5
+Zhu_2020,Denmark,MIX3,Zhu_2020_CSTR_8,True,22.25,2,29.0-46.8; 52.5-56.5
+Zhu_2020,Denmark,MIX3,Zhu_2020_CSTR_9,True,22.0,2,29.0-46.5; 52.5-56.5
+Yan_2020,Denmark,MIX3,Yan_2020_CSTR_1,True,35.0,3,10.8-24.0; 29.0-46.0; 53.0-57.0
+Yan_2020,Denmark,MIX3,Yan_2020_CSTR_2,True,40.25,2,9.5-45.8; 53.2-56.8
+Yan_2020,Denmark,MIX3,Yan_2020_CSTR_3,True,30.0,3,13.8-21.0; 27.0-45.8; 53.5-56.8
+Yan_2020,Denmark,MIX3,Yan_2020_CSTR_4,True,33.5,3,12.2-22.8; 26.5-45.5; 53.5-56.8
+Yan_2020,Denmark,MIX3,Yan_2020_Batch_1,True,13.25,2,34.2-42.8; 52.8-57.0
+Yan_2020,Denmark,MIX3,Yan_2020_Batch_2,True,13.0,2,33.0-41.2; 53.0-57.2
+Yan_2020,Denmark,MIX3,Yan_2020_Batch_3,True,11.25,2,34.8-41.2; 52.8-57.0
+Yan_2020,Denmark,MIX3,Yan_2020_Batch_4,True,15.5,2,31.2-42.0; 53.0-57.2
+Yan_2020,Denmark,MIX3,Yan_2020_Batch_5,True,15.75,2,31.2-42.5; 53.0-57.0
+Tsapekos_2021,Denmark,MIX3,Tsapekos_2021_CSTR_1,False,32.75,3,13.0-27.0; 28.8-42.8; 53.0-57.0
+Tsapekos_2021,Denmark,MIX3,Tsapekos_2021_CSTR_2,False,21.0,2,27.5-44.0; 52.8-56.8
+Tsapekos_2021,Denmark,MIX3,Tsapekos_2021_CSTR_3,False,26.5,3,19.8-22.5; 25.2-44.8; 53.0-56.5
+Tsapekos_2021,Denmark,MIX3,Tsapekos_2021_CSTR_4,False,22.75,2,27.8-46.0; 53.0-57.0
+Tsapekos_2021,Denmark,MIX3,Tsapekos_2021_CSTR_5,False,22.5,2,27.5-45.5; 53.0-57.0
+DeBernardini_2022,Denmark,MIX3,DeBernardini_2022_CSTR_1,True,21.5,3,15.5-24.8; 33.0-40.5; 53.0-57.0
+DeBernardini_2022,Denmark,MIX3,DeBernardini_2022_CSTR_2,True,13.0,2,32.2-40.8; 53.0-57.0
+DeBernardini_2022,Denmark,MIX3,DeBernardini_2022_CSTR_3,True,7.75,2,34.5-37.5; 53.0-57.2
+DeBernardini_2022,Denmark,MIX3,DeBernardini_2022_CSTR_4,True,9.0,2,33.8-38.2; 53.0-57.0
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_1,True,23.0,2,26.8-45.5; 53.2-57.0
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_2,True,4.25,1,52.8-56.8
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_3,True,4.5,1,53.0-57.2
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_4,True,8.25,2,34.0-37.8; 53.0-57.0
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_5,True,4.25,1,53.2-57.2
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_6,True,8.75,2,33.5-37.8; 53.0-57.0
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_7,True,7.0,2,34.8-37.2; 53.0-57.0
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_8,True,39.75,3,8.8-26.0; 29.0-48.0; 53.2-56.0
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_9,True,34.25,3,11.5-23.2; 29.2-48.2; 53.2-56.0
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_10,True,37.25,3,9.5-24.2; 29.2-47.0; 53.0-57.0
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_11,True,22.0,2,29.5-48.2; 53.2-56.0
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_12,True,42.75,2,7.8-47.0; 53.0-56.0
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_13,True,22.5,2,29.2-48.0; 53.0-56.2
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_14,True,21.5,2,28.8-47.5; 53.8-56.0
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_15,True,22.0,2,28.8-47.5; 53.5-56.2
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_16,True,21.25,2,29.5-48.2; 53.8-55.8
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_17,True,45.25,2,5.0-45.8; 53.0-57.0
+Unpublished_np,Denmark,MIX3,Unpublished_np_Batch_18,True,19.0,2,28.2-42.8; 53.0-57.0
+Campanaro_2018,Denmark,MIX3-H,Campanaro_2018_BGP_1,True,32.5,3,11.8-23.0; 26.8-45.5; 54.2-56.0
+Campanaro_2018,Denmark,MIX3-H,Campanaro_2018_BGP_2,True,27.5,3,10.8-25.0; 33.5-42.8; 53.2-56.5
+Campanaro_2018,Denmark,MIX3-H,Campanaro_2018_BGP_3,True,17.75,1,29.0-46.5
+Campanaro_2018,Denmark,MIX3-H,Campanaro_2018_BGP_4,False,14.5,2,33.5-43.5; 53.0-57.0
+Campanaro_2018,Denmark,MIX3-H,Campanaro_2018_BGP_5,True,35.5,3,6.5-29.2; 33.8-41.8; 52.8-56.8
+Campanaro_2018,Denmark,MIX3-H,Campanaro_2018_BGP_6,True,23.75,1,23.5-47.0
+Campanaro_2018,Denmark,MIX3-H,Campanaro_2018_BGP_7,True,26.25,2,21.5-47.0; 54.8-55.0
+Campanaro_2018,Denmark,MIX3-H,Campanaro_2018_BGP_8,True,32.75,1,12.0-44.5
+Campanaro_2018,Denmark,MIX3-H,Campanaro_2018_BGP_9,True,35.0,1,7.0-41.8
+Campanaro_2018,Denmark,MIX3-H,Campanaro_2018_BGP_10,True,31.25,1,11.5-42.5
+Campanaro_2018,Denmark,MIX3-H,Campanaro_2018_BGP_11,False,38.5,3,5.2-28.0; 32.5-43.2; 52.8-57.0
+Campanaro_2018,Denmark,MIX3-H,Campanaro_2018_BGP_12,False,13.5,2,33.5-42.5; 53.0-57.0
+Campanaro_2018,Denmark,MIX3-H,Campanaro_2018_BGP_13,False,43.25,2,4.5-43.5; 53.0-56.8
+Campanaro_2018,Denmark,MIX3-H,Campanaro_2018_BGP_14,False,39.5,3,5.8-29.8; 32.0-43.0; 53.0-56.8
+Fontana_2018,Denmark,MIX3-H,Fontana_2018_CSTR_1,True,10.25,2,33.0-38.8; 53.0-57.0
+Fontana_2018,Denmark,MIX3-H,Fontana_2018_CSTR_2,True,24.5,2,25.5-48.0; 54.2-55.8
+Fontana_2018,Denmark,MIX3-H,Fontana_2018_CSTR_3,True,17.5,2,30.0-43.0; 53.0-57.0
+Fontana_2018,Denmark,MIX3-H,Fontana_2018_CSTR_4,True,11.5,2,32.5-39.2; 53.0-57.2
+Fontana_2018,Denmark,MIX3-H,Fontana_2018_CSTR_5,True,24.25,2,25.2-48.2; 54.8-55.5
+Fontana_2018,Denmark,MIX3-H,Fontana_2018_CSTR_6,True,14.75,2,30.8-40.8; 52.8-57.0
+Kougias_2018,Denmark,MIX3-H,Kougias_2018_CSTR_1,True,36.75,3,9.8-28.5; 29.8-43.0; 53.0-57.0
+Kougias_2018,Denmark,MIX3-H,Kougias_2018_CSTR_2,True,47.25,2,0.5-43.5; 52.8-56.5
+Kougias_2018,Denmark,MIX3-H,Kougias_2018_CSTR_3,True,42.5,2,3.5-41.8; 53.0-56.8
+Campanaro_2016,Denmark,MIX3-H,Campanaro_2016_CSTR_1,True,46.0,2,1.5-43.8; 53.0-56.2
+Campanaro_2016,Denmark,MIX3-H,Campanaro_2016_CSTR_2,True,34.75,3,7.8-27.8; 32.8-42.8; 53.0-57.0
+Campanaro_2016,Denmark,MIX3-H,Campanaro_2016_CSTR_3,True,46.25,2,0.8-43.2; 53.2-56.5
+Campanaro_2016,Denmark,MIX3-H,Campanaro_2016_CSTR_4,True,48.0,2,0.0-44.2; 53.2-56.5
+Campanaro_2016,Denmark,MIX3-H,Campanaro_2016_CSTR_5,True,49.25,2,0.0-45.5; 53.2-56.5
+Campanaro_2016,Denmark,MIX3-H,Campanaro_2016_CSTR_6,True,46.5,2,0.0-42.8; 53.0-56.2
+Campanaro_2016,Denmark,MIX3-H,Campanaro_2016_CSTR_7,True,47.75,2,1.0-44.5; 53.0-56.8
+Campanaro_2016,Denmark,MIX3-H,Campanaro_2016_CSTR_8,True,47.5,2,1.0-44.8; 53.2-56.5
+Campanaro_2016,Denmark,MIX3-H,Campanaro_2016_CSTR_9,True,47.75,2,0.0-44.0; 53.0-56.2
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_1,True,44.25,3,4.2-31.8; 32.2-44.2; 52.8-56.8
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_2,True,13.75,2,34.2-43.2; 52.5-56.8
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_3,True,28.5,3,10.0-24.5; 34.0-43.2; 52.5-56.5
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_4,True,15.5,2,33.2-44.0; 52.8-57.0
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_5,True,10.0,2,36.2-41.5; 52.5-56.8
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_6,True,9.5,2,36.2-41.2; 52.8-56.8
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_7,True,29.75,3,9.5-26.8; 34.8-42.5; 52.5-56.5
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_8,True,11.0,2,35.5-42.0; 52.8-56.8
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_9,True,11.0,2,35.5-41.8; 52.5-56.8
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_10,True,11.25,2,35.5-42.0; 53.0-57.2
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_11,True,18.25,3,13.5-20.2; 34.5-41.0; 52.8-57.0
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_12,True,10.75,2,35.8-41.8; 52.8-57.0
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_13,True,11.0,2,35.8-42.0; 52.5-56.8
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_14,True,10.75,2,35.8-41.8; 52.5-56.8
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_15,True,12.75,2,33.8-41.8; 52.8-57.0
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_16,True,12.25,2,33.8-41.2; 52.8-57.0
+Kougias_2016,Denmark,MIX3-H,Kougias_2016_Batch_17,True,47.0,2,1.0-44.0; 53.2-56.8
+Zhu_2019,Denmark,MIX3-H,Zhu_2019_CSTR_1,True,23.0,2,26.8-46.0; 53.2-56.5
+Zhu_2019,Denmark,MIX3-H,Zhu_2019_CSTR_2,True,10.0,2,33.2-38.8; 53.2-57.2
+Zhu_2019,Denmark,MIX3-H,Zhu_2019_CSTR_3,True,28.25,3,11.0-24.2; 32.5-43.0; 52.8-56.5
+Zhu_2019,Denmark,MIX3-H,Zhu_2019_CSTR_4,True,11.0,2,32.8-39.0; 53.0-57.2
+Zhu_2019,Denmark,MIX3-H,Zhu_2019_CSTR_5,True,16.75,2,31.8-43.8; 52.5-56.8
+Zhu_2019,Denmark,MIX3-H,Zhu_2019_CSTR_6,True,12.5,2,33.2-41.0; 53.0-57.2
+Zhu_2019,Denmark,MIX3-H,Zhu_2019_CSTR_7,True,15.75,2,30.5-41.5; 53.0-57.2
+Zhu_2019,Denmark,MIX3-H,Zhu_2019_CSTR_8,True,18.5,2,29.8-43.8; 52.8-56.8
+Mosbaek_2016,Denmark,MIX3-H,Mosbaek_2016_Batch_1,False,21.75,3,13.0-21.8; 33.2-42.2; 52.8-56.0
+Mosbaek_2016,Denmark,MIX3-H,Mosbaek_2016_Batch_2,False,24.0,3,16.2-25.8; 32.5-44.0; 53.8-56.0
+Treu_2018,Denmark,MIX3-H,Treu_2018_CSTR_1,True,39.5,2,4.8-41.5; 53.8-56.0
+Treu_2018,Denmark,MIX3-H,Treu_2018_CSTR_2,True,38.0,2,5.0-41.8; 54.5-55.2
+Treu_2018,Denmark,MIX3-H,Treu_2018_CSTR_3,True,13.25,2,33.5-42.2; 53.0-57.0
+Treu_2018,Denmark,MIX3-H,Treu_2018_CSTR_4,True,49.0,2,0.2-45.0; 53.0-56.8
+Hao_2020,Denmark,MIX3-H,Hao_2020_Batch_1,True,11.5,1,31.0-42.2
+Hao_2020,Denmark,MIX3-H,Hao_2020_CSTR_1,True,13.75,2,30.8-42.5; 54.2-55.8
+Hao_2020,Denmark,MIX3-H,Hao_2020_Batch_2,True,15.25,2,30.5-43.8; 54.2-55.8
+Hao_2020,Denmark,MIX3-H,Hao_2020_CSTR_2,True,13.5,2,31.5-43.0; 54.2-55.8
+Hao_2020,Denmark,MIX3-H,Hao_2020_Batch_3,True,15.0,1,29.5-44.2
+Hao_2020,Denmark,MIX3-H,Hao_2020_CSTR_3,True,14.25,1,29.5-43.5
+Hao_2020,Denmark,MIX3-H,Hao_2020_Batch_4,True,14.25,1,30.0-44.0
+Hao_2020,Denmark,MIX3-H,Hao_2020_CSTR_4,True,9.75,1,32.0-41.5
+Zhu_2020,Denmark,MIX3-H,Zhu_2020_CSTR_1,True,12.25,2,32.5-42.0; 53.8-56.0
+Zhu_2020,Denmark,MIX3-H,Zhu_2020_CSTR_2,True,15.0,2,31.5-43.0; 53.5-56.5
+Zhu_2020,Denmark,MIX3-H,Zhu_2020_CSTR_3,True,17.0,2,29.8-44.2; 53.8-55.8
+Zhu_2020,Denmark,MIX3-H,Zhu_2020_CSTR_4,True,12.0,2,33.8-43.2; 53.5-55.5
+Zhu_2020,Denmark,MIX3-H,Zhu_2020_CSTR_5,True,14.0,2,32.8-43.5; 53.2-56.0
+Zhu_2020,Denmark,MIX3-H,Zhu_2020_CSTR_6,True,13.0,2,32.8-41.5; 52.8-56.5
+Zhu_2020,Denmark,MIX3-H,Zhu_2020_CSTR_7,True,17.5,2,30.5-43.8; 52.8-56.5
+Zhu_2020,Denmark,MIX3-H,Zhu_2020_CSTR_8,True,14.75,2,32.8-43.0; 52.5-56.5
+Zhu_2020,Denmark,MIX3-H,Zhu_2020_CSTR_9,True,19.0,2,30.5-45.0; 52.5-56.5
+Yan_2020,Denmark,MIX3-H,Yan_2020_CSTR_1,True,31.0,3,10.8-24.0; 31.0-44.0; 53.0-57.0
+Yan_2020,Denmark,MIX3-H,Yan_2020_CSTR_2,True,34.25,3,8.8-26.2; 30.0-42.5; 53.2-56.8
+Yan_2020,Denmark,MIX3-H,Yan_2020_CSTR_3,True,17.25,2,29.8-43.2; 53.5-56.8
+Yan_2020,Denmark,MIX3-H,Yan_2020_CSTR_4,True,27.75,3,12.5-22.5; 29.2-43.0; 53.5-56.8
+Yan_2020,Denmark,MIX3-H,Yan_2020_Batch_1,True,10.25,2,35.8-41.2; 52.8-57.0
+Yan_2020,Denmark,MIX3-H,Yan_2020_Batch_2,True,10.75,2,34.0-40.2; 53.2-57.2
+Yan_2020,Denmark,MIX3-H,Yan_2020_Batch_3,True,10.0,2,35.2-40.5; 52.8-57.0
+Yan_2020,Denmark,MIX3-H,Yan_2020_Batch_4,True,13.0,2,32.2-40.8; 53.0-57.0
+Yan_2020,Denmark,MIX3-H,Yan_2020_Batch_5,True,14.25,2,32.0-41.8; 53.0-57.0
+Tsapekos_2021,Denmark,MIX3-H,Tsapekos_2021_CSTR_1,False,35.0,2,14.0-44.5; 53.0-57.0
+Tsapekos_2021,Denmark,MIX3-H,Tsapekos_2021_CSTR_2,False,20.0,2,28.0-43.5; 52.8-56.8
+Tsapekos_2021,Denmark,MIX3-H,Tsapekos_2021_CSTR_3,False,31.5,2,17.8-45.2; 53.0-56.5
+Tsapekos_2021,Denmark,MIX3-H,Tsapekos_2021_CSTR_4,False,19.5,2,29.2-44.2; 53.0-57.0
+Tsapekos_2021,Denmark,MIX3-H,Tsapekos_2021_CSTR_5,False,23.75,2,26.8-46.0; 53.0-57.0
+DeBernardini_2022,Denmark,MIX3-H,DeBernardini_2022_CSTR_1,True,19.0,3,16.5-23.5; 33.0-40.2; 53.0-57.0
+DeBernardini_2022,Denmark,MIX3-H,DeBernardini_2022_CSTR_2,True,12.75,2,32.5-40.8; 53.0-57.0
+DeBernardini_2022,Denmark,MIX3-H,DeBernardini_2022_CSTR_3,True,7.75,2,34.5-37.5; 53.0-57.2
+DeBernardini_2022,Denmark,MIX3-H,DeBernardini_2022_CSTR_4,True,8.75,2,33.8-38.0; 53.0-57.0
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_1,True,21.0,2,27.8-44.5; 53.2-57.0
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_2,True,6.0,2,35.2-36.8; 52.8-56.8
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_3,True,4.5,1,53.0-57.2
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_4,True,8.25,2,34.0-37.8; 53.0-57.0
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_5,True,4.25,1,53.2-57.2
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_6,True,8.5,2,33.8-37.8; 53.0-57.0
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_7,True,7.25,2,34.5-37.2; 53.0-57.0
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_8,True,33.0,3,8.5-26.5; 32.8-44.2; 53.2-56.0
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_9,True,25.0,3,11.8-23.0; 33.8-44.0; 53.2-56.0
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_10,True,28.0,3,9.5-24.2; 34.0-42.5; 53.0-57.0
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_11,True,12.5,2,34.2-43.5; 53.2-56.0
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_12,True,34.75,3,7.0-28.5; 33.0-42.5; 53.0-56.0
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_13,True,15.0,2,33.0-44.2; 53.0-56.2
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_14,True,10.75,2,34.0-42.0; 53.8-56.0
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_15,True,12.25,2,33.5-42.8; 53.5-56.0
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_16,True,12.0,2,34.2-43.8; 53.8-55.8
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_17,True,42.5,2,6.0-44.0; 53.0-57.0
+Unpublished_np,Denmark,MIX3-H,Unpublished_np_Batch_18,True,21.5,2,27.0-44.0; 53.0-57.0
+Campanaro_2018,Denmark,INT-rnd,Campanaro_2018_BGP_1,True,20.0,1,23.5-43.2
+Campanaro_2018,Denmark,INT-rnd,Campanaro_2018_BGP_2,True,20.0,1,38.2-58.0
+Campanaro_2018,Denmark,INT-rnd,Campanaro_2018_BGP_3,True,20.0,1,25.2-45.0
+Campanaro_2018,Denmark,INT-rnd,Campanaro_2018_BGP_4,True,20.0,1,43.5-63.2
+Campanaro_2018,Denmark,INT-rnd,Campanaro_2018_BGP_5,True,19.75,1,41.0-60.5
+Campanaro_2018,Denmark,INT-rnd,Campanaro_2018_BGP_6,True,19.75,1,25.5-45.0
+Campanaro_2018,Denmark,INT-rnd,Campanaro_2018_BGP_7,True,20.0,1,31.5-51.2
+Campanaro_2018,Denmark,INT-rnd,Campanaro_2018_BGP_8,True,20.0,1,23.8-43.5
+Campanaro_2018,Denmark,INT-rnd,Campanaro_2018_BGP_9,True,19.75,1,25.2-44.8
+Campanaro_2018,Denmark,INT-rnd,Campanaro_2018_BGP_10,True,19.75,1,24.2-43.8
+Campanaro_2018,Denmark,INT-rnd,Campanaro_2018_BGP_11,True,20.0,1,40.5-60.2
+Campanaro_2018,Denmark,INT-rnd,Campanaro_2018_BGP_12,True,19.75,1,43.0-62.5
+Campanaro_2018,Denmark,INT-rnd,Campanaro_2018_BGP_13,True,19.75,1,36.0-55.5
+Campanaro_2018,Denmark,INT-rnd,Campanaro_2018_BGP_14,True,19.75,1,36.5-56.0
+Fontana_2018,Denmark,INT-rnd,Fontana_2018_CSTR_1,True,19.75,1,44.2-63.8
+Fontana_2018,Denmark,INT-rnd,Fontana_2018_CSTR_2,False,20.0,1,30.8-50.5
+Fontana_2018,Denmark,INT-rnd,Fontana_2018_CSTR_3,True,20.0,1,44.0-63.8
+Fontana_2018,Denmark,INT-rnd,Fontana_2018_CSTR_4,True,19.75,1,45.5-65.0
+Fontana_2018,Denmark,INT-rnd,Fontana_2018_CSTR_5,False,19.75,1,30.5-50.0
+Fontana_2018,Denmark,INT-rnd,Fontana_2018_CSTR_6,True,20.0,1,43.0-62.8
+Kougias_2018,Denmark,INT-rnd,Kougias_2018_CSTR_1,True,20.0,1,35.0-54.8
+Kougias_2018,Denmark,INT-rnd,Kougias_2018_CSTR_2,False,19.75,1,30.8-50.2
+Kougias_2018,Denmark,INT-rnd,Kougias_2018_CSTR_3,False,19.75,1,31.8-51.2
+Campanaro_2016,Denmark,INT-rnd,Campanaro_2016_CSTR_1,False,19.75,1,33.0-52.5
+Campanaro_2016,Denmark,INT-rnd,Campanaro_2016_CSTR_2,True,20.0,1,34.5-54.2
+Campanaro_2016,Denmark,INT-rnd,Campanaro_2016_CSTR_3,False,19.75,1,33.5-53.0
+Campanaro_2016,Denmark,INT-rnd,Campanaro_2016_CSTR_4,False,20.0,1,31.2-51.0
+Campanaro_2016,Denmark,INT-rnd,Campanaro_2016_CSTR_5,False,19.75,1,32.2-51.8
+Campanaro_2016,Denmark,INT-rnd,Campanaro_2016_CSTR_6,False,19.75,1,31.8-51.2
+Campanaro_2016,Denmark,INT-rnd,Campanaro_2016_CSTR_7,False,19.75,1,31.5-51.0
+Campanaro_2016,Denmark,INT-rnd,Campanaro_2016_CSTR_8,False,19.75,1,30.0-49.5
+Campanaro_2016,Denmark,INT-rnd,Campanaro_2016_CSTR_9,False,20.0,1,30.0-49.8
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_1,True,20.0,1,39.2-59.0
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_2,True,20.0,1,44.2-64.0
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_3,True,19.75,1,39.8-59.2
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_4,True,19.75,1,44.2-63.8
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_5,True,20.0,1,43.5-63.2
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_6,True,20.0,1,45.0-64.8
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_7,True,20.0,1,41.0-60.8
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_8,True,19.75,1,40.8-60.2
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_9,True,20.0,1,36.2-56.0
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_10,True,19.75,1,44.8-64.2
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_11,True,19.75,1,40.5-60.0
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_12,True,19.75,1,45.2-64.8
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_13,True,19.75,1,40.8-60.2
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_14,True,20.0,1,43.8-63.5
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_15,True,20.0,1,40.2-60.0
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_16,True,19.75,1,43.2-62.8
+Kougias_2016,Denmark,INT-rnd,Kougias_2016_Batch_17,True,20.0,1,35.2-55.0
+Zhu_2019,Denmark,INT-rnd,Zhu_2019_CSTR_1,False,19.75,1,35.0-54.5
+Zhu_2019,Denmark,INT-rnd,Zhu_2019_CSTR_2,True,20.0,1,43.5-63.2
+Zhu_2019,Denmark,INT-rnd,Zhu_2019_CSTR_3,True,20.0,1,40.0-59.8
+Zhu_2019,Denmark,INT-rnd,Zhu_2019_CSTR_4,True,20.0,1,42.8-62.5
+Zhu_2019,Denmark,INT-rnd,Zhu_2019_CSTR_5,True,19.75,1,41.5-61.0
+Zhu_2019,Denmark,INT-rnd,Zhu_2019_CSTR_6,True,20.0,1,42.2-62.0
+Zhu_2019,Denmark,INT-rnd,Zhu_2019_CSTR_7,True,20.0,1,41.2-61.0
+Zhu_2019,Denmark,INT-rnd,Zhu_2019_CSTR_8,True,20.0,1,41.2-61.0
+Mosbaek_2016,Denmark,INT-rnd,Mosbaek_2016_Batch_1,True,19.75,1,40.5-60.0
+Mosbaek_2016,Denmark,INT-rnd,Mosbaek_2016_Batch_2,True,19.75,1,34.8-54.2
+Treu_2018,Denmark,INT-rnd,Treu_2018_CSTR_1,True,19.75,1,16.8-36.2
+Treu_2018,Denmark,INT-rnd,Treu_2018_CSTR_2,False,19.75,1,15.0-34.5
+Treu_2018,Denmark,INT-rnd,Treu_2018_CSTR_3,True,20.0,1,40.5-60.2
+Treu_2018,Denmark,INT-rnd,Treu_2018_CSTR_4,True,20.0,1,36.2-56.0
+Hao_2020,Denmark,INT-rnd,Hao_2020_Batch_1,True,19.75,1,32.8-52.2
+Hao_2020,Denmark,INT-rnd,Hao_2020_CSTR_1,True,19.75,1,31.8-51.2
+Hao_2020,Denmark,INT-rnd,Hao_2020_Batch_2,True,20.0,1,34.0-53.8
+Hao_2020,Denmark,INT-rnd,Hao_2020_CSTR_2,True,20.0,1,34.0-53.8
+Hao_2020,Denmark,INT-rnd,Hao_2020_Batch_3,True,19.75,1,26.2-45.8
+Hao_2020,Denmark,INT-rnd,Hao_2020_CSTR_3,True,20.0,1,23.8-43.5
+Hao_2020,Denmark,INT-rnd,Hao_2020_Batch_4,True,20.0,1,25.2-45.0
+Hao_2020,Denmark,INT-rnd,Hao_2020_CSTR_4,True,20.0,1,23.2-43.0
+Zhu_2020,Denmark,INT-rnd,Zhu_2020_CSTR_1,True,20.0,1,39.0-58.8
+Zhu_2020,Denmark,INT-rnd,Zhu_2020_CSTR_2,True,20.0,1,40.8-60.5
+Zhu_2020,Denmark,INT-rnd,Zhu_2020_CSTR_3,True,19.75,1,37.2-56.8
+Zhu_2020,Denmark,INT-rnd,Zhu_2020_CSTR_4,True,20.0,1,38.5-58.2
+Zhu_2020,Denmark,INT-rnd,Zhu_2020_CSTR_5,True,20.0,1,40.5-60.2
+Zhu_2020,Denmark,INT-rnd,Zhu_2020_CSTR_6,True,20.0,1,41.5-61.2
+Zhu_2020,Denmark,INT-rnd,Zhu_2020_CSTR_7,True,20.0,1,38.8-58.5
+Zhu_2020,Denmark,INT-rnd,Zhu_2020_CSTR_8,True,19.75,1,41.0-60.5
+Zhu_2020,Denmark,INT-rnd,Zhu_2020_CSTR_9,True,20.0,1,39.2-59.0
+Yan_2020,Denmark,INT-rnd,Yan_2020_CSTR_1,True,20.0,1,34.2-54.0
+Yan_2020,Denmark,INT-rnd,Yan_2020_CSTR_2,True,20.0,1,32.0-51.8
+Yan_2020,Denmark,INT-rnd,Yan_2020_CSTR_3,True,20.0,1,30.0-49.8
+Yan_2020,Denmark,INT-rnd,Yan_2020_CSTR_4,True,20.0,1,35.5-55.2
+Yan_2020,Denmark,INT-rnd,Yan_2020_Batch_1,True,20.0,1,46.0-65.8
+Yan_2020,Denmark,INT-rnd,Yan_2020_Batch_2,True,19.75,1,43.2-62.8
+Yan_2020,Denmark,INT-rnd,Yan_2020_Batch_3,True,20.0,1,42.0-61.8
+Yan_2020,Denmark,INT-rnd,Yan_2020_Batch_4,True,19.75,1,43.8-63.2
+Yan_2020,Denmark,INT-rnd,Yan_2020_Batch_5,True,19.75,1,41.0-60.5
+Tsapekos_2021,Denmark,INT-rnd,Tsapekos_2021_CSTR_1,True,20.0,1,36.5-56.2
+Tsapekos_2021,Denmark,INT-rnd,Tsapekos_2021_CSTR_2,True,19.75,1,35.8-55.2
+Tsapekos_2021,Denmark,INT-rnd,Tsapekos_2021_CSTR_3,False,20.0,1,30.5-50.2
+Tsapekos_2021,Denmark,INT-rnd,Tsapekos_2021_CSTR_4,True,20.0,1,37.0-56.8
+Tsapekos_2021,Denmark,INT-rnd,Tsapekos_2021_CSTR_5,True,20.0,1,36.8-56.5
+DeBernardini_2022,Denmark,INT-rnd,DeBernardini_2022_CSTR_1,True,20.0,1,36.2-56.0
+DeBernardini_2022,Denmark,INT-rnd,DeBernardini_2022_CSTR_2,True,20.0,1,38.8-58.5
+DeBernardini_2022,Denmark,INT-rnd,DeBernardini_2022_CSTR_3,True,20.0,1,40.5-60.2
+DeBernardini_2022,Denmark,INT-rnd,DeBernardini_2022_CSTR_4,True,20.0,1,40.0-59.8
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_1,False,20.0,1,34.5-54.2
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_2,True,19.75,1,42.5-62.0
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_3,True,19.75,1,44.0-63.5
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_4,True,20.0,1,43.5-63.2
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_5,True,20.0,1,44.0-63.8
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_6,True,20.0,1,41.8-61.5
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_7,True,20.0,1,40.0-59.8
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_8,False,20.0,1,34.5-54.2
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_9,True,19.75,1,37.2-56.8
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_10,False,20.0,1,35.0-54.8
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_11,True,19.75,1,36.5-56.0
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_12,True,20.0,1,37.5-57.2
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_13,True,20.0,1,41.0-60.8
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_14,True,20.0,1,40.5-60.2
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_15,True,19.75,1,37.8-57.2
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_16,True,20.0,1,39.2-59.0
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_17,True,19.75,1,36.2-55.8
+Unpublished_np,Denmark,INT-rnd,Unpublished_np_Batch_18,False,19.75,1,34.5-54.0
+Campanaro_2018,Denmark,MIX2-rnd,Campanaro_2018_BGP_1,True,19.0,1,25.5-44.2
+Campanaro_2018,Denmark,MIX2-rnd,Campanaro_2018_BGP_2,True,19.0,1,28.8-47.5
+Campanaro_2018,Denmark,MIX2-rnd,Campanaro_2018_BGP_3,True,19.0,1,27.2-46.0
+Campanaro_2018,Denmark,MIX2-rnd,Campanaro_2018_BGP_4,False,14.0,2,29.5-40.5; 53.8-56.2
+Campanaro_2018,Denmark,MIX2-rnd,Campanaro_2018_BGP_5,False,19.5,2,27.0-44.0; 53.8-55.8
+Campanaro_2018,Denmark,MIX2-rnd,Campanaro_2018_BGP_6,True,19.0,1,25.2-44.0
+Campanaro_2018,Denmark,MIX2-rnd,Campanaro_2018_BGP_7,True,19.0,1,25.2-44.0
+Campanaro_2018,Denmark,MIX2-rnd,Campanaro_2018_BGP_8,True,19.0,1,23.2-42.0
+Campanaro_2018,Denmark,MIX2-rnd,Campanaro_2018_BGP_9,True,19.0,1,22.8-41.5
+Campanaro_2018,Denmark,MIX2-rnd,Campanaro_2018_BGP_10,True,19.0,1,24.0-42.8
+Campanaro_2018,Denmark,MIX2-rnd,Campanaro_2018_BGP_11,False,18.25,2,28.2-43.8; 53.8-56.0
+Campanaro_2018,Denmark,MIX2-rnd,Campanaro_2018_BGP_12,False,2.75,1,53.8-56.2
+Campanaro_2018,Denmark,MIX2-rnd,Campanaro_2018_BGP_13,False,20.0,2,27.0-45.8; 54.5-55.2
+Campanaro_2018,Denmark,MIX2-rnd,Campanaro_2018_BGP_14,False,19.75,2,27.2-45.8; 54.5-55.2
+Fontana_2018,Denmark,MIX2-rnd,Fontana_2018_CSTR_1,True,2.75,1,53.8-56.2
+Fontana_2018,Denmark,MIX2-rnd,Fontana_2018_CSTR_2,False,19.0,1,27.2-46.0
+Fontana_2018,Denmark,MIX2-rnd,Fontana_2018_CSTR_3,True,2.75,1,53.8-56.2
+Fontana_2018,Denmark,MIX2-rnd,Fontana_2018_CSTR_4,True,2.75,1,54.0-56.5
+Fontana_2018,Denmark,MIX2-rnd,Fontana_2018_CSTR_5,False,19.0,1,27.2-46.0
+Fontana_2018,Denmark,MIX2-rnd,Fontana_2018_CSTR_6,True,3.0,1,53.5-56.2
+Kougias_2018,Denmark,MIX2-rnd,Kougias_2018_CSTR_1,True,13.75,2,27.5-38.2; 53.8-56.2
+Kougias_2018,Denmark,MIX2-rnd,Kougias_2018_CSTR_2,True,20.25,2,21.0-39.2; 53.8-55.2
+Kougias_2018,Denmark,MIX2-rnd,Kougias_2018_CSTR_3,True,20.0,2,19.5-37.2; 54.0-55.8
+Campanaro_2016,Denmark,MIX2-rnd,Campanaro_2016_CSTR_1,False,19.0,1,27.0-45.8
+Campanaro_2016,Denmark,MIX2-rnd,Campanaro_2016_CSTR_2,False,20.25,2,25.2-43.5; 54.2-55.8
+Campanaro_2016,Denmark,MIX2-rnd,Campanaro_2016_CSTR_3,False,19.0,1,26.5-45.2
+Campanaro_2016,Denmark,MIX2-rnd,Campanaro_2016_CSTR_4,False,19.0,1,25.2-44.0
+Campanaro_2016,Denmark,MIX2-rnd,Campanaro_2016_CSTR_5,False,19.0,1,25.2-44.0
+Campanaro_2016,Denmark,MIX2-rnd,Campanaro_2016_CSTR_6,False,19.0,1,25.5-44.2
+Campanaro_2016,Denmark,MIX2-rnd,Campanaro_2016_CSTR_7,False,19.0,1,24.2-43.0
+Campanaro_2016,Denmark,MIX2-rnd,Campanaro_2016_CSTR_8,False,19.0,1,26.5-45.2
+Campanaro_2016,Denmark,MIX2-rnd,Campanaro_2016_CSTR_9,False,19.0,1,24.5-43.2
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_1,False,20.0,2,26.8-45.2; 54.2-55.2
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_2,True,3.0,1,53.2-56.0
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_3,True,18.5,2,27.5-43.5; 53.5-55.5
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_4,True,2.75,1,53.8-56.2
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_5,True,2.75,1,53.2-55.8
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_6,True,2.75,1,53.5-56.0
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_7,True,15.25,2,30.8-43.0; 53.2-55.8
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_8,True,2.75,1,53.5-56.0
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_9,True,2.75,1,53.2-55.8
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_10,True,3.0,1,53.8-56.5
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_11,True,10.5,2,29.8-37.5; 53.8-56.0
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_12,True,3.0,1,53.5-56.2
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_13,True,8.0,2,31.8-36.8; 53.5-56.0
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_14,True,3.0,1,53.2-56.0
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_15,True,10.25,2,30.8-38.2; 53.8-56.0
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_16,True,2.75,1,53.8-56.2
+Kougias_2016,Denmark,MIX2-rnd,Kougias_2016_Batch_17,False,19.0,1,25.0-43.8
+Zhu_2019,Denmark,MIX2-rnd,Zhu_2019_CSTR_1,True,20.25,2,26.5-44.8; 54.2-55.8
+Zhu_2019,Denmark,MIX2-rnd,Zhu_2019_CSTR_2,True,2.75,1,54.0-56.5
+Zhu_2019,Denmark,MIX2-rnd,Zhu_2019_CSTR_3,True,19.5,2,28.8-45.5; 53.5-55.8
+Zhu_2019,Denmark,MIX2-rnd,Zhu_2019_CSTR_4,True,2.75,1,54.0-56.5
+Zhu_2019,Denmark,MIX2-rnd,Zhu_2019_CSTR_5,True,3.0,1,53.2-56.0
+Zhu_2019,Denmark,MIX2-rnd,Zhu_2019_CSTR_6,True,2.75,1,54.0-56.5
+Zhu_2019,Denmark,MIX2-rnd,Zhu_2019_CSTR_7,True,2.75,1,54.0-56.5
+Zhu_2019,Denmark,MIX2-rnd,Zhu_2019_CSTR_8,True,2.75,1,53.5-56.0
+Mosbaek_2016,Denmark,MIX2-rnd,Mosbaek_2016_Batch_1,False,19.75,2,27.5-46.0; 54.0-54.8
+Mosbaek_2016,Denmark,MIX2-rnd,Mosbaek_2016_Batch_2,False,19.0,1,26.2-45.0
+Treu_2018,Denmark,MIX2-rnd,Treu_2018_CSTR_1,True,19.0,1,23.2-42.0
+Treu_2018,Denmark,MIX2-rnd,Treu_2018_CSTR_2,True,19.0,1,18.5-37.2
+Treu_2018,Denmark,MIX2-rnd,Treu_2018_CSTR_3,True,2.75,1,53.8-56.2
+Treu_2018,Denmark,MIX2-rnd,Treu_2018_CSTR_4,False,19.0,1,25.8-44.5
+Hao_2020,Denmark,MIX2-rnd,Hao_2020_Batch_1,True,19.0,1,28.2-47.0
+Hao_2020,Denmark,MIX2-rnd,Hao_2020_CSTR_1,True,19.0,1,28.2-47.0
+Hao_2020,Denmark,MIX2-rnd,Hao_2020_Batch_2,True,19.0,1,28.0-46.8
+Hao_2020,Denmark,MIX2-rnd,Hao_2020_CSTR_2,True,19.0,1,28.2-47.0
+Hao_2020,Denmark,MIX2-rnd,Hao_2020_Batch_3,True,19.0,1,27.0-45.8
+Hao_2020,Denmark,MIX2-rnd,Hao_2020_CSTR_3,True,19.0,1,26.0-44.8
+Hao_2020,Denmark,MIX2-rnd,Hao_2020_Batch_4,True,19.0,1,26.2-45.0
+Hao_2020,Denmark,MIX2-rnd,Hao_2020_CSTR_4,True,19.0,1,26.2-45.0
+Zhu_2020,Denmark,MIX2-rnd,Zhu_2020_CSTR_1,False,19.0,1,28.2-47.0
+Zhu_2020,Denmark,MIX2-rnd,Zhu_2020_CSTR_2,False,19.0,1,28.2-47.0
+Zhu_2020,Denmark,MIX2-rnd,Zhu_2020_CSTR_3,False,19.0,1,27.8-46.5
+Zhu_2020,Denmark,MIX2-rnd,Zhu_2020_CSTR_4,False,19.0,1,28.2-47.0
+Zhu_2020,Denmark,MIX2-rnd,Zhu_2020_CSTR_5,False,19.0,1,28.2-47.0
+Zhu_2020,Denmark,MIX2-rnd,Zhu_2020_CSTR_6,True,18.25,2,29.5-45.0; 53.5-55.8
+Zhu_2020,Denmark,MIX2-rnd,Zhu_2020_CSTR_7,True,14.0,2,31.2-42.5; 53.5-55.8
+Zhu_2020,Denmark,MIX2-rnd,Zhu_2020_CSTR_8,True,17.75,2,29.5-44.5; 53.5-55.8
+Zhu_2020,Denmark,MIX2-rnd,Zhu_2020_CSTR_9,True,17.0,2,29.8-44.0; 53.5-55.8
+Yan_2020,Denmark,MIX2-rnd,Yan_2020_CSTR_1,True,15.0,2,29.0-41.0; 53.8-56.2
+Yan_2020,Denmark,MIX2-rnd,Yan_2020_CSTR_2,True,20.25,2,26.0-44.0; 54.2-56.0
+Yan_2020,Denmark,MIX2-rnd,Yan_2020_CSTR_3,True,20.25,2,26.0-44.2; 54.2-55.8
+Yan_2020,Denmark,MIX2-rnd,Yan_2020_CSTR_4,True,19.75,2,26.0-44.5; 54.8-55.5
+Yan_2020,Denmark,MIX2-rnd,Yan_2020_Batch_1,True,2.75,1,53.8-56.2
+Yan_2020,Denmark,MIX2-rnd,Yan_2020_Batch_2,True,2.75,1,54.0-56.5
+Yan_2020,Denmark,MIX2-rnd,Yan_2020_Batch_3,True,2.75,1,53.8-56.2
+Yan_2020,Denmark,MIX2-rnd,Yan_2020_Batch_4,True,2.75,1,53.8-56.2
+Yan_2020,Denmark,MIX2-rnd,Yan_2020_Batch_5,True,2.75,1,53.8-56.2
+Tsapekos_2021,Denmark,MIX2-rnd,Tsapekos_2021_CSTR_1,False,2.75,1,53.8-56.2
+Tsapekos_2021,Denmark,MIX2-rnd,Tsapekos_2021_CSTR_2,False,2.75,1,53.5-56.0
+Tsapekos_2021,Denmark,MIX2-rnd,Tsapekos_2021_CSTR_3,False,20.25,2,27.5-45.8; 54.0-55.5
+Tsapekos_2021,Denmark,MIX2-rnd,Tsapekos_2021_CSTR_4,False,15.75,2,30.8-43.5; 53.8-56.2
+Tsapekos_2021,Denmark,MIX2-rnd,Tsapekos_2021_CSTR_5,False,14.75,2,31.0-42.8; 53.8-56.2
+DeBernardini_2022,Denmark,MIX2-rnd,DeBernardini_2022_CSTR_1,True,2.75,1,53.8-56.2
+DeBernardini_2022,Denmark,MIX2-rnd,DeBernardini_2022_CSTR_2,True,2.75,1,53.8-56.2
+DeBernardini_2022,Denmark,MIX2-rnd,DeBernardini_2022_CSTR_3,True,2.75,1,53.8-56.2
+DeBernardini_2022,Denmark,MIX2-rnd,DeBernardini_2022_CSTR_4,True,2.75,1,53.8-56.2
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_1,True,19.5,2,28.0-44.8; 54.0-56.2
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_2,True,2.75,1,53.5-56.0
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_3,True,2.75,1,54.0-56.5
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_4,True,2.75,1,53.8-56.2
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_5,True,2.75,1,54.0-56.5
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_6,True,2.75,1,53.8-56.2
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_7,True,2.75,1,53.8-56.2
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_8,False,19.0,1,29.0-47.8
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_9,False,19.0,1,29.2-48.0
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_10,True,16.5,2,31.5-45.0; 53.8-56.2
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_11,False,18.75,1,29.8-48.2
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_12,False,19.0,1,28.2-47.0
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_13,True,19.25,2,31.0-47.8; 53.5-55.5
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_14,False,19.0,1,29.2-48.0
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_15,False,19.0,1,29.2-48.0
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_16,False,18.75,1,29.8-48.2
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_17,True,20.0,2,24.0-41.8; 54.2-56.0
+Unpublished_np,Denmark,MIX2-rnd,Unpublished_np_Batch_18,True,2.75,1,53.8-56.2
+Campanaro_2018,Denmark,SEL,Campanaro_2018_BGP_1,True,34.5,1,17.8-52.0
+Campanaro_2018,Denmark,SEL,Campanaro_2018_BGP_2,True,12.0,1,32.2-44.0
+Campanaro_2018,Denmark,SEL,Campanaro_2018_BGP_3,True,21.5,1,26.0-47.2
+Campanaro_2018,Denmark,SEL,Campanaro_2018_BGP_4,False,12.25,2,30.5-39.8; 53.8-56.2
+Campanaro_2018,Denmark,SEL,Campanaro_2018_BGP_5,False,10.5,2,31.8-39.5; 53.8-56.0
+Campanaro_2018,Denmark,SEL,Campanaro_2018_BGP_6,True,27.25,1,21.2-48.2
+Campanaro_2018,Denmark,SEL,Campanaro_2018_BGP_7,True,20.75,1,24.2-44.8
+Campanaro_2018,Denmark,SEL,Campanaro_2018_BGP_8,True,27.0,1,19.2-46.0
+Campanaro_2018,Denmark,SEL,Campanaro_2018_BGP_9,True,28.75,1,17.8-46.2
+Campanaro_2018,Denmark,SEL,Campanaro_2018_BGP_10,True,26.0,1,20.5-46.2
+Campanaro_2018,Denmark,SEL,Campanaro_2018_BGP_11,False,12.75,2,31.0-41.0; 53.8-56.0
+Campanaro_2018,Denmark,SEL,Campanaro_2018_BGP_12,False,7.5,2,34.0-38.5; 53.8-56.2
+Campanaro_2018,Denmark,SEL,Campanaro_2018_BGP_13,False,14.0,2,30.0-42.8; 54.5-55.2
+Campanaro_2018,Denmark,SEL,Campanaro_2018_BGP_14,False,13.0,2,30.8-42.0; 54.2-55.5
+Fontana_2018,Denmark,SEL,Fontana_2018_CSTR_1,True,3.0,1,53.8-56.5
+Fontana_2018,Denmark,SEL,Fontana_2018_CSTR_2,False,16.25,1,28.8-44.8
+Fontana_2018,Denmark,SEL,Fontana_2018_CSTR_3,True,3.0,1,53.5-56.2
+Fontana_2018,Denmark,SEL,Fontana_2018_CSTR_4,True,3.0,1,53.8-56.5
+Fontana_2018,Denmark,SEL,Fontana_2018_CSTR_5,False,17.0,1,28.2-45.0
+Fontana_2018,Denmark,SEL,Fontana_2018_CSTR_6,True,3.0,1,53.5-56.2
+Kougias_2018,Denmark,SEL,Kougias_2018_CSTR_1,True,13.25,2,27.8-38.0; 53.8-56.2
+Kougias_2018,Denmark,SEL,Kougias_2018_CSTR_2,True,27.0,2,17.8-42.5; 53.8-55.5
+Kougias_2018,Denmark,SEL,Kougias_2018_CSTR_3,True,20.25,2,19.5-37.2; 54.0-56.0
+Campanaro_2016,Denmark,SEL,Campanaro_2016_CSTR_1,False,15.0,1,29.0-43.8
+Campanaro_2016,Denmark,SEL,Campanaro_2016_CSTR_2,True,17.5,2,26.8-42.0; 54.0-55.8
+Campanaro_2016,Denmark,SEL,Campanaro_2016_CSTR_3,False,17.0,1,27.5-44.2
+Campanaro_2016,Denmark,SEL,Campanaro_2016_CSTR_4,False,17.0,1,26.2-43.0
+Campanaro_2016,Denmark,SEL,Campanaro_2016_CSTR_5,False,15.75,1,27.0-42.5
+Campanaro_2016,Denmark,SEL,Campanaro_2016_CSTR_6,False,18.0,1,26.0-43.8
+Campanaro_2016,Denmark,SEL,Campanaro_2016_CSTR_7,False,22.0,1,22.8-44.5
+Campanaro_2016,Denmark,SEL,Campanaro_2016_CSTR_8,False,17.0,1,27.5-44.2
+Campanaro_2016,Denmark,SEL,Campanaro_2016_CSTR_9,False,21.75,1,23.0-44.5
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_1,False,10.0,2,31.8-40.2; 54.2-55.2
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_2,True,3.0,1,53.2-56.0
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_3,True,16.5,2,28.8-42.2; 53.2-55.8
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_4,True,3.0,1,53.5-56.2
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_5,True,3.0,1,53.2-56.0
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_6,True,2.75,1,53.5-56.0
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_7,True,11.0,2,33.0-41.0; 53.2-55.8
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_8,True,3.0,1,53.2-56.0
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_9,True,9.0,2,33.2-39.0; 53.2-56.0
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_10,True,3.0,1,53.8-56.5
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_11,True,11.5,2,29.5-37.8; 53.5-56.2
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_12,True,3.0,1,53.5-56.2
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_13,True,10.25,2,30.8-37.8; 53.2-56.0
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_14,True,3.0,1,53.2-56.0
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_15,True,9.75,2,31.2-37.8; 53.5-56.2
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_16,True,3.0,1,53.5-56.2
+Kougias_2016,Denmark,SEL,Kougias_2016_Batch_17,False,21.25,1,23.8-44.8
+Zhu_2019,Denmark,SEL,Zhu_2019_CSTR_1,True,14.25,2,29.8-41.8; 54.0-55.8
+Zhu_2019,Denmark,SEL,Zhu_2019_CSTR_2,True,3.0,1,53.8-56.5
+Zhu_2019,Denmark,SEL,Zhu_2019_CSTR_3,True,13.0,2,32.0-42.2; 53.5-55.8
+Zhu_2019,Denmark,SEL,Zhu_2019_CSTR_4,True,3.0,1,53.8-56.5
+Zhu_2019,Denmark,SEL,Zhu_2019_CSTR_5,True,5.5,2,35.0-37.2; 53.2-56.0
+Zhu_2019,Denmark,SEL,Zhu_2019_CSTR_6,True,3.0,1,53.8-56.5
+Zhu_2019,Denmark,SEL,Zhu_2019_CSTR_7,True,4.5,2,36.2-37.5; 53.8-56.5
+Zhu_2019,Denmark,SEL,Zhu_2019_CSTR_8,True,3.0,1,53.5-56.2
+Mosbaek_2016,Denmark,SEL,Mosbaek_2016_Batch_1,False,12.0,2,31.8-42.0; 53.8-55.0
+Mosbaek_2016,Denmark,SEL,Mosbaek_2016_Batch_2,False,18.5,1,26.5-44.8
+Treu_2018,Denmark,SEL,Treu_2018_CSTR_1,True,21.5,1,22.0-43.2
+Treu_2018,Denmark,SEL,Treu_2018_CSTR_2,True,29.0,1,13.5-42.2
+Treu_2018,Denmark,SEL,Treu_2018_CSTR_3,True,7.0,2,33.5-37.5; 53.8-56.2
+Treu_2018,Denmark,SEL,Treu_2018_CSTR_4,False,13.25,1,28.5-41.5
+Hao_2020,Denmark,SEL,Hao_2020_Batch_1,True,19.25,1,28.2-47.2
+Hao_2020,Denmark,SEL,Hao_2020_CSTR_1,True,20.0,1,27.8-47.5
+Hao_2020,Denmark,SEL,Hao_2020_Batch_2,True,15.0,1,30.0-44.8
+Hao_2020,Denmark,SEL,Hao_2020_CSTR_2,True,11.75,1,31.8-43.2
+Hao_2020,Denmark,SEL,Hao_2020_Batch_3,True,20.5,1,26.2-46.5
+Hao_2020,Denmark,SEL,Hao_2020_CSTR_3,True,22.75,1,24.0-46.5
+Hao_2020,Denmark,SEL,Hao_2020_Batch_4,True,31.75,1,20.0-51.5
+Hao_2020,Denmark,SEL,Hao_2020_CSTR_4,True,22.5,1,24.5-46.8
+Zhu_2020,Denmark,SEL,Zhu_2020_CSTR_1,False,7.75,1,34.0-41.5
+Zhu_2020,Denmark,SEL,Zhu_2020_CSTR_2,False,11.5,1,32.0-43.2
+Zhu_2020,Denmark,SEL,Zhu_2020_CSTR_3,False,8.25,1,33.2-41.2
+Zhu_2020,Denmark,SEL,Zhu_2020_CSTR_4,False,8.0,1,33.8-41.5
+Zhu_2020,Denmark,SEL,Zhu_2020_CSTR_5,False,11.75,1,32.0-43.5
+Zhu_2020,Denmark,SEL,Zhu_2020_CSTR_6,True,14.75,2,31.2-43.2; 53.5-55.8
+Zhu_2020,Denmark,SEL,Zhu_2020_CSTR_7,True,14.25,2,31.5-42.5; 53.2-56.0
+Zhu_2020,Denmark,SEL,Zhu_2020_CSTR_8,True,14.0,2,31.5-42.8; 53.5-55.8
+Zhu_2020,Denmark,SEL,Zhu_2020_CSTR_9,True,14.0,2,31.5-42.5; 53.2-55.8
+Yan_2020,Denmark,SEL,Yan_2020_CSTR_1,True,14.75,2,29.0-40.8; 53.8-56.2
+Yan_2020,Denmark,SEL,Yan_2020_CSTR_2,True,13.25,2,29.5-40.2; 54.0-56.0
+Yan_2020,Denmark,SEL,Yan_2020_CSTR_3,True,12.5,2,30.0-40.2; 54.2-56.0
+Yan_2020,Denmark,SEL,Yan_2020_CSTR_4,True,13.25,2,29.2-41.0; 54.5-55.5
+Yan_2020,Denmark,SEL,Yan_2020_Batch_1,True,3.0,1,53.5-56.2
+Yan_2020,Denmark,SEL,Yan_2020_Batch_2,True,3.0,1,53.8-56.5
+Yan_2020,Denmark,SEL,Yan_2020_Batch_3,True,3.0,1,53.5-56.2
+Yan_2020,Denmark,SEL,Yan_2020_Batch_4,True,3.0,1,53.8-56.5
+Yan_2020,Denmark,SEL,Yan_2020_Batch_5,True,3.0,1,53.5-56.2
+Tsapekos_2021,Denmark,SEL,Tsapekos_2021_CSTR_1,False,2.75,1,53.8-56.2
+Tsapekos_2021,Denmark,SEL,Tsapekos_2021_CSTR_2,False,2.75,1,53.5-56.0
+Tsapekos_2021,Denmark,SEL,Tsapekos_2021_CSTR_3,False,15.0,2,30.0-43.0; 54.0-55.5
+Tsapekos_2021,Denmark,SEL,Tsapekos_2021_CSTR_4,False,15.75,2,30.8-43.5; 53.8-56.2
+Tsapekos_2021,Denmark,SEL,Tsapekos_2021_CSTR_5,False,12.0,2,32.2-41.2; 53.8-56.2
+DeBernardini_2022,Denmark,SEL,DeBernardini_2022_CSTR_1,True,3.0,1,53.8-56.5
+DeBernardini_2022,Denmark,SEL,DeBernardini_2022_CSTR_2,True,3.0,1,53.8-56.5
+DeBernardini_2022,Denmark,SEL,DeBernardini_2022_CSTR_3,True,3.0,1,53.8-56.5
+DeBernardini_2022,Denmark,SEL,DeBernardini_2022_CSTR_4,True,3.0,1,53.8-56.5
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_1,True,17.5,2,29.0-43.8; 54.0-56.2
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_2,True,3.0,1,53.5-56.2
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_3,True,3.0,1,53.8-56.5
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_4,True,3.0,1,53.8-56.5
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_5,True,2.75,1,54.0-56.5
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_6,True,3.0,1,53.8-56.5
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_7,True,2.75,1,53.8-56.2
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_8,False,14.0,1,31.5-45.2
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_9,False,10.75,1,33.2-43.8
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_10,True,11.5,2,34.0-42.5; 53.8-56.2
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_11,False,10.25,1,34.0-44.0
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_12,False,10.75,1,32.2-42.8
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_13,True,14.0,2,33.8-45.0; 53.5-55.8
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_14,False,11.0,1,33.2-44.0
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_15,True,13.25,2,32.5-44.8; 54.5-55.0
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_16,False,11.75,1,33.2-44.8
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_17,True,19.75,2,24.2-41.5; 54.0-56.0
+Unpublished_np,Denmark,SEL,Unpublished_np_Batch_18,True,2.75,1,53.8-56.2
+Bremges_2015,Germany,INT,Bremges_2015_BGP,True,25.25,1,36.2-61.2
+Maus_2016,Germany,INT,Maus_2016_BGP,True,25.25,1,41.0-66.0
+Gullert_2016,Germany,INT,Gullert_2016_BGP,True,25.25,1,32.0-57.0
+Gullert_2016,Germany,INT,Gullert_2016_CSTR,True,25.25,1,36.8-61.8
+Stolze_2016,Germany,INT,Stolze_2016_BGP_1,True,25.25,1,34.0-59.0
+Stolze_2016,Germany,INT,Stolze_2016_BGP_2,True,25.25,1,32.2-57.2
+Stolze_2016,Germany,INT,Stolze_2016_BGP_3,True,25.25,1,31.0-56.0
+Stolze_2016,Germany,INT,Stolze_2016_BGP_4,True,25.25,1,41.5-66.5
+Maus_2020,Germany,INT,Maus_2020_CSTR_1,True,25.0,1,20.2-45.0
+Maus_2020,Germany,INT,Maus_2020_CSTR_2,True,25.25,1,19.2-44.2
+Maus_2020,Germany,INT,Maus_2020_CSTR_3,True,25.25,1,21.8-46.8
+Maus_2020,Germany,INT,Maus_2020_CSTR_4,True,25.25,1,22.8-47.8
+Maus_2020,Germany,INT,Maus_2020_CSTR_5,True,25.0,1,32.2-57.0
+Maus_2020,Germany,INT,Maus_2020_CSTR_6,True,25.25,1,39.8-64.8
+Maus_2020,Germany,INT,Maus_2020_CSTR_7,True,25.25,1,37.2-62.2
+Dyksma_2020,Germany,INT,Dyksma_2020_Batch_1,True,25.25,1,43.0-68.0
+Dyksma_2020,Germany,INT,Dyksma_2020_Batch_2,True,25.25,1,43.8-68.8
+Dyksma_2020,Germany,INT,Dyksma_2020_Batch_3,True,25.25,1,42.8-67.8
+Bremges_2015,Germany,INT-H,Bremges_2015_BGP,True,20.0,1,38.8-58.5
+Maus_2016,Germany,INT-H,Maus_2016_BGP,True,16.0,1,45.5-61.2
+Gullert_2016,Germany,INT-H,Gullert_2016_BGP,True,12.0,1,38.5-50.2
+Gullert_2016,Germany,INT-H,Gullert_2016_CSTR,False,12.75,1,43.0-55.5
+Stolze_2016,Germany,INT-H,Stolze_2016_BGP_1,True,16.75,1,38.2-54.8
+Stolze_2016,Germany,INT-H,Stolze_2016_BGP_2,True,23.75,1,33.0-56.5
+Stolze_2016,Germany,INT-H,Stolze_2016_BGP_3,True,17.25,1,35.0-52.0
+Stolze_2016,Germany,INT-H,Stolze_2016_BGP_4,True,13.25,1,47.5-60.5
+Maus_2020,Germany,INT-H,Maus_2020_CSTR_1,True,53.0,1,6.2-59.0
+Maus_2020,Germany,INT-H,Maus_2020_CSTR_2,True,40.5,1,11.8-52.0
+Maus_2020,Germany,INT-H,Maus_2020_CSTR_3,True,17.5,1,25.5-42.8
+Maus_2020,Germany,INT-H,Maus_2020_CSTR_4,True,35.75,1,17.5-53.0
+Maus_2020,Germany,INT-H,Maus_2020_CSTR_5,True,34.0,1,27.8-61.5
+Maus_2020,Germany,INT-H,Maus_2020_CSTR_6,True,21.75,1,41.5-63.0
+Maus_2020,Germany,INT-H,Maus_2020_CSTR_7,True,26.75,1,36.5-63.0
+Dyksma_2020,Germany,INT-H,Dyksma_2020_Batch_1,True,12.5,1,49.2-61.5
+Dyksma_2020,Germany,INT-H,Dyksma_2020_Batch_2,True,8.5,1,52.2-60.5
+Dyksma_2020,Germany,INT-H,Dyksma_2020_Batch_3,True,12.75,1,49.0-61.5
+Bremges_2015,Germany,MIX2,Bremges_2015_BGP,True,35.75,1,22.0-57.5
+Maus_2016,Germany,MIX2,Maus_2016_BGP,True,7.75,1,50.0-57.5
+Gullert_2016,Germany,MIX2,Gullert_2016_BGP,True,36.0,1,21.8-57.5
+Gullert_2016,Germany,MIX2,Gullert_2016_CSTR,True,26.5,2,27.2-45.5; 50.0-57.8
+Stolze_2016,Germany,MIX2,Stolze_2016_BGP_1,True,36.25,1,19.5-55.5
+Stolze_2016,Germany,MIX2,Stolze_2016_BGP_2,True,33.25,1,25.0-58.0
+Stolze_2016,Germany,MIX2,Stolze_2016_BGP_3,True,34.25,1,19.2-53.2
+Stolze_2016,Germany,MIX2,Stolze_2016_BGP_4,True,7.75,1,50.2-57.8
+Maus_2020,Germany,MIX2,Maus_2020_CSTR_1,True,33.75,1,13.8-47.2
+Maus_2020,Germany,MIX2,Maus_2020_CSTR_2,True,33.75,1,12.2-45.8
+Maus_2020,Germany,MIX2,Maus_2020_CSTR_3,True,33.75,1,15.8-49.2
+Maus_2020,Germany,MIX2,Maus_2020_CSTR_4,True,33.75,1,18.0-51.5
+Maus_2020,Germany,MIX2,Maus_2020_CSTR_5,True,37.5,1,21.2-58.5
+Maus_2020,Germany,MIX2,Maus_2020_CSTR_6,True,20.25,2,31.0-43.0; 50.8-58.5
+Maus_2020,Germany,MIX2,Maus_2020_CSTR_7,True,32.25,2,24.5-48.5; 50.2-58.0
+Dyksma_2020,Germany,MIX2,Dyksma_2020_Batch_1,True,7.75,1,50.8-58.2
+Dyksma_2020,Germany,MIX2,Dyksma_2020_Batch_2,True,7.75,1,51.0-58.5
+Dyksma_2020,Germany,MIX2,Dyksma_2020_Batch_3,True,7.75,1,50.8-58.2
+Bremges_2015,Germany,MIX2-H,Bremges_2015_BGP,True,18.75,2,32.2-43.2; 50.5-57.8
+Maus_2016,Germany,MIX2-H,Maus_2016_BGP,True,8.75,1,49.5-58.0
+Gullert_2016,Germany,MIX2-H,Gullert_2016_BGP,True,28.0,2,26.8-48.2; 51.0-57.0
+Gullert_2016,Germany,MIX2-H,Gullert_2016_CSTR,True,14.75,2,32.2-40.5; 51.0-57.0
+Stolze_2016,Germany,MIX2-H,Stolze_2016_BGP_1,True,12.0,1,30.2-42.0
+Stolze_2016,Germany,MIX2-H,Stolze_2016_BGP_2,True,19.0,2,31.8-44.0; 51.0-57.2
+Stolze_2016,Germany,MIX2-H,Stolze_2016_BGP_3,True,13.75,1,29.0-42.5
+Stolze_2016,Germany,MIX2-H,Stolze_2016_BGP_4,True,5.25,1,51.5-56.5
+Maus_2020,Germany,MIX2-H,Maus_2020_CSTR_1,True,24.0,1,18.8-42.5
+Maus_2020,Germany,MIX2-H,Maus_2020_CSTR_2,True,25.25,1,16.5-41.5
+Maus_2020,Germany,MIX2-H,Maus_2020_CSTR_3,True,22.75,1,21.2-43.8
+Maus_2020,Germany,MIX2-H,Maus_2020_CSTR_4,True,22.25,1,23.8-45.8
+Maus_2020,Germany,MIX2-H,Maus_2020_CSTR_5,True,19.0,2,29.5-42.0; 52.0-58.0
+Maus_2020,Germany,MIX2-H,Maus_2020_CSTR_6,True,9.75,2,34.5-39.5; 52.5-56.8
+Maus_2020,Germany,MIX2-H,Maus_2020_CSTR_7,True,12.0,2,32.2-40.5; 52.8-56.0
+Dyksma_2020,Germany,MIX2-H,Dyksma_2020_Batch_1,True,6.25,1,51.5-57.5
+Dyksma_2020,Germany,MIX2-H,Dyksma_2020_Batch_2,True,6.0,1,52.0-57.8
+Dyksma_2020,Germany,MIX2-H,Dyksma_2020_Batch_3,True,5.75,1,51.8-57.2
+Bremges_2015,Germany,MIX3,Bremges_2015_BGP,True,27.0,2,29.2-46.5; 49.5-58.8
+Maus_2016,Germany,MIX3,Maus_2016_BGP,True,10.25,1,48.8-58.8
+Gullert_2016,Germany,MIX3,Gullert_2016_BGP,True,43.75,3,9.5-25.8; 29.0-46.5; 49.5-58.8
+Gullert_2016,Germany,MIX3,Gullert_2016_CSTR,True,26.5,2,29.8-45.8; 49.0-59.0
+Stolze_2016,Germany,MIX3,Stolze_2016_BGP_1,True,24.5,2,28.5-46.0; 51.0-57.5
+Stolze_2016,Germany,MIX3,Stolze_2016_BGP_2,True,39.0,3,11.2-23.8; 30.8-46.5; 49.2-59.2
+Stolze_2016,Germany,MIX3,Stolze_2016_BGP_3,True,22.75,2,29.5-47.2; 51.5-56.0
+Stolze_2016,Germany,MIX3,Stolze_2016_BGP_4,True,10.25,1,49.0-59.0
+Maus_2020,Germany,MIX3,Maus_2020_CSTR_1,True,45.5,2,4.2-46.5; 52.5-55.2
+Maus_2020,Germany,MIX3,Maus_2020_CSTR_2,True,46.0,2,4.0-46.8; 52.2-55.0
+Maus_2020,Germany,MIX3,Maus_2020_CSTR_3,True,37.25,1,8.5-45.5
+Maus_2020,Germany,MIX3,Maus_2020_CSTR_4,True,18.0,1,28.5-46.2
+Maus_2020,Germany,MIX3,Maus_2020_CSTR_5,True,27.0,2,28.2-45.5; 50.5-59.8
+Maus_2020,Germany,MIX3,Maus_2020_CSTR_6,True,25.5,2,29.5-44.5; 49.8-59.8
+Maus_2020,Germany,MIX3,Maus_2020_CSTR_7,True,26.75,2,28.5-44.8; 49.2-59.2
+Dyksma_2020,Germany,MIX3,Dyksma_2020_Batch_1,True,10.25,1,49.5-59.5
+Dyksma_2020,Germany,MIX3,Dyksma_2020_Batch_2,True,10.25,1,49.8-59.8
+Dyksma_2020,Germany,MIX3,Dyksma_2020_Batch_3,True,10.25,1,49.5-59.5
+Bremges_2015,Germany,MIX3-H,Bremges_2015_BGP,True,28.5,2,30.0-45.8; 48.0-60.2
+Maus_2016,Germany,MIX3-H,Maus_2016_BGP,True,12.75,1,47.5-60.0
+Gullert_2016,Germany,MIX3-H,Gullert_2016_BGP,True,52.25,1,7.0-59.0
+Gullert_2016,Germany,MIX3-H,Gullert_2016_CSTR,True,26.75,2,29.2-46.5; 49.5-58.5
+Stolze_2016,Germany,MIX3-H,Stolze_2016_BGP_1,True,30.25,2,27.0-47.5; 49.8-59.0
+Stolze_2016,Germany,MIX3-H,Stolze_2016_BGP_2,True,35.5,3,9.2-26.0; 34.5-43.0; 49.5-59.0
+Stolze_2016,Germany,MIX3-H,Stolze_2016_BGP_3,True,29.0,2,27.8-49.5; 50.2-57.0
+Stolze_2016,Germany,MIX3-H,Stolze_2016_BGP_4,True,7.25,1,50.5-57.5
+Maus_2020,Germany,MIX3-H,Maus_2020_CSTR_1,True,54.0,2,0.5-50.0; 51.8-55.8
+Maus_2020,Germany,MIX3-H,Maus_2020_CSTR_2,True,54.5,1,1.2-55.5
+Maus_2020,Germany,MIX3-H,Maus_2020_CSTR_3,True,40.75,1,6.8-47.2
+Maus_2020,Germany,MIX3-H,Maus_2020_CSTR_4,True,35.5,1,16.0-51.2
+Maus_2020,Germany,MIX3-H,Maus_2020_CSTR_5,True,24.5,2,29.5-44.2; 50.5-59.8
+Maus_2020,Germany,MIX3-H,Maus_2020_CSTR_6,True,25.0,2,27.8-46.0; 51.5-57.8
+Maus_2020,Germany,MIX3-H,Maus_2020_CSTR_7,True,21.0,2,28.8-44.5; 52.0-56.8
+Dyksma_2020,Germany,MIX3-H,Dyksma_2020_Batch_1,True,9.0,1,50.2-59.0
+Dyksma_2020,Germany,MIX3-H,Dyksma_2020_Batch_2,True,8.75,1,50.5-59.0
+Dyksma_2020,Germany,MIX3-H,Dyksma_2020_Batch_3,True,8.25,1,50.5-58.5
+Bremges_2015,Germany,INT-rnd,Bremges_2015_BGP,False,16.0,1,40.8-56.5
+Maus_2016,Germany,INT-rnd,Maus_2016_BGP,True,16.0,1,45.5-61.2
+Gullert_2016,Germany,INT-rnd,Gullert_2016_BGP,True,16.0,1,36.5-52.2
+Gullert_2016,Germany,INT-rnd,Gullert_2016_CSTR,False,16.25,1,41.2-57.2
+Stolze_2016,Germany,INT-rnd,Stolze_2016_BGP_1,True,16.25,1,38.5-54.5
+Stolze_2016,Germany,INT-rnd,Stolze_2016_BGP_2,True,16.25,1,36.8-52.8
+Stolze_2016,Germany,INT-rnd,Stolze_2016_BGP_3,True,16.0,1,35.8-51.5
+Stolze_2016,Germany,INT-rnd,Stolze_2016_BGP_4,True,16.25,1,46.0-62.0
+Maus_2020,Germany,INT-rnd,Maus_2020_CSTR_1,True,16.0,1,24.8-40.5
+Maus_2020,Germany,INT-rnd,Maus_2020_CSTR_2,True,16.0,1,24.0-39.8
+Maus_2020,Germany,INT-rnd,Maus_2020_CSTR_3,True,16.0,1,26.2-42.0
+Maus_2020,Germany,INT-rnd,Maus_2020_CSTR_4,True,16.0,1,27.2-43.0
+Maus_2020,Germany,INT-rnd,Maus_2020_CSTR_5,False,16.0,1,36.8-52.5
+Maus_2020,Germany,INT-rnd,Maus_2020_CSTR_6,True,16.0,1,44.2-60.0
+Maus_2020,Germany,INT-rnd,Maus_2020_CSTR_7,True,16.25,1,41.8-57.8
+Dyksma_2020,Germany,INT-rnd,Dyksma_2020_Batch_1,True,16.0,1,47.5-63.2
+Dyksma_2020,Germany,INT-rnd,Dyksma_2020_Batch_2,True,16.0,1,48.5-64.2
+Dyksma_2020,Germany,INT-rnd,Dyksma_2020_Batch_3,True,16.0,1,47.2-63.0
+Bremges_2015,Germany,MIX2-rnd,Bremges_2015_BGP,True,17.5,2,30.5-44.8; 52.8-55.5
+Maus_2016,Germany,MIX2-rnd,Maus_2016_BGP,True,3.75,1,52.0-55.5
+Gullert_2016,Germany,MIX2-rnd,Gullert_2016_BGP,True,17.5,2,30.2-44.8; 52.8-55.2
+Gullert_2016,Germany,MIX2-rnd,Gullert_2016_CSTR,False,3.75,1,52.2-55.8
+Stolze_2016,Germany,MIX2-rnd,Stolze_2016_BGP_1,True,16.5,1,28.0-44.2
+Stolze_2016,Germany,MIX2-rnd,Stolze_2016_BGP_2,True,8.5,2,35.5-40.2; 52.5-55.8
+Stolze_2016,Germany,MIX2-rnd,Stolze_2016_BGP_3,True,16.5,1,27.8-44.0
+Stolze_2016,Germany,MIX2-rnd,Stolze_2016_BGP_4,True,3.75,1,52.2-55.8
+Maus_2020,Germany,MIX2-rnd,Maus_2020_CSTR_1,True,16.5,1,22.5-38.8
+Maus_2020,Germany,MIX2-rnd,Maus_2020_CSTR_2,True,16.75,1,20.8-37.2
+Maus_2020,Germany,MIX2-rnd,Maus_2020_CSTR_3,True,16.5,1,24.2-40.5
+Maus_2020,Germany,MIX2-rnd,Maus_2020_CSTR_4,True,16.75,1,26.5-43.0
+Maus_2020,Germany,MIX2-rnd,Maus_2020_CSTR_5,True,14.25,2,30.5-41.2; 53.5-56.5
+Maus_2020,Germany,MIX2-rnd,Maus_2020_CSTR_6,True,3.75,1,53.0-56.5
+Maus_2020,Germany,MIX2-rnd,Maus_2020_CSTR_7,True,3.5,1,52.8-56.0
+Dyksma_2020,Germany,MIX2-rnd,Dyksma_2020_Batch_1,True,3.75,1,52.8-56.2
+Dyksma_2020,Germany,MIX2-rnd,Dyksma_2020_Batch_2,True,3.75,1,53.0-56.5
+Dyksma_2020,Germany,MIX2-rnd,Dyksma_2020_Batch_3,True,3.75,1,52.8-56.2
+Bremges_2015,Germany,SEL,Bremges_2015_BGP,True,18.75,2,32.2-43.2; 50.5-57.8
+Maus_2016,Germany,SEL,Maus_2016_BGP,True,8.75,1,49.5-58.0
+Gullert_2016,Germany,SEL,Gullert_2016_BGP,True,28.0,2,26.8-48.2; 51.0-57.0
+Gullert_2016,Germany,SEL,Gullert_2016_CSTR,True,14.75,2,32.2-40.5; 51.0-57.0
+Stolze_2016,Germany,SEL,Stolze_2016_BGP_1,True,12.0,1,30.2-42.0
+Stolze_2016,Germany,SEL,Stolze_2016_BGP_2,True,19.0,2,31.8-44.0; 51.0-57.2
+Stolze_2016,Germany,SEL,Stolze_2016_BGP_3,True,13.75,1,29.0-42.5
+Stolze_2016,Germany,SEL,Stolze_2016_BGP_4,True,5.25,1,51.5-56.5
+Maus_2020,Germany,SEL,Maus_2020_CSTR_1,True,24.0,1,18.8-42.5
+Maus_2020,Germany,SEL,Maus_2020_CSTR_2,True,25.25,1,16.5-41.5
+Maus_2020,Germany,SEL,Maus_2020_CSTR_3,True,22.75,1,21.2-43.8
+Maus_2020,Germany,SEL,Maus_2020_CSTR_4,True,22.25,1,23.8-45.8
+Maus_2020,Germany,SEL,Maus_2020_CSTR_5,True,19.0,2,29.5-42.0; 52.0-58.0
+Maus_2020,Germany,SEL,Maus_2020_CSTR_6,True,9.75,2,34.5-39.5; 52.5-56.8
+Maus_2020,Germany,SEL,Maus_2020_CSTR_7,True,12.0,2,32.2-40.5; 52.8-56.0
+Dyksma_2020,Germany,SEL,Dyksma_2020_Batch_1,True,6.25,1,51.5-57.5
+Dyksma_2020,Germany,SEL,Dyksma_2020_Batch_2,True,6.0,1,52.0-57.8
+Dyksma_2020,Germany,SEL,Dyksma_2020_Batch_3,True,5.75,1,51.8-57.2
+Zampieri_np,Italy,INT,Zampieri_np_BGP_1,True,21.75,1,42.2-63.8
+Zampieri_np,Italy,INT,Zampieri_np_BGP_2,True,21.75,1,38.5-60.0
+Zampieri_np,Italy,INT,Zampieri_np_BGP_3,True,21.75,1,41.0-62.5
+Zampieri_np,Italy,INT,Zampieri_np_BGP_4,True,22.0,1,41.8-63.5
+Sibilla_np,Italy,INT,Sibilla_np_BGP,True,22.0,1,33.8-55.5
+Zampieri_np,Italy,INT-H,Zampieri_np_BGP_1,True,7.0,1,49.5-56.2
+Zampieri_np,Italy,INT-H,Zampieri_np_BGP_2,False,9.75,1,44.5-54.0
+Zampieri_np,Italy,INT-H,Zampieri_np_BGP_3,True,9.75,1,47.0-56.5
+Zampieri_np,Italy,INT-H,Zampieri_np_BGP_4,True,9.0,1,48.2-57.0
+Sibilla_np,Italy,INT-H,Sibilla_np_BGP,True,39.0,1,25.2-64.0
+Zampieri_np,Italy,MIX2,Zampieri_np_BGP_1,True,6.75,1,51.0-57.5
+Zampieri_np,Italy,MIX2,Zampieri_np_BGP_2,True,18.25,2,30.8-42.2; 50.5-56.8
+Zampieri_np,Italy,MIX2,Zampieri_np_BGP_3,True,6.75,1,50.5-57.0
+Zampieri_np,Italy,MIX2,Zampieri_np_BGP_4,True,6.5,1,51.2-57.5
+Sibilla_np,Italy,MIX2,Sibilla_np_BGP,True,27.5,2,25.0-46.5; 51.5-57.0
+Zampieri_np,Italy,MIX2-H,Zampieri_np_BGP_1,True,9.5,1,49.8-59.0
+Zampieri_np,Italy,MIX2-H,Zampieri_np_BGP_2,True,17.75,2,31.2-41.8; 50.2-57.0
+Zampieri_np,Italy,MIX2-H,Zampieri_np_BGP_3,True,10.25,1,48.8-58.8
+Zampieri_np,Italy,MIX2-H,Zampieri_np_BGP_4,True,12.0,1,48.5-60.2
+Sibilla_np,Italy,MIX2-H,Sibilla_np_BGP,True,22.25,2,27.5-43.8; 51.5-57.0
+Zampieri_np,Italy,MIX3,Zampieri_np_BGP_1,True,10.25,1,49.2-59.2
+Zampieri_np,Italy,MIX3,Zampieri_np_BGP_2,True,24.0,2,31.8-45.2; 48.8-58.8
+Zampieri_np,Italy,MIX3,Zampieri_np_BGP_3,True,10.25,1,48.8-58.8
+Zampieri_np,Italy,MIX3,Zampieri_np_BGP_4,True,10.25,1,49.5-59.5
+Sibilla_np,Italy,MIX3,Sibilla_np_BGP,True,27.75,2,27.0-45.0; 49.8-59.0
+Zampieri_np,Italy,MIX3-H,Zampieri_np_BGP_1,True,15.25,1,46.8-61.8
+Zampieri_np,Italy,MIX3-H,Zampieri_np_BGP_2,True,22.0,2,33.5-43.5; 48.0-59.5
+Zampieri_np,Italy,MIX3-H,Zampieri_np_BGP_3,True,16.75,1,45.5-62.0
+Zampieri_np,Italy,MIX3-H,Zampieri_np_BGP_4,True,20.0,1,44.5-64.2
+Sibilla_np,Italy,MIX3-H,Sibilla_np_BGP,True,30.75,2,25.8-46.2; 49.5-59.2
+Zampieri_np,Italy,INT-rnd,Zampieri_np_BGP_1,True,16.25,1,45.0-61.0
+Zampieri_np,Italy,INT-rnd,Zampieri_np_BGP_2,True,16.25,1,41.2-57.2
+Zampieri_np,Italy,INT-rnd,Zampieri_np_BGP_3,True,16.25,1,43.8-59.8
+Zampieri_np,Italy,INT-rnd,Zampieri_np_BGP_4,True,16.5,1,44.5-60.8
+Sibilla_np,Italy,INT-rnd,Sibilla_np_BGP,False,16.5,1,36.5-52.8
+Zampieri_np,Italy,MIX2-rnd,Zampieri_np_BGP_1,True,3.75,1,52.5-56.0
+Zampieri_np,Italy,MIX2-rnd,Zampieri_np_BGP_2,True,3.75,1,52.0-55.5
+Zampieri_np,Italy,MIX2-rnd,Zampieri_np_BGP_3,True,3.75,1,52.0-55.5
+Zampieri_np,Italy,MIX2-rnd,Zampieri_np_BGP_4,True,4.0,1,52.5-56.2
+Sibilla_np,Italy,MIX2-rnd,Sibilla_np_BGP,True,15.75,2,29.5-41.8; 52.8-55.8
+Zampieri_np,Italy,SEL,Zampieri_np_BGP_1,True,9.5,1,49.8-59.0
+Zampieri_np,Italy,SEL,Zampieri_np_BGP_2,True,17.75,2,31.2-41.8; 50.2-57.0
+Zampieri_np,Italy,SEL,Zampieri_np_BGP_3,True,10.25,1,48.8-58.8
+Zampieri_np,Italy,SEL,Zampieri_np_BGP_4,True,12.0,1,48.5-60.2
+Sibilla_np,Italy,SEL,Sibilla_np_BGP,True,22.25,2,27.5-43.8; 51.5-57.0
+Kouzuma_2017,Japan,INT,Kouzuma_2017_CSTR_1,True,24.25,1,42.8-66.8
+Kouzuma_2017,Japan,INT,Kouzuma_2017_CSTR_2,True,24.0,1,43.0-66.8
+Kouzuma_2017,Japan,INT,Kouzuma_2017_CSTR_3,True,24.0,1,43.2-67.0
+Kouzuma_2017,Japan,INT,Kouzuma_2017_CSTR_4,True,24.0,1,41.8-65.5
+Kouzuma_2017,Japan,INT,Kouzuma_2017_CSTR_5,True,24.0,1,42.5-66.2
+Kouzuma_2017,Japan,INT,Kouzuma_2017_CSTR_6,True,24.25,1,44.0-68.0
+Inaba_2019,Japan,INT,Inaba_2019_Batch_1,True,24.25,1,24.2-48.2
+Inaba_2019,Japan,INT,Inaba_2019_Batch_2,True,24.0,1,26.8-50.5
+Inaba_2019,Japan,INT,Inaba_2019_Batch_3,True,24.25,1,24.5-48.5
+Inaba_2019,Japan,INT,Inaba_2019_Batch_4,True,24.25,1,23.8-47.8
+Inaba_2019,Japan,INT,Inaba_2019_Batch_5,True,24.25,1,20.5-44.5
+Inaba_2019,Japan,INT,Inaba_2019_Batch_6,True,24.0,1,19.8-43.5
+Kouzuma_2017,Japan,INT-H,Kouzuma_2017_CSTR_1,True,31.25,1,39.0-70.0
+Kouzuma_2017,Japan,INT-H,Kouzuma_2017_CSTR_2,True,27.0,1,41.5-68.2
+Kouzuma_2017,Japan,INT-H,Kouzuma_2017_CSTR_3,True,25.25,1,42.8-67.8
+Kouzuma_2017,Japan,INT-H,Kouzuma_2017_CSTR_4,True,28.5,1,39.5-67.8
+Kouzuma_2017,Japan,INT-H,Kouzuma_2017_CSTR_5,True,20.0,1,44.5-64.2
+Kouzuma_2017,Japan,INT-H,Kouzuma_2017_CSTR_6,True,24.25,1,44.0-68.0
+Inaba_2019,Japan,INT-H,Inaba_2019_Batch_1,True,46.0,1,13.5-59.2
+Inaba_2019,Japan,INT-H,Inaba_2019_Batch_2,True,37.5,1,20.0-57.2
+Inaba_2019,Japan,INT-H,Inaba_2019_Batch_3,True,50.25,1,11.5-61.5
+Inaba_2019,Japan,INT-H,Inaba_2019_Batch_4,True,25.75,1,23.0-48.5
+Inaba_2019,Japan,INT-H,Inaba_2019_Batch_5,True,28.75,1,18.2-46.8
+Inaba_2019,Japan,INT-H,Inaba_2019_Batch_6,True,39.0,1,12.2-51.0
+Kouzuma_2017,Japan,MIX2,Kouzuma_2017_CSTR_1,True,6.5,1,51.8-58.0
+Kouzuma_2017,Japan,MIX2,Kouzuma_2017_CSTR_2,True,6.5,1,52.0-58.2
+Kouzuma_2017,Japan,MIX2,Kouzuma_2017_CSTR_3,True,6.5,1,52.0-58.2
+Kouzuma_2017,Japan,MIX2,Kouzuma_2017_CSTR_4,True,6.5,1,51.8-58.0
+Kouzuma_2017,Japan,MIX2,Kouzuma_2017_CSTR_5,True,6.5,1,52.0-58.2
+Kouzuma_2017,Japan,MIX2,Kouzuma_2017_CSTR_6,True,6.5,1,52.0-58.2
+Inaba_2019,Japan,MIX2,Inaba_2019_Batch_1,True,24.75,1,21.5-46.0
+Inaba_2019,Japan,MIX2,Inaba_2019_Batch_2,True,24.75,1,22.0-46.5
+Inaba_2019,Japan,MIX2,Inaba_2019_Batch_3,True,24.75,1,22.5-47.0
+Inaba_2019,Japan,MIX2,Inaba_2019_Batch_4,True,24.75,1,21.8-46.2
+Inaba_2019,Japan,MIX2,Inaba_2019_Batch_5,True,24.75,1,19.2-43.8
+Inaba_2019,Japan,MIX2,Inaba_2019_Batch_6,True,24.75,1,18.8-43.2
+Kouzuma_2017,Japan,MIX2-H,Kouzuma_2017_CSTR_1,True,8.5,1,50.8-59.0
+Kouzuma_2017,Japan,MIX2-H,Kouzuma_2017_CSTR_2,True,3.0,1,53.8-56.5
+Kouzuma_2017,Japan,MIX2-H,Kouzuma_2017_CSTR_3,True,4.75,1,53.0-57.5
+Kouzuma_2017,Japan,MIX2-H,Kouzuma_2017_CSTR_4,True,3.0,1,53.5-56.2
+Kouzuma_2017,Japan,MIX2-H,Kouzuma_2017_CSTR_5,True,3.5,1,53.5-56.8
+Kouzuma_2017,Japan,MIX2-H,Kouzuma_2017_CSTR_6,True,3.0,1,53.8-56.5
+Inaba_2019,Japan,MIX2-H,Inaba_2019_Batch_1,True,20.5,1,23.5-43.8
+Inaba_2019,Japan,MIX2-H,Inaba_2019_Batch_2,True,18.75,1,25.0-43.5
+Inaba_2019,Japan,MIX2-H,Inaba_2019_Batch_3,True,16.5,1,26.5-42.8
+Inaba_2019,Japan,MIX2-H,Inaba_2019_Batch_4,True,20.75,1,23.8-44.2
+Inaba_2019,Japan,MIX2-H,Inaba_2019_Batch_5,True,25.75,1,18.8-44.2
+Inaba_2019,Japan,MIX2-H,Inaba_2019_Batch_6,True,26.25,1,18.0-44.0
+Kouzuma_2017,Japan,MIX3,Kouzuma_2017_CSTR_1,True,9.25,1,50.5-59.5
+Kouzuma_2017,Japan,MIX3,Kouzuma_2017_CSTR_2,True,9.25,1,50.5-59.5
+Kouzuma_2017,Japan,MIX3,Kouzuma_2017_CSTR_3,True,9.25,1,50.8-59.8
+Kouzuma_2017,Japan,MIX3,Kouzuma_2017_CSTR_4,True,9.25,1,50.5-59.5
+Kouzuma_2017,Japan,MIX3,Kouzuma_2017_CSTR_5,True,9.25,1,50.5-59.5
+Kouzuma_2017,Japan,MIX3,Kouzuma_2017_CSTR_6,True,9.25,1,50.5-59.5
+Inaba_2019,Japan,MIX3,Inaba_2019_Batch_1,True,27.25,3,17.5-21.5; 26.2-44.2; 52.0-56.5
+Inaba_2019,Japan,MIX3,Inaba_2019_Batch_2,True,21.75,2,26.0-43.8; 52.8-56.2
+Inaba_2019,Japan,MIX3,Inaba_2019_Batch_3,True,21.75,2,26.2-44.2; 53.2-56.5
+Inaba_2019,Japan,MIX3,Inaba_2019_Batch_4,True,33.25,1,11.5-44.5
+Inaba_2019,Japan,MIX3,Inaba_2019_Batch_5,True,34.25,2,12.2-44.5; 53.2-54.8
+Inaba_2019,Japan,MIX3,Inaba_2019_Batch_6,True,41.75,2,4.8-43.8; 53.2-55.5
+Kouzuma_2017,Japan,MIX3-H,Kouzuma_2017_CSTR_1,True,13.0,1,48.5-61.2
+Kouzuma_2017,Japan,MIX3-H,Kouzuma_2017_CSTR_2,True,4.0,1,53.2-57.0
+Kouzuma_2017,Japan,MIX3-H,Kouzuma_2017_CSTR_3,True,6.5,1,52.0-58.2
+Kouzuma_2017,Japan,MIX3-H,Kouzuma_2017_CSTR_4,True,4.0,1,53.0-56.8
+Kouzuma_2017,Japan,MIX3-H,Kouzuma_2017_CSTR_5,True,5.0,1,52.8-57.5
+Kouzuma_2017,Japan,MIX3-H,Kouzuma_2017_CSTR_6,True,4.0,1,53.2-57.0
+Inaba_2019,Japan,MIX3-H,Inaba_2019_Batch_1,True,39.5,2,16.0-49.8; 51.5-56.8
+Inaba_2019,Japan,MIX3-H,Inaba_2019_Batch_2,True,33.5,2,19.8-49.2; 52.8-56.2
+Inaba_2019,Japan,MIX3-H,Inaba_2019_Batch_3,True,23.0,3,19.2-21.8; 26.5-44.0; 53.8-56.0
+Inaba_2019,Japan,MIX3-H,Inaba_2019_Batch_4,True,33.25,2,14.0-46.5; 54.5-54.8
+Inaba_2019,Japan,MIX3-H,Inaba_2019_Batch_5,True,34.5,2,13.8-46.2; 53.2-54.8
+Inaba_2019,Japan,MIX3-H,Inaba_2019_Batch_6,True,43.5,2,7.5-48.2; 53.2-55.5
+Kouzuma_2017,Japan,INT-rnd,Kouzuma_2017_CSTR_1,True,17.25,1,46.2-63.2
+Kouzuma_2017,Japan,INT-rnd,Kouzuma_2017_CSTR_2,True,17.5,1,46.2-63.5
+Kouzuma_2017,Japan,INT-rnd,Kouzuma_2017_CSTR_3,True,17.5,1,46.5-63.8
+Kouzuma_2017,Japan,INT-rnd,Kouzuma_2017_CSTR_4,True,17.5,1,45.0-62.2
+Kouzuma_2017,Japan,INT-rnd,Kouzuma_2017_CSTR_5,True,17.5,1,45.8-63.0
+Kouzuma_2017,Japan,INT-rnd,Kouzuma_2017_CSTR_6,True,17.25,1,47.5-64.5
+Inaba_2019,Japan,INT-rnd,Inaba_2019_Batch_1,True,17.5,1,27.8-45.0
+Inaba_2019,Japan,INT-rnd,Inaba_2019_Batch_2,True,17.5,1,30.0-47.2
+Inaba_2019,Japan,INT-rnd,Inaba_2019_Batch_3,True,17.5,1,27.8-45.0
+Inaba_2019,Japan,INT-rnd,Inaba_2019_Batch_4,True,17.25,1,27.2-44.2
+Inaba_2019,Japan,INT-rnd,Inaba_2019_Batch_5,True,17.25,1,24.0-41.0
+Inaba_2019,Japan,INT-rnd,Inaba_2019_Batch_6,True,17.5,1,23.0-40.2
+Kouzuma_2017,Japan,MIX2-rnd,Kouzuma_2017_CSTR_1,True,4.0,1,53.0-56.8
+Kouzuma_2017,Japan,MIX2-rnd,Kouzuma_2017_CSTR_2,True,4.25,1,53.0-57.0
+Kouzuma_2017,Japan,MIX2-rnd,Kouzuma_2017_CSTR_3,True,4.25,1,53.2-57.2
+Kouzuma_2017,Japan,MIX2-rnd,Kouzuma_2017_CSTR_4,True,4.0,1,53.0-56.8
+Kouzuma_2017,Japan,MIX2-rnd,Kouzuma_2017_CSTR_5,True,4.25,1,53.0-57.0
+Kouzuma_2017,Japan,MIX2-rnd,Kouzuma_2017_CSTR_6,True,4.25,1,53.0-57.0
+Inaba_2019,Japan,MIX2-rnd,Inaba_2019_Batch_1,True,16.25,1,25.8-41.8
+Inaba_2019,Japan,MIX2-rnd,Inaba_2019_Batch_2,True,16.25,1,26.2-42.2
+Inaba_2019,Japan,MIX2-rnd,Inaba_2019_Batch_3,True,16.5,1,26.5-42.8
+Inaba_2019,Japan,MIX2-rnd,Inaba_2019_Batch_4,True,16.25,1,26.0-42.0
+Inaba_2019,Japan,MIX2-rnd,Inaba_2019_Batch_5,True,16.25,1,23.5-39.5
+Inaba_2019,Japan,MIX2-rnd,Inaba_2019_Batch_6,True,16.5,1,22.8-39.0
+Kouzuma_2017,Japan,SEL,Kouzuma_2017_CSTR_1,True,8.5,1,50.8-59.0
+Kouzuma_2017,Japan,SEL,Kouzuma_2017_CSTR_2,True,3.0,1,53.8-56.5
+Kouzuma_2017,Japan,SEL,Kouzuma_2017_CSTR_3,True,4.75,1,53.0-57.5
+Kouzuma_2017,Japan,SEL,Kouzuma_2017_CSTR_4,True,3.0,1,53.5-56.2
+Kouzuma_2017,Japan,SEL,Kouzuma_2017_CSTR_5,True,3.5,1,53.5-56.8
+Kouzuma_2017,Japan,SEL,Kouzuma_2017_CSTR_6,True,3.0,1,53.8-56.5
+Inaba_2019,Japan,SEL,Inaba_2019_Batch_1,True,20.5,1,23.5-43.8
+Inaba_2019,Japan,SEL,Inaba_2019_Batch_2,True,18.75,1,25.0-43.5
+Inaba_2019,Japan,SEL,Inaba_2019_Batch_3,True,16.5,1,26.5-42.8
+Inaba_2019,Japan,SEL,Inaba_2019_Batch_4,True,20.75,1,23.8-44.2
+Inaba_2019,Japan,SEL,Inaba_2019_Batch_5,True,25.75,1,18.8-44.2
+Inaba_2019,Japan,SEL,Inaba_2019_Batch_6,True,26.25,1,18.0-44.0
+Detman_2021,Poland,INT,Detman_2021_CSTR_1,True,26.25,1,18.5-44.5
+Detman_2021,Poland,INT,Detman_2021_CSTR_2,True,26.25,1,20.2-46.2
+Detman_2021,Poland,INT,Detman_2021_CSTR_3,True,26.0,1,20.5-46.2
+Detman_2021,Poland,INT,Detman_2021_CSTR_4,True,26.25,1,20.0-46.0
+Detman_2021,Poland,INT,Detman_2021_CSTR_5,True,26.25,1,21.0-47.0
+Detman_2021,Poland,INT,Detman_2021_CSTR_6,True,26.25,1,23.2-49.2
+Detman_2021,Poland,INT,Detman_2021_CSTR_7,True,26.25,1,21.8-47.8
+Detman_2021,Poland,INT,Detman_2021_CSTR_8,True,26.25,1,23.5-49.5
+Detman_2021,Poland,INT-H,Detman_2021_CSTR_1,True,24.25,1,19.5-43.5
+Detman_2021,Poland,INT-H,Detman_2021_CSTR_2,True,30.75,1,18.0-48.5
+Detman_2021,Poland,INT-H,Detman_2021_CSTR_3,True,24.5,1,21.2-45.5
+Detman_2021,Poland,INT-H,Detman_2021_CSTR_4,True,21.75,1,22.2-43.8
+Detman_2021,Poland,INT-H,Detman_2021_CSTR_5,True,28.25,1,20.0-48.0
+Detman_2021,Poland,INT-H,Detman_2021_CSTR_6,True,27.25,1,22.8-49.8
+Detman_2021,Poland,INT-H,Detman_2021_CSTR_7,True,24.0,1,23.0-46.8
+Detman_2021,Poland,INT-H,Detman_2021_CSTR_8,True,25.25,1,24.0-49.0
+Detman_2021,Poland,MIX2,Detman_2021_CSTR_1,True,34.25,1,15.0-49.0
+Detman_2021,Poland,MIX2,Detman_2021_CSTR_2,True,34.25,1,15.5-49.5
+Detman_2021,Poland,MIX2,Detman_2021_CSTR_3,True,34.5,1,17.5-51.8
+Detman_2021,Poland,MIX2,Detman_2021_CSTR_4,True,34.25,1,16.2-50.2
+Detman_2021,Poland,MIX2,Detman_2021_CSTR_5,True,34.25,1,17.2-51.2
+Detman_2021,Poland,MIX2,Detman_2021_CSTR_6,True,34.25,1,17.0-51.0
+Detman_2021,Poland,MIX2,Detman_2021_CSTR_7,True,34.25,1,17.0-51.0
+Detman_2021,Poland,MIX2,Detman_2021_CSTR_8,True,34.25,1,18.2-52.2
+Detman_2021,Poland,MIX2-H,Detman_2021_CSTR_1,True,36.25,1,14.0-50.0
+Detman_2021,Poland,MIX2-H,Detman_2021_CSTR_2,True,28.25,1,18.5-46.5
+Detman_2021,Poland,MIX2-H,Detman_2021_CSTR_3,True,32.0,1,18.8-50.5
+Detman_2021,Poland,MIX2-H,Detman_2021_CSTR_4,True,26.75,1,20.0-46.5
+Detman_2021,Poland,MIX2-H,Detman_2021_CSTR_5,True,23.25,1,22.8-45.8
+Detman_2021,Poland,MIX2-H,Detman_2021_CSTR_6,True,18.25,1,25.0-43.0
+Detman_2021,Poland,MIX2-H,Detman_2021_CSTR_7,True,20.25,1,24.0-44.0
+Detman_2021,Poland,MIX2-H,Detman_2021_CSTR_8,False,17.25,1,26.8-43.8
+Detman_2021,Poland,MIX3,Detman_2021_CSTR_1,False,17.5,1,27.8-45.0
+Detman_2021,Poland,MIX3,Detman_2021_CSTR_2,False,27.0,3,18.0-22.8; 27.8-45.0; 51.8-56.0
+Detman_2021,Poland,MIX3,Detman_2021_CSTR_3,False,17.5,1,28.0-45.2
+Detman_2021,Poland,MIX3,Detman_2021_CSTR_4,False,17.5,1,27.8-45.0
+Detman_2021,Poland,MIX3,Detman_2021_CSTR_5,False,17.5,1,27.5-44.8
+Detman_2021,Poland,MIX3,Detman_2021_CSTR_6,False,21.5,2,27.5-44.8; 52.0-55.8
+Detman_2021,Poland,MIX3,Detman_2021_CSTR_7,False,19.25,2,27.8-45.0; 53.8-55.2
+Detman_2021,Poland,MIX3,Detman_2021_CSTR_8,False,17.5,1,28.0-45.2
+Detman_2021,Poland,MIX3-H,Detman_2021_CSTR_1,False,15.5,2,29.5-43.5; 54.0-55.0
+Detman_2021,Poland,MIX3-H,Detman_2021_CSTR_2,False,24.5,3,17.2-23.5; 29.8-43.0; 51.8-56.0
+Detman_2021,Poland,MIX3-H,Detman_2021_CSTR_3,False,16.0,1,28.8-44.5
+Detman_2021,Poland,MIX3-H,Detman_2021_CSTR_4,False,13.75,1,29.5-43.0
+Detman_2021,Poland,MIX3-H,Detman_2021_CSTR_5,False,11.75,1,30.5-42.0
+Detman_2021,Poland,MIX3-H,Detman_2021_CSTR_6,False,16.5,2,30.2-42.0; 51.8-56.0
+Detman_2021,Poland,MIX3-H,Detman_2021_CSTR_7,False,16.5,2,29.5-43.5; 53.5-55.5
+Detman_2021,Poland,MIX3-H,Detman_2021_CSTR_8,False,12.75,1,30.5-43.0
+Detman_2021,Poland,INT-rnd,Detman_2021_CSTR_1,True,17.0,1,23.2-40.0
+Detman_2021,Poland,INT-rnd,Detman_2021_CSTR_2,True,17.0,1,25.0-41.8
+Detman_2021,Poland,INT-rnd,Detman_2021_CSTR_3,True,17.0,1,25.0-41.8
+Detman_2021,Poland,INT-rnd,Detman_2021_CSTR_4,True,17.0,1,24.8-41.5
+Detman_2021,Poland,INT-rnd,Detman_2021_CSTR_5,False,17.25,1,25.5-42.5
+Detman_2021,Poland,INT-rnd,Detman_2021_CSTR_6,False,17.0,1,27.8-44.5
+Detman_2021,Poland,INT-rnd,Detman_2021_CSTR_7,False,17.0,1,26.5-43.2
+Detman_2021,Poland,INT-rnd,Detman_2021_CSTR_8,False,17.0,1,28.0-44.8
+Detman_2021,Poland,MIX2-rnd,Detman_2021_CSTR_1,True,16.25,1,24.0-40.0
+Detman_2021,Poland,MIX2-rnd,Detman_2021_CSTR_2,True,16.25,1,24.5-40.5
+Detman_2021,Poland,MIX2-rnd,Detman_2021_CSTR_3,False,16.25,1,26.8-42.8
+Detman_2021,Poland,MIX2-rnd,Detman_2021_CSTR_4,False,16.25,1,25.2-41.2
+Detman_2021,Poland,MIX2-rnd,Detman_2021_CSTR_5,False,16.25,1,26.2-42.2
+Detman_2021,Poland,MIX2-rnd,Detman_2021_CSTR_6,False,16.25,1,26.0-42.0
+Detman_2021,Poland,MIX2-rnd,Detman_2021_CSTR_7,False,16.25,1,26.0-42.0
+Detman_2021,Poland,MIX2-rnd,Detman_2021_CSTR_8,False,16.25,1,27.2-43.2
+Detman_2021,Poland,SEL,Detman_2021_CSTR_1,True,36.25,1,14.0-50.0
+Detman_2021,Poland,SEL,Detman_2021_CSTR_2,True,28.25,1,18.5-46.5
+Detman_2021,Poland,SEL,Detman_2021_CSTR_3,True,32.0,1,18.8-50.5
+Detman_2021,Poland,SEL,Detman_2021_CSTR_4,True,26.75,1,20.0-46.5
+Detman_2021,Poland,SEL,Detman_2021_CSTR_5,True,23.25,1,22.8-45.8
+Detman_2021,Poland,SEL,Detman_2021_CSTR_6,True,18.25,1,25.0-43.0
+Detman_2021,Poland,SEL,Detman_2021_CSTR_7,True,20.25,1,24.0-44.0
+Detman_2021,Poland,SEL,Detman_2021_CSTR_8,False,17.25,1,26.8-43.8
+Sun_2014,Sweden,INT,Sun_2014_CSTR_1,True,24.75,1,28.8-53.2
+Sun_2014,Sweden,INT,Sun_2014_Batch_2,False,24.75,1,39.0-63.5
+Frank_2016,Sweden,INT,Frank_2016_Batch,True,24.75,1,31.2-55.8
+Sun_2014,Sweden,INT-H,Sun_2014_CSTR_1,True,25.5,1,28.2-53.5
+Sun_2014,Sweden,INT-H,Sun_2014_Batch_2,False,23.0,1,40.0-62.8
+Frank_2016,Sweden,INT-H,Frank_2016_Batch,True,36.25,1,25.5-61.5
+Sun_2014,Sweden,MIX2,Sun_2014_CSTR_1,True,34.75,1,21.8-56.2
+Sun_2014,Sweden,MIX2,Sun_2014_Batch_2,False,7.75,1,50.8-58.2
+Frank_2016,Sweden,MIX2,Frank_2016_Batch,True,34.5,2,22.5-49.0; 50.8-58.2
+Sun_2014,Sweden,MIX2-H,Sun_2014_CSTR_1,True,18.0,1,29.0-46.8
+Sun_2014,Sweden,MIX2-H,Sun_2014_Batch_2,False,8.25,1,50.5-58.5
+Frank_2016,Sweden,MIX2-H,Frank_2016_Batch,True,14.5,2,30.8-40.8; 52.8-56.8
+Sun_2014,Sweden,MIX3,Sun_2014_CSTR_1,True,27.0,2,28.5-47.2; 51.0-58.8
+Sun_2014,Sweden,MIX3,Sun_2014_Batch_2,True,22.0,2,31.5-42.2; 49.2-60.0
+Frank_2016,Sweden,MIX3,Frank_2016_Batch,True,28.75,2,26.0-44.2; 49.8-59.8
+Sun_2014,Sweden,MIX3-H,Sun_2014_CSTR_1,True,25.25,2,31.2-44.2; 49.0-60.8
+Sun_2014,Sweden,MIX3-H,Sun_2014_Batch_2,True,21.5,2,33.2-40.8; 47.8-61.2
+Frank_2016,Sweden,MIX3-H,Frank_2016_Batch,True,29.25,2,24.0-46.2; 51.5-58.0
+Sun_2014,Sweden,INT-rnd,Sun_2014_CSTR_1,True,16.25,1,33.0-49.0
+Sun_2014,Sweden,INT-rnd,Sun_2014_Batch_2,False,16.25,1,43.2-59.2
+Frank_2016,Sweden,INT-rnd,Frank_2016_Batch,True,16.25,1,35.5-51.5
+Sun_2014,Sweden,MIX2-rnd,Sun_2014_CSTR_1,True,17.5,1,29.2-46.5
+Sun_2014,Sweden,MIX2-rnd,Sun_2014_Batch_2,False,4.75,1,52.2-56.8
+Frank_2016,Sweden,MIX2-rnd,Frank_2016_Batch,True,15.0,2,30.5-41.0; 52.8-56.8
+Sun_2014,Sweden,SEL,Sun_2014_CSTR_1,True,18.0,1,29.0-46.8
+Sun_2014,Sweden,SEL,Sun_2014_Batch_2,False,8.25,1,50.5-58.5
+Frank_2016,Sweden,SEL,Frank_2016_Batch,True,14.5,2,30.8-40.8; 52.8-56.8

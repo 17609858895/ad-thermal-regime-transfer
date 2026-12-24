@@ -1,0 +1,5 @@
+source_data/
+external/
+data_processed/
+figures/
+__pycache__/

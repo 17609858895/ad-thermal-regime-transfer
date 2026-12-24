@@ -1,0 +1,12 @@
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+scikit-learn==1.5.1
+lightgbm==4.6.0
+xgboost==3.2.0
+shap==0.52.0
+matplotlib==3.9.2
+statsmodels==0.15.0
+openpyxl==3.1.5
+joblib==1.4.2
+geopandas==1.2.0

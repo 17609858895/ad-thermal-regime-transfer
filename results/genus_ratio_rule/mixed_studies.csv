@@ -1,0 +1,9 @@
+marker,n,n_thermo,BAcc,thermo_correct,meso_correct
+Ratio,54,19,0.7022556390977444,18,16
+Methanothermobacter alone,54,19,0.6135338345864662,13,19
+Methanothrix alone,54,19,0.6857142857142857,19,13
+"Boosted trees, 12 genera",54,19,0.8142857142857143,19,22
+"Boosted trees, 121 features",54,19,0.7451127819548872,18,19
+"Logistic regression, 12 genera",54,19,0.8142857142857143,19,22
+"Boosted trees, 12 genera, balanced class weights",54,19,0.8142857142857143,19,22
+"Boosted trees, 121 features, balanced class weights",54,19,0.7451127819548872,18,19

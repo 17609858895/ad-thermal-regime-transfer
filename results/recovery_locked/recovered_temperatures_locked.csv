@@ -1,0 +1,27 @@
+sample,study,point_sel,config_sel,p_thermo_2,set90_MIX2H,width_MIX2H,set_regime_MIX2H,set90_INT,width_INT,set_regime_INT,set90_SEL,width_SEL,set_regime_SEL,SEL_variant,independent_label,country,reported_text
+Ruiz-Sanchez_2018_BGP_1,Ruiz-Sanchez_2018,35.68145901189591,C3_extra,0.0001215122489253,27.5-47.2,20.0,Both regimes,23.8-47.8,24.25,Both regimes,27.5-47.2,20.0,Both regimes,MIX2-H,Mesophilic,Spain,Mesophilic
+Ruiz-Sanchez_2018_BGP_2,Ruiz-Sanchez_2018,30.369693244217785,C3_extra,5.930940335024481e-05,22.5-47.8,25.5,Both regimes,18.2-42.5,24.5,Mesophilic/psychrophilic,22.5-47.8,25.5,Both regimes,MIX2-H,Mesophilic,Spain,Mesophilic
+Ruiz-Sanchez_2018_BGP_3,Ruiz-Sanchez_2018,27.59627760121848,C3_extra,0.0001180080730535,12.2-48.2,36.25,Both regimes,15.5-39.8,24.5,Mesophilic/psychrophilic,12.2-48.2,36.25,Both regimes,MIX2-H,Mesophilic,Spain,Mesophilic
+Ruiz-Sanchez_2018_BGP_4,Ruiz-Sanchez_2018,38.90693834526847,C3_extra,0.0002053793990122,20.5-50.2,30.0,Both regimes,26.8-51.0,24.5,Both regimes,20.5-50.2,30.0,Both regimes,MIX2-H,Mesophilic,Spain,Mesophilic
+Calusinska_2016_BGP_1,Calusinska_2016,41.61180356509827,C3_extra,0.0022978293614134,24.0-48.2,24.5,Both regimes,29.5-53.8,24.5,Both regimes,24.0-48.2,24.5,Both regimes,MIX2-H,Mesophilic,Luxembourg,
+Calusinska_2016_BGP_2,Calusinska_2016,43.1112657961495,C3_extra,0.0030008766118285,26.2-45.0,19.0,Mesophilic/psychrophilic,31.0-55.2,24.5,Both regimes,26.2-45.0,19.0,Mesophilic/psychrophilic,MIX2-H,Mesophilic,Luxembourg,
+Calusinska_2016_BGP_3,Calusinska_2016,41.36498744355536,C3_extra,0.0003277847344346,24.8-47.2,22.75,Both regimes,29.2-53.5,24.5,Both regimes,24.8-47.2,22.75,Both regimes,MIX2-H,Mesophilic,Luxembourg,
+Calusinska_2016_BGP_4,Calusinska_2016,44.42022074989058,C3_extra,0.0026482708544463,28.8-45.0,16.5,Mesophilic/psychrophilic,32.2-56.5,24.5,Both regimes,28.8-45.0,16.5,Mesophilic/psychrophilic,MIX2-H,Mesophilic,Luxembourg,
+Calusinska_2016_BGP_5,Calusinska_2016,47.29053651762463,C3_extra,0.2570720788339105,29.2-44.8; 53.2-57.0,19.75,Both regimes,35.2-59.2,24.25,Both regimes,29.2-44.8; 53.2-57.0,19.75,Both regimes,MIX2-H,Mesophilic,Luxembourg,
+Calusinska_2016_BGP_6,Calusinska_2016,51.40181906244712,C3_extra,0.9974134880937108,52.5-57.5,5.25,Thermophilic,39.2-63.5,24.5,Both regimes,52.5-57.5,5.25,Thermophilic,MIX2-H,Mesophilic,Luxembourg,
+Calusinska_2016_BGP_7,Calusinska_2016,50.860465003820885,C3_extra,0.9461689333121316,36.8-39.0; 52.5-57.5,7.75,Both regimes,38.8-63.0,24.5,Both regimes,36.8-39.0; 52.5-57.5,7.75,Both regimes,MIX2-H,Mesophilic,Luxembourg,
+Calusinska_2016_BGP_8,Calusinska_2016,47.74583669260789,C3_extra,0.1430604038993774,30.5-43.8; 53.5-56.8,17.0,Both regimes,35.8-59.8,24.25,Both regimes,30.5-43.8; 53.5-56.8,17.0,Both regimes,MIX2-H,Mesophilic,Luxembourg,
+Calusinska_2016_BGP_9,Calusinska_2016,47.75969840257572,C3_extra,0.9621446161900348,53.0-57.0,4.25,Thermophilic,35.8-59.8,24.25,Both regimes,53.0-57.0,4.25,Thermophilic,MIX2-H,Mesophilic,Luxembourg,
+Calusinska_2016_BGP_10,Calusinska_2016,44.52764388939607,C3_extra,0.0038493909712024,27.2-46.2,19.25,Both regimes,32.5-56.5,24.25,Both regimes,27.2-46.2,19.25,Both regimes,MIX2-H,Mesophilic,Luxembourg,
+Calusinska_2016_BGP_11,Calusinska_2016,49.97782791697138,C3_extra,0.3145752531708642,26.8-45.5; 53.2-57.0,23.0,Both regimes,38.0-62.0,24.25,Both regimes,26.8-45.5; 53.2-57.0,23.0,Both regimes,MIX2-H,Mesophilic,Luxembourg,
+Macedo_2020_CSTR_1,Macedo_2020,32.16955549870261,C3_extra,5.629287679978392e-05,13.5-49.2,36.0,Both regimes,20.0-44.2,24.5,Mesophilic/psychrophilic,13.5-49.2,36.0,Both regimes,MIX2-H,none,Brazil,
+Macedo_2020_CSTR_2,Macedo_2020,31.763061886131315,C3_extra,0.0001363929571156,15.0-48.5,33.75,Both regimes,19.8-43.8,24.25,Mesophilic/psychrophilic,15.0-48.5,33.75,Both regimes,MIX2-H,none,Brazil,
+Chao_np_Batch_1,Chao_np,34.12844310037123,C3_extra,0.003117425122279,16.0-50.0,34.25,Both regimes,22.0-46.2,24.5,Both regimes,16.0-50.0,34.25,Both regimes,MIX2-H,none,China,
+Chao_np_Batch_2,Chao_np,34.72106466096848,C3_extra,0.0032347495240018,16.8-48.8,32.25,Both regimes,22.8-46.8,24.25,Both regimes,16.8-48.8,32.25,Both regimes,MIX2-H,none,China,
+Chao_np_Batch_3,Chao_np,37.66792171491806,C3_extra,0.0217881084015743,18.2-48.8; 53.0-54.2,32.25,Both regimes,25.5-49.8,24.5,Both regimes,18.2-48.8; 53.0-54.2,32.25,Both regimes,MIX2-H,none,China,
+Chao_np_Batch_4,Chao_np,35.67450729827223,C3_extra,0.0001911831329366,15.0-44.8,30.0,Mesophilic/psychrophilic,23.8-47.8,24.25,Both regimes,15.0-44.8,30.0,Mesophilic/psychrophilic,MIX2-H,none,China,
+Chao_np_Batch_5,Chao_np,34.99490023887615,C3_extra,0.000180692192005,11.8-46.5,35.0,Both regimes,23.0-47.0,24.25,Both regimes,11.8-46.5,35.0,Both regimes,MIX2-H,none,China,
+Chao_np_Batch_6,Chao_np,34.90378862509356,C3_extra,0.0002782152830303,14.5-46.8,32.5,Both regimes,22.8-47.0,24.5,Both regimes,14.5-46.8,32.5,Both regimes,MIX2-H,none,China,
+Chao_np_Batch_7,Chao_np,35.928475126553515,C3_extra,0.0006908742325923,20.8-44.5,24.0,Mesophilic/psychrophilic,24.0-48.0,24.25,Both regimes,20.8-44.5,24.0,Mesophilic/psychrophilic,MIX2-H,none,China,
+Chao_np_Batch_8,Chao_np,34.972587291859874,C3_extra,0.0007209166127964,20.8-44.8,24.25,Mesophilic/psychrophilic,23.0-47.0,24.25,Both regimes,20.8-44.8,24.25,Mesophilic/psychrophilic,MIX2-H,none,China,
+Chao_np_Batch_9,Chao_np,33.83029527841336,C3_extra,0.0007047732708224,22.2-43.8,21.75,Mesophilic/psychrophilic,21.8-46.0,24.5,Both regimes,22.2-43.8,21.75,Mesophilic/psychrophilic,MIX2-H,none,China,

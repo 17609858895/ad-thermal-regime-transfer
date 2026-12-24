@@ -1,0 +1,13 @@
+region,share_of_two_genera,n,n_thermo,thermo_correct,meso_correct,errors
+Metagenomes,1-5%,36,22,21,11,4
+Metagenomes,5% or more,186,49,49,124,13
+Metagenomes,All,288,115,108,145,35
+Metagenomes,below 1%,66,44,38,10,18
+V35,1-5%,11,1,0,8,3
+V35,5% or more,227,13,11,212,4
+V35,All,261,16,13,236,12
+V35,below 1%,23,2,2,16,5
+V4,1-5%,4,0,0,3,1
+V4,5% or more,113,9,9,104,0
+V4,All,125,10,10,111,4
+V4,below 1%,8,1,1,4,3

@@ -1,0 +1,27 @@
+sample,study,country,P_thermophilic,T_point_LightGBM,T_if_meso,T_if_thermo,set90,set_regime,independent_label
+Ruiz-Sanchez_2018_BGP_1,Ruiz-Sanchez_2018,Spain,0.0001215122489253,35.09831921151962,37.34894827909309,53.96826557797071,24-51,Both regimes,Mesophilic (compendium text)
+Ruiz-Sanchez_2018_BGP_2,Ruiz-Sanchez_2018,Spain,5.930940335024481e-05,30.62250090387965,35.19297991601952,54.05371405459025,22-49,Both regimes,Mesophilic (compendium text)
+Ruiz-Sanchez_2018_BGP_3,Ruiz-Sanchez_2018,Spain,0.0001180080730535,26.930616263596413,30.284248907247157,53.87422522626619,17-44,Mesophilic/psychrophilic,Mesophilic (compendium text)
+Ruiz-Sanchez_2018_BGP_4,Ruiz-Sanchez_2018,Spain,0.0002053793990122,35.24425020929872,35.444272814707354,54.437295590683874,22-49,Both regimes,Mesophilic (compendium text)
+Calusinska_2016_BGP_1,Calusinska_2016,Luxembourg,0.0022978293614134,43.8202709674895,36.09932800914197,55.22101780709783,23-50,Both regimes,Mesophilic (original paper: 20 mesophilic full-scale digesters)
+Calusinska_2016_BGP_2,Calusinska_2016,Luxembourg,0.0030008766118285,43.68598586632495,35.59787375888728,55.091748098509285,22-49,Both regimes,Mesophilic (original paper: 20 mesophilic full-scale digesters)
+Calusinska_2016_BGP_3,Calusinska_2016,Luxembourg,0.0003277847344346,41.01179268766711,36.018683796066746,55.23268542588325,22-50,Both regimes,Mesophilic (original paper: 20 mesophilic full-scale digesters)
+Calusinska_2016_BGP_4,Calusinska_2016,Luxembourg,0.0026482708544463,44.47281996348862,36.93688487683999,55.05458219360872,24-50,Both regimes,Mesophilic (original paper: 20 mesophilic full-scale digesters)
+Calusinska_2016_BGP_5,Calusinska_2016,Luxembourg,0.2570720788339105,48.55945874458576,36.983968844811855,55.07726736888229,24-50; 52-58,Both regimes,Mesophilic (original paper: 20 mesophilic full-scale digesters)
+Calusinska_2016_BGP_6,Calusinska_2016,Luxembourg,0.9974134880937108,51.7463768410477,37.94416460046016,54.91579264448259,52-58,Thermophilic,Mesophilic (original paper: 20 mesophilic full-scale digesters)
+Calusinska_2016_BGP_7,Calusinska_2016,Luxembourg,0.9461689333121316,48.17099688244762,37.94044509932861,54.91279645551286,52-58,Thermophilic,Mesophilic (original paper: 20 mesophilic full-scale digesters)
+Calusinska_2016_BGP_8,Calusinska_2016,Luxembourg,0.1430604038993774,48.79419570523484,37.20436852822222,55.093471444038855,24-50; 52-57,Both regimes,Mesophilic (original paper: 20 mesophilic full-scale digesters)
+Calusinska_2016_BGP_9,Calusinska_2016,Luxembourg,0.9621446161900348,50.95542597922035,36.3417062276106,55.06561864781423,52-58,Thermophilic,Mesophilic (original paper: 20 mesophilic full-scale digesters)
+Calusinska_2016_BGP_10,Calusinska_2016,Luxembourg,0.0038493909712024,42.71446734526627,36.67983085714325,55.11312688578059,23-50,Both regimes,Mesophilic (original paper: 20 mesophilic full-scale digesters)
+Calusinska_2016_BGP_11,Calusinska_2016,Luxembourg,0.3145752531708642,50.17115830528708,36.18937130540571,55.19063760617573,24-48; 52-58,Both regimes,Mesophilic (original paper: 20 mesophilic full-scale digesters)
+Macedo_2020_CSTR_1,Macedo_2020,Brazil,5.629287679978392e-05,30.08205329521098,31.47563154891289,53.78500913164135,18-45,Mesophilic/psychrophilic,none available
+Macedo_2020_CSTR_2,Macedo_2020,Brazil,0.0001363929571156,30.855122433119437,31.769509985631625,53.83566095455058,18-45,Both regimes,none available
+Chao_np_Batch_1,Chao_np,China,0.003117425122279,30.650264207355267,32.94171379436366,53.70049426974954,20-46,Both regimes,none available
+Chao_np_Batch_2,Chao_np,China,0.0032347495240018,30.886636027359717,32.77618301582993,53.73642759509193,19-46,Both regimes,none available
+Chao_np_Batch_3,Chao_np,China,0.0217881084015743,35.30565677921902,33.39640823486242,53.85227758156825,20-47,Both regimes,none available
+Chao_np_Batch_4,Chao_np,China,0.0001911831329366,33.0559354184761,29.89001917417043,53.60487908991628,16-43,Mesophilic/psychrophilic,none available
+Chao_np_Batch_5,Chao_np,China,0.000180692192005,32.79737060362905,29.011599411178263,53.71387040277731,16-42,Mesophilic/psychrophilic,none available
+Chao_np_Batch_6,Chao_np,China,0.0002782152830303,33.26552161452094,30.64005774149337,53.57672327764566,17-44,Mesophilic/psychrophilic,none available
+Chao_np_Batch_7,Chao_np,China,0.0006908742325923,33.523524517372955,32.63847715863911,53.7905378427987,19-46,Both regimes,none available
+Chao_np_Batch_8,Chao_np,China,0.0007209166127964,33.66095576726284,32.71827273397285,53.89228742500045,19-46,Both regimes,none available
+Chao_np_Batch_9,Chao_np,China,0.0007047732708224,33.44795754424298,32.92749076373184,53.8044292046512,20-46,Both regimes,none available
