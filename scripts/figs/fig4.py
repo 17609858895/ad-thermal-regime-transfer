@@ -88,14 +88,13 @@ def draw_a(fig, ss):
     ax.set_xlabel("Mean |SHAP| (°C)")
     K.style(ax)
     share = imp.groupby("view").share.sum().reindex(["ARC", "FAM", "FUN", "DIV"])
-    ins = ax.inset_axes([0.50, 0.02, 0.36, 0.36])
+    ins = ax.inset_axes([0.60, 0.005, 0.36, 0.225])
     ins.pie(share.values, colors=[K.ROLE[v] for v in share.index], startangle=90, counterclock=False,
             wedgeprops=dict(width=0.42, edgecolor="white", linewidth=1.0))
     ins.set_aspect("equal")
-    ins.text(0, 0, "Groups", ha="center", va="center")
-    h = [Patch(facecolor=K.ROLE[v], edgecolor=K.edge(K.ROLE[v]), lw=0.7, label=f"{VIEW_NAME[v]} {s * 100:.0f}%")
+    h = [Patch(facecolor=K.ROLE[v], edgecolor=K.edge(K.ROLE[v]), lw=0.7, label=f"{VIEW_NAME[v].replace('MAG f', 'F')} {s * 100:.0f}%")
          for v, s in share.items()]
-    ax.legend(handles=h, loc="lower right", bbox_to_anchor=(1.03, 0.40), handlelength=0.9, handleheight=0.9,
+    ax.legend(handles=h, loc="lower right", bbox_to_anchor=(1.03, 0.235), handlelength=0.9, handleheight=0.9,
               handletextpad=0.4, labelspacing=0.25, borderaxespad=0.1)
 
 
@@ -141,7 +140,7 @@ def draw_b(fig, ss, labels=False):
     cb.set_ticks([0, 1])
     cb.set_ticklabels(["Low", "High"])
     cb.outline.set_linewidth(0.8)
-    cax.set_ylabel("Feature value (rank)", labelpad=2)
+    cax.set_ylabel("Feature value (rank)", labelpad=0)
     cax.tick_params(length=4, width=1.0)
 
 
@@ -205,18 +204,18 @@ def draw_d(fig, ss):
     for t in (25, 45):
         ax.axvline(t, color=K.MUTED, ls=(0, (2, 2)), lw=0.9, zorder=0)
         at.axvline(t, color=K.MUTED, ls=(0, (2, 2)), lw=0.9, zorder=0)
-    for tx, lab, xy in [("28xzH2_153", it("Syntrophaceticus"), (51.0, 0.05)),
-                        ("21ysBP_138", it("Tepidanaerobacter"), (56.8, 16.4))]:
+    for tx, lab, xy in [("28xzH2_153", it("Syntrophaceticus"), (56.6, 18.9)),
+                        ("21ysBP_138", it("Tepidanaerobacter"), (53.6, 16.9))]:
         r = m[m.taxon == tx].iloc[0]
         ax.annotate(lab, (r.optimum_C, r.tolerance_C), xytext=xy, ha="right", va="bottom",
-                    arrowprops=dict(arrowstyle="-", color=K.INK, lw=0.8, shrinkA=2, shrinkB=5), zorder=6)
+                    arrowprops=dict(arrowstyle="-", color=K.INK, lw=0.8, shrinkA=0, shrinkB=5, relpos=(0.98, 0.1)), zorder=6)
         ax.plot(r.optimum_C, r.tolerance_C, "o", ms=9, mfc="none", mec=K.INK, mew=1.2, zorder=5)
     ax.set_xlim(20, 57)
-    ax.set_ylim(0, 17.5)
+    ax.set_ylim(0, 20.6)
     ax.set_xticks([25, 35, 45, 55])
     ax.set_yticks([0, 5, 10, 15])
-    ax.set_xlabel("Thermal optimum (°C)")
-    ax.set_ylabel("Thermal tolerance (°C)")
+    ax.set_xlabel("Optimum (°C)")
+    ax.set_ylabel("Tolerance (°C)")
     hh, ll = ax.get_legend_handles_labels()
     at.legend(hh[::-1], ll[::-1], loc="lower center", bbox_to_anchor=(0.5, 1.02), ncol=2, handletextpad=0.1,
               labelspacing=0.25, columnspacing=0.8, borderaxespad=0.1, markerscale=1.0)
@@ -235,13 +234,13 @@ def draw_d(fig, ss):
 
 
 # ---------------------------------------------------------------- e: dependence
-DEP = [("clr_Methanothrix", it("Methanothrix") + " (CLR)"),
-       ("clr_Methanothermobacter", it("Methanothermobacter") + " (CLR)"),
-       ("fam_Tepidanaerobacteraceae", "Tepidanaerobacteraceae, log(1 + %)")]
+DEP = [("clr_Methanothrix", it("Methanothrix") + "\n(CLR)"),
+       ("clr_Methanothermobacter", it("Methanothermobacter") + "\n(CLR)"),
+       ("fam_Tepidanaerobacteraceae", "Tepidanaerobacteraceae\n(log(1 + %))")]
 
 
 def draw_e(fig, ss):
-    g = ss.subgridspec(1, 3, wspace=0.32)
+    g = ss.subgridspec(1, 3, wspace=0.3)
     reg = regime_of(yv)
     for j, (f, lab) in enumerate(DEP):
         ax = fig.add_subplot(g[j])
@@ -271,8 +270,8 @@ def draw_e(fig, ss):
         ax.set_xlabel(lab)
         if j == 0:
             ax.set_ylabel("SHAP value (°C)")
-            ax.legend(loc="lower left", bbox_to_anchor=(-0.01, 0.06), handletextpad=0.1, labelspacing=0.25,
-                      borderaxespad=0.1, markerscale=1.3)
+            ax.legend(loc="lower left", bbox_to_anchor=(-0.02, 1.0), handletextpad=0.1, columnspacing=1.2, ncol=3,
+                      borderaxespad=0.1, markerscale=1.5)
         ax.yaxis.set_major_locator(plt.MaxNLocator(4))
         if not f.startswith("fam_"):
             ax.xaxis.set_major_locator(plt.MaxNLocator(4))
@@ -281,24 +280,24 @@ def draw_e(fig, ss):
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c, "d": draw_d, "e": draw_e}
 STANDALONE = {"a": draw_a, "b": draw_b_alone, "c": draw_c, "d": draw_d, "e": draw_e}
-SIZES = {"a": (6.6, 4.8), "b": (7.6, 4.8), "c": (5.6, 5.2), "d": (7.2, 5.2), "e": (13.0, 3.8)}
+SIZES = {"a": (5.8, 4.4), "b": (6.4, 4.4), "c": (4.3, 4.8), "d": (4.9, 4.8), "e": (9.3, 3.2)}
 
 
 def main():
     K.setup()
     plt.rcParams.update({"mathtext.fontset": "custom", "mathtext.it": "Arial:italic", "mathtext.rm": "Arial",
                          "mathtext.default": "regular"})
-    fig = plt.figure(figsize=(13.0, 14.2))
-    gs = fig.add_gridspec(3, 1, height_ratios=[4.7, 5.0, 3.5], hspace=0.16, left=0.035, right=0.99, top=0.985,
+    fig = plt.figure(figsize=(9.3, 11.9))
+    gs = fig.add_gridspec(3, 1, height_ratios=[4.2, 4.4, 3.1], hspace=0.10, left=0.035, right=0.99, top=0.985,
                           bottom=0.01)
-    r1 = gs[0].subgridspec(1, 2, width_ratios=[1.12, 1.0], wspace=0.08)
-    r2 = gs[1].subgridspec(1, 2, width_ratios=[0.95, 1.12], wspace=0.14)
+    r1 = gs[0].subgridspec(1, 2, width_ratios=[1.45, 1.0], wspace=0.05)
+    r2 = gs[1].subgridspec(1, 2, width_ratios=[1.0, 1.1], wspace=0.09)
     K.draw_panel(fig, r1[0], "a", draw_a)
     K.draw_panel(fig, r1[1], "b", draw_b)
     K.draw_panel(fig, r2[0], "c", draw_c)
     K.draw_panel(fig, r2[1], "d", draw_d)
     K.draw_panel(fig, gs[2], "e", draw_e)
-    K.save(fig, OUT, STEM)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in STANDALONE.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "fig4.py",

@@ -28,7 +28,7 @@ TARGETS = [("temp_C", "Temperature", "reg", None), ("log_HRT", "HRT", "reg", Non
            ("scale", "Scale", "clf", 1 / 2), ("reactor", "Reactor type", "clf", 1 / 3),
            ("feed6", "Feedstock", "clf", 1 / 6)]
 VIEWS = [("ARC", "Archaea"), ("FUN", "Function"), ("FAM", "MAG families"), ("DIV", "Diversity"),
-         ("ARC+FUN+DIV", "Without families"), ("ALL(+FAM)", "All four"), ("ALL(+MAG)", "All four + MAGs")]
+         ("ARC+FUN+DIV", "No families"), ("ALL(+FAM)", "All four"), ("ALL(+MAG)", "All + MAGs")]
 LEARN = pd.read_csv(os.path.join(K.RES, "reg_temp_C_AGG_tf", "learner_metrics_with_gap.csv"))
 FP = pd.read_csv(os.path.join(K.RES, "fingerprint", "feature_fingerprint.csv"))
 FAMILY_COL = {"ML": K.PAL[4], "Transfer function": K.PAL[6], "Mixture": K.PAL[2]}
@@ -41,7 +41,7 @@ FEAT_LABEL = {"raw_Methanothrix": r"$\it{Methanothrix}$ (%)", "clr_Methanothermo
               "mag_50dbBF_028": "Clostridiales MAG", "fun_DNRA_Bacte": "DNRA, Bacteroidetes",
               "fam_Tepidanaerobacteraceae": "Tepidanaerobacteraceae", "fun_WLP_Firmi": "Wood–Ljungdahl, Firmicutes",
               "Shannon": "Shannon diversity", "raw_Methanospirillum": r"$\it{Methanospirillum}$ (%)",
-              "fun_ASR_Bacte": "Sulfate assimilation, Bacteroidetes", "mag_15tlH2_148": "Firmicutes MAG",
+              "fun_ASR_Bacte": "SO$_4$ assimil., Bacteroidetes", "mag_15tlH2_148": "Firmicutes MAG",
               "fam_Syntrophaceae": "Syntrophaceae"}
 
 
@@ -97,7 +97,7 @@ def draw_a(fig, ss):
         _scenario(ax, x0, lev)
         ax.text(x0 + width / 2, -0.7, labels[i], ha="center", va="top")
     xend = 4 * width + 3 * gap
-    ax.add_patch(FancyArrowPatch((0.5, -3.1), (xend - 0.5, -3.1), arrowstyle="-|>", mutation_scale=16,
+    ax.add_patch(FancyArrowPatch((0.5, -3.0), (xend - 0.5, -3.0), arrowstyle="-|>", mutation_scale=16,
                                  color=K.INK, lw=1.4))
     ax.text(xend / 2, -3.5, "Increasing transfer distance", ha="center", va="top", color=K.INK)
     # key: training vs held-out sample
@@ -108,8 +108,8 @@ def draw_a(fig, ss):
         c = K.ROLE[lev]
         ax.add_patch(Circle((kx + i * 0.95, 3.1), 0.36, facecolor=c, edgecolor=K.edge(c), lw=0.9))
     ax.text(kx - 0.45, 2.2, "Withheld", va="top")
-    ax.set_xlim(-0.3, xend + 7.4)
-    ax.set_ylim(-5.2, 6.9)
+    ax.set_xlim(-0.3, xend + 8.2)
+    ax.set_ylim(-5.4, 6.9)
     ax.set_aspect("equal")
     ax.axis("off")
     ax.set_gid("fixed_aspect")
@@ -158,18 +158,18 @@ def draw_b(fig, ss):
         if yy in header.values():
             tick.tick1line.set_visible(False)
     ax.set_ylim(-0.6, 9.6)
-    ax.set_xlim(-0.36, 1.02)
+    ax.set_xlim(-0.36, 1.08)
     ax.set_xticks([0, 0.5, 1.0])
     ax.set_xlabel("R² or balanced accuracy")
     handles = [Line2D([], [], marker="o", ls="", ms=8.5, mfc="white", mec=K.edge(K.ROLE["random"]), mew=1.6,
-                      label="Random split, best"),
+                      label="Random, best"),
                Line2D([], [], marker="o", ls="", ms=8.5, mfc=K.ROLE["study"], mec=K.edge(K.ROLE["study"]),
-                      label="Withheld study, best"),
+                      label="Withheld, best"),
                Line2D([], [], marker="D", ls="", ms=5.5, mfc=K.PAL[6], mec=K.edge(K.PAL[6]), mew=0.8,
-                      label="Withheld study, mean"),
+                      label="Withheld, mean"),
                Line2D([], [], marker="|", ls="", ms=11, mew=1.6, color=K.INK, label="Chance")]
-    ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.2, -0.2), ncol=2, handletextpad=0.3,
-              columnspacing=0.9, labelspacing=0.3)
+    ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.16, -0.2), ncol=2, handletextpad=0.3,
+              columnspacing=1.2, labelspacing=0.3)
 
 
 # ---------------------------------------------------------------- c: heatmap variable x view
@@ -192,7 +192,7 @@ def draw_c(fig, ss):
         ax.axhline(i - 0.5, color="white", lw=1.0)
     ax.axhline(len(reg) - 0.5, color=K.INK, lw=1.4)
     ax.set_xticks(range(len(VIEWS)))
-    ax.set_xticklabels([n for _, n in VIEWS], rotation=35, ha="right", rotation_mode="anchor")
+    ax.set_xticklabels([n for _, n in VIEWS], rotation=40, ha="right", rotation_mode="anchor")
     ax.set_yticks(range(len(rows)))
     ax.set_yticklabels([t[1] for t in rows])
     K.style(ax)
@@ -222,15 +222,15 @@ def draw_d(fig, ss):
     lg = LEARN[LEARN.learner == "LightGBM"].iloc[0]
     ax.plot(xs, [lg[c_] for c_ in cols], "-o", color=K.PAL[7], mfc=K.PAL[7], mec=K.edge(K.PAL[7]), ms=8,
             lw=3.0, zorder=4)
-    ax.text(2.1, lg["R2"], "LightGBM", va="center", ha="left")
+    ax.text(2.03, lg["R2"] + 0.07, "LightGBM", va="bottom", ha="center")
     r_s = np.corrcoef(LEARN.innerCV_study_R2, LEARN.R2)[0, 1]
     r_r = np.corrcoef(LEARN.innerCV_random_R2, LEARN.R2)[0, 1]
-    ax.text(1.32, 1.25, f"Correlation with outer R²\nstudy CV {r_s:.2f} · random CV {r_r:.2f}",
-            ha="center", va="top", linespacing=1.3)
+    ax.text(2.45, -0.63, f"Correlation\nwith outer R²\nstudy {r_s:.2f}\nrandom {r_r:.2f}",
+            ha="right", va="bottom", linespacing=1.15)
     ax.set_xticks(xs)
-    ax.set_xticklabels(["Inner\nrandom CV", "Inner\nstudy CV", "Outer\nwithheld study"])
-    ax.set_xlim(-0.25, 2.6)
-    ax.set_ylim(-0.65, 1.27)
+    ax.set_xticklabels(["Inner\nrandom", "Inner\nstudy", "Outer\nstudy"])
+    ax.set_xlim(-0.3, 2.45)
+    ax.set_ylim(-0.65, 1.02)
     ax.set_yticks([-0.5, 0, 0.5, 1.0])
     ax.set_yticklabels(["−0.5", "0", "0.5", "1.0"])
     ax.set_ylabel("R²")
@@ -238,9 +238,9 @@ def draw_d(fig, ss):
                       ms=5.5, label=lab) for k, lab in [("ML", "ML learners (20)"),
                                                          ("Transfer function", "Transfer functions (4)")]]
     handles.append(Line2D([], [], color=FAMILY_COL["Mixture"], marker="o", mfc=FAMILY_COL["Mixture"],
-                          mec=K.edge(FAMILY_COL["Mixture"]), lw=1.3, ms=5.5, label="Regime mixture (1)"))
-    ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.45, -0.24), ncol=1, handlelength=1.6,
-              columnspacing=1.0)
+                          mec=K.edge(FAMILY_COL["Mixture"]), lw=1.3, ms=5.5, label="Mixture (1)"))
+    ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.38, -0.17), ncol=2, handlelength=1.3,
+              handletextpad=0.4, labelspacing=0.3, columnspacing=0.9)
     K.style(ax)
 
 
@@ -257,37 +257,37 @@ def draw_e(fig, ss):
     ax.set_yticks(y)
     ax.set_yticklabels([FEAT_LABEL.get(f, f) for f in top.feature])
     ax.set_xlim(0, 0.62)
-    ax.set_xticks([0, 0.2, 0.4, 0.6])
+    ax.set_xticks([0, 0.3, 0.6])
     ax.set_xlabel("Single-feature R²")
     ax.set_ylim(-0.7, len(top) - 0.3)
     views_present = [v for v in ["ARC", "FUN", "FAM", "DIV", "MAG"] if v in set(top["view"].replace("ARCRAW", "ARC"))]
     handles = [Patch(facecolor=VIEW_COL[v], edgecolor=K.edge(VIEW_COL[v]), label=VIEW_NAME[v]) for v in views_present]
-    handles += [Line2D([], [], marker="o", ls="", ms=8, mfc="white", mec=K.INK, mew=1.3, label="Random 5-fold"),
+    handles += [Line2D([], [], marker="o", ls="", ms=8, mfc="white", mec=K.INK, mew=1.3, label="Random split"),
                 Line2D([], [], marker="o", ls="", ms=8, mfc=K.MUTED, mec=K.INK, label="Withheld study")]
-    ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.22, -0.16), ncol=4, handlelength=1.0,
-              handletextpad=0.4, labelspacing=0.3, columnspacing=0.9)
+    ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.08, -0.15), ncol=3, handlelength=0.9,
+              handletextpad=0.4, labelspacing=0.3, columnspacing=0.8)
     K.style(ax)
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c, "d": draw_d, "e": draw_e}
-SIZES = {"a": (13.0, 3.0), "b": (5.6, 4.9), "c": (6.8, 4.9), "d": (5.6, 5.3), "e": (6.8, 5.3)}
+SIZES = {"a": (9.3, 1.9), "b": (4.3, 4.3), "c": (5.0, 4.3), "d": (4.3, 5.0), "e": (5.0, 5.2)}
 
 
 def main():
     K.setup()
     plt.rcParams.update({"mathtext.fontset": "custom", "mathtext.it": "Arial:italic", "mathtext.rm": "Arial",
                          "mathtext.default": "regular"})
-    fig = plt.figure(figsize=(13.0, 13.0))
-    gs = fig.add_gridspec(3, 1, height_ratios=[2.7, 4.6, 5.3], hspace=0.13, left=0.035, right=0.99, top=0.985,
+    fig = plt.figure(figsize=(9.3, 11.25))
+    gs = fig.add_gridspec(3, 1, height_ratios=[1.75, 4.2, 5.1], hspace=0.11, left=0.035, right=0.99, top=0.985,
                           bottom=0.01)
-    r2 = gs[1].subgridspec(1, 2, width_ratios=[1.0, 1.12], wspace=0.22)
-    r3 = gs[2].subgridspec(1, 2, width_ratios=[1.0, 1.18], wspace=0.30)
+    r2 = gs[1].subgridspec(1, 2, width_ratios=[0.84, 1.16], wspace=0.11)
+    r3 = gs[2].subgridspec(1, 2, width_ratios=[0.9, 1.16], wspace=0.11)
     K.draw_panel(fig, gs[0], "a", draw_a)
     K.draw_panel(fig, r2[0], "b", draw_b)
     K.draw_panel(fig, r2[1], "c", draw_c)
     K.draw_panel(fig, r3[0], "d", draw_d)
     K.draw_panel(fig, r3[1], "e", draw_e)
-    K.save(fig, OUT, STEM)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "fig2.py",

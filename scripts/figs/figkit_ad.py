@@ -52,6 +52,7 @@ SEQ_ROSE = LinearSegmentedColormap.from_list("pal_rose", ["#FFFFFF", PAL[0]])
 SEQ_PURPLE = LinearSegmentedColormap.from_list("pal_purple", ["#FFFFFF", PAL[7]])
 THERMAL = LinearSegmentedColormap.from_list("pal_thermal", [PAL[3], PAL[1], PAL[6], PAL[0]])  # cold -> hot
 FONT = 13.0
+PAGE_IN = 9.34   # width of a main figure in inches; at 146 mm in the manuscript 13 pt becomes 8 pt and 16.25 pt becomes 10 pt
 
 
 def setup():
@@ -176,7 +177,7 @@ def refine_layout(fig, min_font=FONT):
     return report
 
 
-def add_letters(fig, report, size=16):
+def add_letters(fig, report, size=16.25):
     W = fig.get_size_inches()[0] * 72
     for p in report:
         x0, y0, x1, y1 = p["outer"]
@@ -218,7 +219,19 @@ def audit_style(fig):
                 min_font_pt=min(fonts) if fonts else None)
 
 
-def save(fig, folder, stem, letters=True):
+def _page_box(fig, pad=0.05):
+    """Tight box of a main figure with the fixed page width, so that the font size in the manuscript is exact."""
+    fig.canvas.draw()
+    b = fig.get_tightbbox(fig.canvas.get_renderer())
+    if b.width > PAGE_IN:
+        print(f"[warn] content {b.width:.2f} in is wider than the page box")
+    c = (b.x0 + b.x1) / 2
+    half = max(PAGE_IN, b.width) / 2
+    print(f"height at 146 mm width: {(b.height + 2 * pad) / (2 * half) * 146:.0f} mm")
+    return Bbox.from_extents(c - half, b.y0 - pad, c + half, b.y1 + pad)
+
+
+def save(fig, folder, stem, letters=True, page=False):
     os.makedirs(folder, exist_ok=True)
     os.makedirs(QA, exist_ok=True)
     report = refine_layout(fig)
@@ -230,9 +243,10 @@ def save(fig, folder, stem, letters=True):
     if audit["n_unexpected"]:
         print(f"[warn] {stem}: {audit['n_unexpected']} unexpected colours, e.g. {audit['unexpected_colours'][:3]}")
     meta_png = {"Software": None}
-    fig.savefig(os.path.join(folder, stem + ".png"), dpi=600, bbox_inches="tight", pad_inches=0.06,
+    box = _page_box(fig) if page else "tight"
+    fig.savefig(os.path.join(folder, stem + ".png"), dpi=600, bbox_inches=box, pad_inches=0.06,
                 facecolor="white", metadata=meta_png)
-    fig.savefig(os.path.join(folder, stem + ".pdf"), bbox_inches="tight", pad_inches=0.06, facecolor="white",
+    fig.savefig(os.path.join(folder, stem + ".pdf"), bbox_inches=box, pad_inches=0.06, facecolor="white",
                 metadata={"Creator": None, "Producer": None, "Title": stem})
     plt.close(fig)
     return report
@@ -240,6 +254,8 @@ def save(fig, folder, stem, letters=True):
 
 def standalone(folder, stem, letter, size, draw):
     """Render one panel on its own canvas with the same drawing function (not cropped)."""
+    if os.environ.get("FIG_DRAFT"):      # combined figure only, while the layout is being adjusted
+        return
     sub = os.path.join(folder, "subfigures")
     os.makedirs(sub, exist_ok=True)
     fig = plt.figure(figsize=size)

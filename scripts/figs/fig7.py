@@ -145,7 +145,7 @@ def draw_c(fig, ss):
     lo_r, lo_s = (d["INT-rnd"] < 0.8).sum(), (d["INT"] < 0.8).sum()
     ax.text(len(d) - 0.5, 0.38, f"Studies below 0.8: {lo_r} → {lo_s}", ha="right", va="bottom")
     ax.set_xlim(-1, len(d))
-    ax.set_ylim(0.0, 1.06)
+    ax.set_ylim(-0.045, 1.06)
     ax.set_yticks([0, 0.2, 0.4, 0.6, 0.8, 1.0])
     ax.set_xticks([])
     ax.set_xlabel("37 withheld studies (sorted)")
@@ -195,8 +195,8 @@ def draw_d(fig, ss):
     h = [Line2D([], [], color=K.ROLE["INT"], lw=5, label="Interval"), Line2D([], [], color=K.ROLE["MIX2-H"], lw=5,
                                                                         label="Two-regime set"),
          Line2D([], [], marker="o", ls="none", ms=8, mfc="white", mec=K.INK, label="Reported")]
-    ax.legend(handles=h, loc="lower right", bbox_to_anchor=(1.02, 1.0), ncol=3, handlelength=1.0,
-              handletextpad=0.3, columnspacing=0.7, borderaxespad=0.2)
+    ax.legend(handles=h, loc="lower right", bbox_to_anchor=(1.02, 1.0), ncol=3, handlelength=0.9,
+              handletextpad=0.45, columnspacing=0.8, borderaxespad=0.2)
     K.style(ax)
 
 
@@ -231,12 +231,12 @@ def draw_e(fig, ss):
     ax.set_xlim(-0.5, 2.65)
     ax.set_ylim(0.62, 1.0)
     ax.set_yticks([0.7, 0.8, 0.9, 1.0])
-    ax.set_ylabel("Coverage of interval sets")
+    ax.set_ylabel("Interval coverage")
     ax.set_xlabel("Withheld unit")
-    h = [Line2D([], [], marker=mk[u], ls="none", ms=10, mfc=col[u], mec=K.edge(col[u]), label=u.capitalize())
+    h = [Line2D([], [], marker=mk[u], ls="none", ms=10, mfc=col[u], mec=K.edge(col[u]), label="By " + u)
          for u in ["sample", "study", "country"]]
-    ax.legend(handles=h, title="Calibrated by", loc="lower left", bbox_to_anchor=(-0.02, -0.02), ncol=1,
-              handletextpad=0.2, labelspacing=0.3, borderaxespad=0.2, title_fontsize=K.FONT, alignment="left")
+    ax.legend(handles=h, loc="lower center", bbox_to_anchor=(0.45, 1.0), ncol=3, handletextpad=0.1,
+              columnspacing=0.8, borderaxespad=0.2)
     K.style(ax)
 
 
@@ -245,16 +245,16 @@ KS = pd.read_csv(os.path.join(K.RES, "kshot_constant_baseline", "kshot_constant_
 KP = pd.read_csv(os.path.join(K.RES, "kshot_internal_v1_3", "kshot_pooled.csv"))
 KC = pd.read_csv(os.path.join(K.RES, "kshot_internal_v1_3", "kshot_per_country.csv"))
 KMETH = [("R0", "Threshold only", K.ROLE["study"], "o", -0.6), ("R1", "Shift + threshold", K.ROLE["country"], "s", 0.0),
-         ("Local mean only", "Local mean, no microbiome", K.PAL[6], "^", 0.6)]
+         ("Local mean only", "Local mean", K.PAL[6], "^", 0.6)]
 
 
 def draw_g(fig, ss):
     g = ss.subgridspec(1, 3, wspace=0.62)
     base = KP[KP.k == 0].iloc[0]
     con = KS[(KS.setting == "Held-out countries") & (KS.method == "Local mean only")]
-    for j, (col, lab, lim, ticks) in enumerate([("coverage", "Coverage", (0.5, 1.0), [0.5, 0.6, 0.7, 0.8, 0.9, 1.0]),
+    for j, (col, lab, lim, ticks) in enumerate([("coverage", "Coverage", (0.5, 1.0), [0.6, 0.8, 1.0]),
                                                 ("width", "Set width (°C)", (18, 32), [20, 24, 28, 32]),
-                                                ("MAE", "MAE (°C)", (4, 8), [4, 5, 6, 7, 8])]):
+                                                ("MAE", "MAE (°C)", (4, 8), [4, 6, 8])]):
         ax = fig.add_subplot(g[j])
         for m, name, c, mk, dx in KMETH:
             d = (con if m == "Local mean only" else KP[KP.method == m]).sort_values("k")
@@ -271,8 +271,8 @@ def draw_g(fig, ss):
             ax.text(de.k.max() + 1.0, de.coverage.iloc[-1], "Germany,\nshift", ha="left", va="center", linespacing=1.1)
             ax.axhline(0.90, color=K.MUTED, ls=(0, (2, 2)), lw=1.0, zorder=0)
             h, l = ax.get_legend_handles_labels()
-            ax.legend(h, l, loc="lower left", bbox_to_anchor=(-0.05, 1.0), ncol=2, handletextpad=0.3, labelspacing=0.25,
-                      columnspacing=1.2, borderaxespad=0.2)
+            ax.legend(h, l, loc="lower left", bbox_to_anchor=(-0.05, 1.0), ncol=4, handletextpad=0.3, labelspacing=0.25,
+                      columnspacing=1.5, borderaxespad=0.2)
         ax.set_xlim(-2, 22.5)
         ax.set_xticks([0, 5, 10, 20])
         ax.set_ylim(*lim)
@@ -283,22 +283,24 @@ def draw_g(fig, ss):
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c, "d": draw_e, "e": draw_d, "f": draw_g}
-SIZES = {"a": (13.0, 2.6), "b": (4.8, 4.4), "c": (4.6, 4.2), "d": (4.6, 4.4), "e": (4.8, 4.8), "f": (8.4, 4.6)}
+SIZES = {"a": (9.3, 1.9), "b": (4.6, 3.4), "c": (4.6, 3.4), "d": (4.3, 3.5), "e": (4.9, 3.8), "f": (9.3, 2.8)}
 
 
 def main():
     K.setup()
-    fig = plt.figure(figsize=(13.0, 12.6))
-    gs = fig.add_gridspec(3, 1, height_ratios=[2.2, 4.6, 4.6], hspace=0.12, left=0.035, right=0.99, top=0.985, bottom=0.01)
-    r2 = gs[1].subgridspec(1, 3, wspace=0.22)
-    r3 = gs[2].subgridspec(1, 2, width_ratios=[1.0, 2.0], wspace=0.13)
+    plt.rcParams.update({"mathtext.fontset": "custom", "mathtext.it": "Arial:italic", "mathtext.rm": "Arial",
+                         "mathtext.default": "regular"})
+    fig = plt.figure(figsize=(9.3, 11.5))
+    gs = fig.add_gridspec(4, 1, height_ratios=[1.75, 2.9, 3.1, 2.4], hspace=0.13, left=0.035, right=0.99, top=0.985, bottom=0.01)
+    r2 = gs[1].subgridspec(1, 2, wspace=0.1)
+    r3 = gs[2].subgridspec(1, 2, width_ratios=[1.0, 1.15], wspace=0.1)
     K.draw_panel(fig, gs[0], "a", draw_a)
     K.draw_panel(fig, r2[0], "b", draw_b)
     K.draw_panel(fig, r2[1], "c", draw_c)
-    K.draw_panel(fig, r2[2], "d", draw_e)
-    K.draw_panel(fig, r3[0], "e", draw_d)
-    K.draw_panel(fig, r3[1], "f", draw_g)
-    K.save(fig, OUT, STEM)
+    K.draw_panel(fig, r3[0], "d", draw_e)
+    K.draw_panel(fig, r3[1], "e", draw_d)
+    K.draw_panel(fig, gs[3], "f", draw_g)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "fig7.py",

@@ -72,7 +72,7 @@ def _views(ax, cx, cy):
 
 
 def _trees(ax, cx, cy):
-    for k, dx in enumerate([-1.6, 0, 1.6]):
+    for k, dx in enumerate([-2.0, 0, 2.0]):
         x0, y0 = cx + dx, cy + 1.2
         kids = [(x0 - 0.5, y0 - 1.1), (x0 + 0.5, y0 - 1.1)]
         leaves = [(x0 - 0.75, y0 - 2.2), (x0 - 0.25, y0 - 2.2), (x0 + 0.25, y0 - 2.2), (x0 + 0.75, y0 - 2.2)]
@@ -149,13 +149,13 @@ def draw_a(fig, ss):
         fn(ax, x, y)
         ax.text(x, y - 2.0, lab, ha="center", va="top", linespacing=1.1)
     arrow = dict(arrowstyle="-|>", mutation_scale=13, color=K.INK, lw=1.4)
-    pairs = [((6.6, 0.8), (12.0, 3.0)), ((6.6, -0.8), (12.0, -3.2)), ((18.3, 3.2), (31.0, 3.2)),
+    pairs = [((6.6, 0.8), (11.6, 2.8)), ((6.6, -0.8), (12.0, -3.2)), ((18.6, 3.2), (31.0, 3.2)),
              ((17.6, -3.4), (21.6, -3.4)), ((27.4, -3.4), (31.1, -3.4)), ((36.9, 3.0), (42.0, 0.9)),
              ((36.9, -3.2), (42.0, -0.9)), ((48.8, 0.0), (53.6, 0.0))]
     for a, b in pairs:
         ax.add_patch(FancyArrowPatch(a, b, **arrow))
     ax.set_xlim(0.8, 59.6)
-    ax.set_ylim(-7.4, 5.4)
+    ax.set_ylim(-8.1, 5.4)
     ax.set_aspect("equal")
     ax.axis("off")
     ax.set_gid("fixed_aspect")
@@ -176,14 +176,14 @@ def draw_b(fig, ss):
     ax.text(0.97, 0.03, f"R² = {row.outer_R2:.2f}\n[{row.R2_CI_lo:.2f}, {row.R2_CI_hi:.2f}]\n"
                         f"MAE = {row.outer_MAE:.1f} °C", transform=ax.transAxes, ha="right", va="bottom",
             linespacing=1.35)
-    ax.text(0.04, 0.97, "288 samples\n37 withheld studies", transform=ax.transAxes, ha="left", va="top",
+    ax.text(0.04, 0.97, "288 samples\n37 studies", transform=ax.transAxes, ha="left", va="top",
             linespacing=1.25)
     ax.set_xlim(5, 70)
     ax.set_ylim(5, 70)
     ax.set_xticks([10, 30, 50, 70])
     ax.set_yticks([10, 30, 50, 70])
-    ax.set_xlabel("Reported temperature (°C)")
-    ax.set_ylabel("Predicted temperature (°C)")
+    ax.set_xlabel("Reported (°C)")
+    ax.set_ylabel("Predicted (°C)")
     K.style(ax)
     # side panel: residual densities by regime
     sx = fig.add_subplot(g[1])
@@ -234,7 +234,7 @@ def draw_c(fig, ss):
     ax.set_xlim(-0.5, 1.0)
     ax.set_xticks([-0.5, 0, 0.5, 1.0])
     ax.set_xticklabels(["−0.5", "0", "0.5", "1.0"])
-    ax.set_xlabel("Correlation, reported vs predicted")
+    ax.set_xlabel("Correlation (r)")
     h = [Line2D([], [], marker=mk, ls="", ms=9.5, mfc=c, mec=K.edge(c), label=lab)
          for (f, c, mk, _), lab in zip(FEAT, ["121 features", "12 genera"])]
     ax.legend(handles=h, loc="lower center", bbox_to_anchor=(0.45, 1.0), ncol=2, handletextpad=0.3, columnspacing=1.0)
@@ -243,9 +243,9 @@ def draw_c(fig, ss):
 
 # ---------------------------------------------------------------- d: regression vs two-value rule
 LEVELS = [("study", "New\nstudy"), ("country", "New\ncountry"), ("continent", "New\ncontinent")]
-PREDICTORS = [("All features", "LightGBM", "Boosted trees, 121 features", K.PAL[2], "o"),
-              ("12 genera", "LightGBM", "Boosted trees, 12 genera", K.ROLE["ARC"], "D"),
-              ("12 genera, CLR", "Regime median, Logistic", "Two-value rule, 12 genera", K.PAL[6], "s")]
+PREDICTORS = [("All features", "LightGBM", "Trees, 121 features", K.PAL[2], "o"),
+              ("12 genera", "LightGBM", "Trees, 12 genera", K.ROLE["ARC"], "D"),
+              ("12 genera, CLR", "Regime median, Logistic", "Two values, 12 genera", K.PAL[6], "s")]
 
 
 def draw_d(fig, ss):
@@ -274,27 +274,27 @@ def draw_d(fig, ss):
     ax.set_ylim(0, 1.0)
     ax.set_yticks([0, 0.5, 1.0])
     ax.set_ylabel("Temperature R²")
-    ax.legend(loc="lower center", bbox_to_anchor=(0.42, 1.0), ncol=1, handletextpad=0.3, labelspacing=0.3)
+    ax.legend(loc="lower center", bbox_to_anchor=(0.36, 1.0), ncol=1, handletextpad=0.3, labelspacing=0.3)
     fig.align_ylabels([ax, bx])
     K.style(ax)
     K.style(bx)
 
 
 # ---------------------------------------------------------------- e: five regime classifiers by held-out level
-CLASSIFIERS = [("clf", "All features", "Boosted trees, balanced", "Boosted trees, 121 features", K.PAL[2], "o", "-"),
+CLASSIFIERS = [("clf", "All features", "Boosted trees, balanced", "Trees, 121 features", K.PAL[2], "o", "-"),
                ("clf", "All features", "Logistic", "Logistic, 121 features", K.PAL[6], "s", "-"),
-               ("clf", "12 genera", "Boosted trees, balanced", "Boosted trees, 12 genera", K.PAL[3], "D", "-"),
+               ("clf", "12 genera", "Boosted trees, balanced", "Trees, 12 genera", K.PAL[3], "D", "-"),
                ("clf", "12 genera, CLR", "Logistic", "Logistic, 12 genera", K.ROLE["ARC"], "^", "-"),
-               ("ratio", "ratio_fixed", "", r"$\it{Methanothermobacter}$/$\it{Methanothrix}$ ratio", K.PAL[0], "v", "-")]
+               ("ratio", "ratio_fixed", "", "Two-genus ratio", K.PAL[0], "v", "-")]
 
 
 def draw_e(fig, ss):
-    g = ss.subgridspec(1, 2, wspace=0.42)
+    g = ss.subgridspec(1, 2, wspace=0.36)
     axes = [fig.add_subplot(g[i]) for i in range(2)]
     c1 = CLF.set_index(["level", "features", "model"])
     c2 = RATIO.set_index(["level", "rule"])
     for ax, col, lab, lim, ticks in [(axes[0], "AUC", "Regime AUC", (0.68, 1.005), [0.7, 0.8, 0.9, 1.0]),
-                                     (axes[1], "BAcc", "Regime balanced accuracy", (0.5, 1.005), [0.5, 0.6, 0.7, 0.8, 0.9, 1.0])]:
+                                     (axes[1], "BAcc", "Balanced accuracy", (0.5, 1.005), [0.6, 0.8, 1.0])]:
         for j, (kind, f, m, name, c, mk, ls) in enumerate(CLASSIFIERS):
             x = np.arange(3) + (j - 2) * 0.13
             r = [c1.loc[(lv, f, m)] if kind == "clf" else c2.loc[(lv, f)] for lv, _ in LEVELS]
@@ -309,29 +309,29 @@ def draw_e(fig, ss):
         ax.set_ylabel(lab)
         K.style(ax)
     h, l = axes[0].get_legend_handles_labels()
-    axes[0].legend(h, l, loc="lower left", bbox_to_anchor=(-0.12, 1.0), ncol=2, handletextpad=0.3, columnspacing=1.2,
+    axes[0].legend(h, l, loc="lower left", bbox_to_anchor=(-0.12, 1.0), ncol=2, handletextpad=0.3, columnspacing=1.6,
                    labelspacing=0.3)
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c, "d": draw_d, "e": draw_e}
-SIZES = {"a": (13.0, 3.2), "b": (6.2, 4.8), "c": (5.6, 4.6), "d": (4.6, 5.0), "e": (8.4, 5.0)}
+SIZES = {"a": (9.3, 2.4), "b": (4.9, 3.9), "c": (4.3, 3.9), "d": (3.3, 4.6), "e": (6.2, 4.2)}
 
 
 def main():
     K.setup()
     plt.rcParams.update({"mathtext.fontset": "custom", "mathtext.it": "Arial:italic", "mathtext.rm": "Arial",
                          "mathtext.default": "regular"})
-    fig = plt.figure(figsize=(13.0, 12.8))
-    gs = fig.add_gridspec(3, 1, height_ratios=[2.9, 4.5, 4.9], hspace=0.13, left=0.035, right=0.99, top=0.985,
+    fig = plt.figure(figsize=(9.3, 11.2))
+    gs = fig.add_gridspec(3, 1, height_ratios=[2.3, 3.8, 4.5], hspace=0.13, left=0.035, right=0.99, top=0.985,
                           bottom=0.01)
     r2 = gs[1].subgridspec(1, 2, width_ratios=[1.15, 1.0], wspace=0.14)
-    r3 = gs[2].subgridspec(1, 2, width_ratios=[1.0, 1.95], wspace=0.14)
+    r3 = gs[2].subgridspec(1, 2, width_ratios=[1.0, 1.95], wspace=0.1)
     K.draw_panel(fig, gs[0], "a", draw_a)
     K.draw_panel(fig, r2[0], "b", draw_b)
     K.draw_panel(fig, r2[1], "c", draw_c)
     K.draw_panel(fig, r3[0], "d", draw_d)
     K.draw_panel(fig, r3[1], "e", draw_e)
-    K.save(fig, OUT, STEM)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "fig3.py",

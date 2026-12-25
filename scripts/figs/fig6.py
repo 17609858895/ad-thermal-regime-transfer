@@ -85,7 +85,7 @@ def draw_a(fig, ss):
     pos = ss.get_position(fig)
     W, H = fig.get_size_inches()
     x0, y1, w = pos.x0, pos.y1, pos.width
-    wm = 0.66 * w
+    wm = 0.63 * w
     hm = wm * W / _aspect((-180, 180, -58, 84)) / H
     title = 0.30 / H
     wi = w - wm - 0.012 * w
@@ -99,7 +99,7 @@ def draw_a(fig, ss):
     _points(ax, out, 16, 34, 45e3)
     _outline(ax, EUROPE)
     # colour bar and ring key in the South Pacific
-    cax = ax.inset_axes([0.035, 0.50, 0.17, 0.032])
+    cax = ax.inset_axes([0.03, 0.52, 0.18, 0.035])
     cb = fig.colorbar(ScalarMappable(Normalize(0, 1), K.DIV_CMAP), cax=cax, orientation="horizontal")
     cb.set_ticks([0, 0.5, 1])
     cb.outline.set_linewidth(0.8)
@@ -108,11 +108,11 @@ def draw_a(fig, ss):
     hs = [Line2D([], [], marker="o", ls="none", ms=9, mfc="white", mec=K.ROLE[r], mew=1.8, label=r)
           for r in ["Mesophilic", "Thermophilic", "Not reported"]]
     hs.append(Line2D([], [], marker="s", ls="none", ms=11, mfc="none", mec=K.INK, mew=1.3,
-                     label="Missed by the trees"))
+                     label="Missed"))
     ax.legend(handles=hs, loc="lower left", bbox_to_anchor=(0.0, 0.0), handletextpad=0.3, labelspacing=0.3,
               borderaxespad=0.2)
     tx, ty = K.map_proj(178, -56)
-    ax.text(float(tx), float(ty), f"{len(V35)} full-scale digesters · {V35.Country.nunique()} countries",
+    ax.text(float(tx), float(ty), f"{len(V35)} digesters · {V35.Country.nunique()} countries",
             ha="right", va="bottom")
     ai = fig.add_axes([x0 + w - wi, y1 - title - hi, wi, hi])
     K.basemap(ai, EUROPE)
@@ -125,7 +125,7 @@ def draw_a(fig, ss):
 # ---------------------------------------------------------------- b: genus ratio by regime and platform
 RULE = pd.read_csv(os.path.join(K.RES, "genus_ratio_rule", "external_rule_predictions.csv"))
 INNER = pd.read_csv(os.path.join(K.RES, "genus_ratio_rule", "internal_rule_predictions.csv"))
-RATIO = r"$\it{Methanothermobacter}$ / $\it{Methanothrix}$"
+RATIO = r"$\it{Methanothermobacter}$" + "\n" + r"/ $\it{Methanothrix}$"
 
 
 def draw_b(fig, ss):
@@ -146,13 +146,13 @@ def draw_b(fig, ss):
             ax.plot([k + dx - 0.16, k + dx + 0.16], [np.median(v) / np.log(10)] * 2, color=K.INK, lw=2.0, zorder=5)
     ax.axhline(cut / np.log(10), color=K.INK, lw=1.2, ls=(0, (4, 3)), zorder=2)
     ax.set_xticks(range(3))
-    ax.set_xticklabels([g[0].replace(" ", "\n") for g in groups], linespacing=1.1)
+    ax.set_xticklabels([g[0].replace(" ", "\n").replace("Metag", "Meta-\ng") for g in groups], linespacing=1.1)
     ax.set_xlim(-0.5, 2.5)
     ax.set_yticks([-4, -2, 0, 2, 4])
     ax.set_yticklabels(["10$^{-4}$", "10$^{-2}$", "1", "10$^{2}$", "10$^{4}$"])
     ax.set_ylim(-4.6, 4.6)
-    ax.set_ylabel(RATIO)
-    ax.legend(loc="lower center", bbox_to_anchor=(0.42, 1.0), ncol=2, handletextpad=0.1, columnspacing=0.8, markerscale=1.5)
+    ax.set_ylabel(RATIO, linespacing=1.1)
+    ax.legend(loc="lower center", bbox_to_anchor=(0.30, 1.0), ncol=2, handletextpad=0.0, columnspacing=0.6, markerscale=1.5)
     K.style(ax)
 
 
@@ -163,9 +163,9 @@ _M = _S[_S.data == "Metagenomes, withheld study"].rename(columns={"lo": "BAcc_lo
 _S = _S[_S.data.str.startswith("MiDAS") & _S.marker.str.endswith("alone")].rename(columns={"marker": "rule", "lo": "BAcc_lo", "hi": "BAcc_hi"})
 _S["region"] = _S.data.str.split().str[-1]
 XR = pd.concat([XR, _S.set_index(["region", "rule"])])
-RULES = [("gate_12", "Boosted trees,\n12 genera"), ("logistic_12", "Logistic,\n12 genera"),
-         ("ratio_fixed", r"$\it{Methanothermobacter}$" + "\n/ " + r"$\it{Methanothrix}$"), ("ratio_selected", r"$\it{Methanothermobacter}$" + "\n/ " + r"$\it{Methanobacterium}$"),
-         ("Methanothermobacter alone", r"$\it{Methanothermobacter}$" + "\nalone"), ("Methanothrix alone", r"$\it{Methanothrix}$" + "\nalone")]
+RULES = [("gate_12", "Trees, 12 genera"), ("logistic_12", "Logistic, 12 genera"),
+         ("ratio_fixed", r"Ratio to $\it{Methanothrix}$"), ("ratio_selected", r"Ratio to $\it{Methanobacterium}$"),
+         ("Methanothermobacter alone", r"$\it{Methanothermobacter}$ alone"), ("Methanothrix alone", r"$\it{Methanothrix}$ alone")]
 REG = [("META", "Metagenomes", K.PAL[6], "D", 0.24), ("V35", "V3–V5", K.ROLE["external"], "o", 0.0), ("V4", "V4", K.ROLE["INT"], "s", -0.24)]
 _I = pd.read_csv(os.path.join(K.RES, "genus_ratio_rule", "internal_rules.csv")).query("level == 'study'").set_index("rule")
 META = {"gate_12": _I.loc["gate_12"], "logistic_12": _I.loc["logistic_12"], "ratio_fixed": _M.loc["Ratio"],
@@ -203,17 +203,17 @@ def draw_d(fig, ss):
     ax = fig.add_subplot(ss)
     d = PAIRS[PAIRS.region == "V35"]
     h = d.pair.str.startswith("Methanothermobacter /").values
-    for m, c, lab, z in [(~h, K.PAL[2], "Other pairs (55)", 2), (h, K.PAL[0], r"$\it{Methanothermobacter}$ pairs (11)", 3)]:
+    for m, c, lab, z in [(~h, K.PAL[2], "Other pairs (55)", 2), (h, K.PAL[0], r"$\it{Methanothermobacter}$ (11)", 3)]:
         ax.scatter(d.internal_BAcc[m], d.external_BAcc[m], s=44, c=c, edgecolors=K.edge(c), linewidths=0.8, zorder=z, label=lab)
     ax.plot([0.2, 1], [0.2, 1], color=K.MUTED, lw=1.0, ls=(0, (4, 3)), zorder=1)
     ax.axhline(XR.loc[("V35", "gate_12"), "BAcc"], color=K.INK, lw=1.0, ls=(0, (1, 2)), zorder=1)
     ax.set_xlim(0.54, 0.95)
     ax.set_ylim(0.2, 1.0)
-    ax.set_xticks([0.6, 0.7, 0.8, 0.9])
+    ax.set_xticks([0.6, 0.75, 0.9])
     ax.set_yticks([0.2, 0.4, 0.6, 0.8, 1.0])
-    ax.set_xlabel("Internal balanced accuracy")
-    ax.set_ylabel("External balanced accuracy")
-    ax.legend(loc="lower center", bbox_to_anchor=(0.40, 1.0), ncol=1, handletextpad=0.1, labelspacing=0.25)
+    ax.set_xlabel("Internal\nbalanced accuracy", linespacing=1.1)
+    ax.set_ylabel("External\nbalanced accuracy", linespacing=1.1)
+    ax.legend(loc="lower center", bbox_to_anchor=(0.18, 1.0), ncol=1, handletextpad=0.1, labelspacing=0.25)
     K.style(ax)
 
 
@@ -234,24 +234,24 @@ def draw_e(fig, ss):
             ha="left", va="top",
             linespacing=1.3)
     ax.set_xlim(12, 62)
-    ax.set_ylim(12, 62)
+    ax.set_ylim(12, 76)
     ax.set_xticks([20, 40, 60])
     ax.set_yticks([20, 40, 60])
-    ax.set_xlabel("Reported temperature (°C)")
+    ax.set_xlabel("Reported (°C)")
     ax.set_ylabel("Predicted (°C)")
     h, l = [], []
     h += [Line2D([], [], color=K.INK, lw=1.1), Line2D([], [], color=K.MUTED, lw=1.3, ls=(0, (5, 3)))]
     l += ["1:1", "Mean bias"]
-    ax.legend(h, l, loc="upper left", bbox_to_anchor=(0.0, 0.83), handletextpad=0.3, borderaxespad=0.1,
-              labelspacing=0.3, handlelength=1.6)
+    ax.legend(h, l, loc="lower center", bbox_to_anchor=(0.4, 1.0), handletextpad=0.4,
+              labelspacing=0.25, handlelength=1.6)
     K.style(ax)
 
 
 # ---------------------------------------------------------------- f: temperature error of simple baselines
 BASE = pd.read_csv(os.path.join(K.RES, "within_regime", "external_temperature_baselines.csv"))
 BL = [("Boosted trees, 12 genera", "Temperature model"),
-      ("Gate, regime median", "Median of regime\ngiven by the trees"), ("Two-genus rule, regime median", "Median of regime\ngiven by the ratio"),
-      ("Constant, local median", "Median of\nthe survey")]
+      ("Gate, regime median", "Regime median, trees"), ("Two-genus rule, regime median", "Regime median, ratio"),
+      ("Constant, local median", "Survey median")]
 
 
 def draw_f(fig, ss):
@@ -269,15 +269,15 @@ def draw_f(fig, ss):
     ax.set_ylim(-0.6, len(BL) - 0.4)
     ax.set_xlim(0, 18)
     ax.set_xticks([0, 5, 10, 15])
-    ax.set_xlabel("Mean absolute error (°C)")
-    ax.legend(loc="lower center", bbox_to_anchor=(0.35, 1.0), ncol=2, handletextpad=0.2, columnspacing=1.0)
+    ax.set_xlabel("MAE (°C)")
+    ax.legend(loc="lower right", bbox_to_anchor=(1.02, 1.0), ncol=1, handletextpad=0.2, labelspacing=0.25)
     K.style(ax)
 
 
 # ---------------------------------------------------------------- g: recalibration with k local labels
 KS = pd.read_csv(os.path.join(K.RES, "kshot_constant_baseline", "kshot_constant_summary.csv"))
 KM = [("Threshold only", "Threshold only", K.ROLE["study"], "o", -1.0), ("Shift + threshold", "Shift + threshold", K.ROLE["country"], "s", 0.0),
-      ("Local mean only", "Local mean, no microbiome", K.PAL[6], "^", 1.0)]
+      ("Local mean only", "Local mean", K.PAL[6], "^", 1.0)]
 
 
 def draw_g(fig, ss):
@@ -286,8 +286,8 @@ def draw_g(fig, ss):
     b0 = base[(base.region == "V35") & (base.variant == "INT") & (base.k == 0)].iloc[0]
     dr = KS[KS.setting == "MiDAS V35"]
     for j, (col, z0, lab, lim, ticks) in enumerate([
-            ("coverage", b0.coverage, "Coverage, all digesters", (0.0, 1.03), [0, 0.5, 1.0]),
-            ("coverage_thermo", b0.coverage_thermo, "Coverage, thermophilic", (0.0, 1.03), [0, 0.5, 1.0]),
+            ("coverage", b0.coverage, "Coverage,\nall digesters", (0.0, 1.03), [0, 0.5, 1.0]),
+            ("coverage_thermo", b0.coverage_thermo, "Coverage,\nthermophilic", (0.0, 1.03), [0, 0.5, 1.0]),
             ("width", b0.mean_size_C, "Set width (°C)", (20, 37), [20, 25, 30, 35])]):
         ax = fig.add_subplot(g[j])
         for m, name, c, mk, dx in KM:
@@ -304,32 +304,32 @@ def draw_g(fig, ss):
         ax.set_ylim(*lim)
         ax.set_yticks(ticks)
         ax.set_xlabel("Labelled digesters, k")
-        ax.set_ylabel(lab)
+        ax.set_ylabel(lab, linespacing=1.1)
         K.style(ax)
         if j == 0:
-            ax.legend(loc="lower left", bbox_to_anchor=(0.0, 1.02), ncol=4, handletextpad=0.3, columnspacing=1.6)
+            ax.legend(loc="lower left", bbox_to_anchor=(-0.05, 1.0), ncol=4, handletextpad=0.3, columnspacing=1.5)
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c, "d": draw_d, "e": draw_e, "f": draw_f, "g": draw_g}
-SIZES = {"a": (13.0, 4.6), "b": (5.0, 4.6), "c": (6.4, 4.4), "d": (4.6, 4.8), "e": (4.8, 4.4), "f": (6.4, 4.4), "g": (13.0, 4.0)}
+SIZES = {"a": (9.3, 3.2), "b": (3.4, 3.3), "c": (6.0, 3.3), "d": (3.1, 3.1), "e": (3.0, 3.1), "f": (3.8, 3.1), "g": (9.3, 2.7)}
 
 
 def main():
     K.setup()
     plt.rcParams.update({"mathtext.fontset": "custom", "mathtext.it": "Arial:italic", "mathtext.rm": "Arial",
                          "mathtext.default": "regular"})
-    fig = plt.figure(figsize=(13.0, 16.4))
-    gs = fig.add_gridspec(4, 1, height_ratios=[4.6, 4.3, 3.9, 3.3], hspace=0.17, left=0.035, right=0.99, top=0.985, bottom=0.01)
-    r2 = gs[1].subgridspec(1, 3, width_ratios=[1.0, 1.32, 0.95], wspace=0.15)
-    r3 = gs[2].subgridspec(1, 2, width_ratios=[1.0, 1.35], wspace=0.15)
+    fig = plt.figure(figsize=(9.3, 10.75))
+    gs = fig.add_gridspec(4, 1, height_ratios=[2.7, 2.75, 2.8, 2.15], hspace=0.11, left=0.035, right=0.99, top=0.985, bottom=0.01)
+    r2 = gs[1].subgridspec(1, 2, width_ratios=[1.0, 1.85], wspace=0.08)
+    r3 = gs[2].subgridspec(1, 3, width_ratios=[1.12, 0.92, 1.24], wspace=0.11)
     K.draw_panel(fig, gs[0], "a", draw_a)
     K.draw_panel(fig, r2[0], "b", draw_b)
     K.draw_panel(fig, r2[1], "c", draw_c)
-    K.draw_panel(fig, r2[2], "d", draw_d)
-    K.draw_panel(fig, r3[0], "e", draw_e)
-    K.draw_panel(fig, r3[1], "f", draw_f)
+    K.draw_panel(fig, r3[0], "d", draw_d)
+    K.draw_panel(fig, r3[1], "e", draw_e)
+    K.draw_panel(fig, r3[2], "f", draw_f)
     K.draw_panel(fig, gs[3], "g", draw_g)
-    K.save(fig, OUT, STEM)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "fig6.py",

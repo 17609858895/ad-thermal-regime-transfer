@@ -103,24 +103,24 @@ def draw_a(fig, ss):
         x, y = K.map_proj(*CPOS[c])
         cu.append(dict(x=float(x), y=float(y), n=len(d), fracs=regime_fracs(d)))
     cu = pd.DataFrame(cu)
-    R = glyphs(ax, cu, 0.032, cu.n.max())
+    R = glyphs(ax, cu, 0.034, cu.n.max())
     extent_outline(ax, EUROPE)
     extent_outline(ax, EASTASIA)
     # size key (row of rings) above the regime legend, both in the South Pacific
-    kx, ky = K.map_proj(-168, 2)
+    kx, ky = K.map_proj(-176, 19)
     xx = float(kx)
     for n in [10, 50, 120]:
         r = R * np.sqrt(n / cu.n.max())
         ax.add_patch(Circle((xx + r, float(ky)), r, fill=False, edgecolor=K.INK, lw=0.9))
         ax.text(xx + r, float(ky) - R * 1.25, str(n), ha="center", va="top")
-        xx += 2 * r + R * 0.75
-    ax.text(xx - R * 0.2, float(ky), "samples", ha="left", va="center")
+        xx += 2 * r + R * 0.6
+    ax.text(float(kx), float(ky) + R * 1.3, "Samples", ha="left", va="bottom")
     from matplotlib.patches import Patch
     ax.legend(handles=[Patch(facecolor=K.ROLE[r_], edgecolor=K.edge(K.ROLE[r_]), lw=0.7, label=K.regime_label(r_)) for r_ in REG_ORDER],
               loc="lower left", bbox_to_anchor=(0.0, 0.0), handlelength=1.0, handleheight=0.9, labelspacing=0.3,
               handletextpad=0.5, borderaxespad=0.2)
     tx, ty = K.map_proj(178, -56)
-    ax.text(float(tx), float(ty), "41 studies · 314 metagenomes · 11 countries", ha="right", va="bottom")
+    ax.text(float(tx), float(ty), "314 metagenomes · 41 studies", ha="right", va="bottom")
     # insets: study-level glyphs
     for row, (ext, title, countries) in enumerate([(EUROPE, "Europe", ["Denmark", "Germany", "Italy", "Poland",
                                                                         "Sweden", "Spain", "Luxembourg"]),
@@ -149,15 +149,15 @@ def draw_b(fig, ss):
         bottom += h
     for t in (25, 45):
         ax.axvline(t, color=K.MUTED, ls=(0, (4, 3)), lw=1.0, zorder=0)
-        ax.text(t + 0.8, 124, f"{t} °C", ha="left", va="top", color=K.MUTED)
+        ax.text(t + 1.2, 124, f"{t} °C", ha="left", va="top", color=K.MUTED)
     ax.set_ylim(0, 126)
     ax.set_yticks([0, 40, 80, 120])
     ax.set_xlim(10, 70)
     ax.set_xticks([10, 30, 50, 70])
     ax.set_xlabel("Temperature (°C)")
     ax.set_ylabel("Samples")
-    ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.01), ncol=2, handlelength=1.0, handletextpad=0.5,
-              labelspacing=0.25, columnspacing=1.0)
+    ax.legend(loc="lower center", bbox_to_anchor=(0.4, 1.01), ncol=2, handlelength=0.9, handletextpad=0.4,
+              labelspacing=0.25, columnspacing=0.8, borderaxespad=0.1)
     K.style(ax)
 
 
@@ -166,7 +166,7 @@ VARS = [("temp_C", "Temperature"), ("temp_regime", "Thermal regime"), ("reactor"
 
 
 def draw_c(fig, ss):
-    g = ss.subgridspec(4, 1, height_ratios=[0.35, 8, 1.55, 0.45], hspace=0.05)
+    g = ss.subgridspec(4, 1, height_ratios=[0.4, 8, 1.3, 0.42], hspace=0.05)
     st = meta.groupby("study").agg(country=("country", "first"), n=("sample", "size")).reset_index()
     st["group"] = st.country.map(GROUP)
     st["gi"] = st.group.map({gname: i for i, gname in enumerate(GROUPS)})
@@ -188,14 +188,14 @@ def draw_c(fig, ss):
     ax.set_yticks(np.arange(len(VARS)) + 0.5)
     ax.set_yticklabels([lab for _, lab in VARS])
     ax.set_xticks([])
-    ax.set_xlabel("41 studies (grouped by country)")
+    ax.set_xlabel("41 studies by country", labelpad=4)
     K.style(ax, x=False)
     ax.spines["bottom"].set_visible(False)
     cax = fig.add_subplot(g[3])
     cb = fig.colorbar(im, cax=cax, orientation="horizontal")
     cb.set_ticks([0, 0.5, 1])
     cb.outline.set_linewidth(0.8)
-    cax.set_xlabel("Fraction of samples reported", labelpad=4)
+    cax.set_xlabel("Share of samples reported", labelpad=3)
     cax.tick_params(length=4, width=1.0)
 
 
@@ -211,9 +211,9 @@ def draw_d(fig, ss):
     s, c = meta.study.values[ok], meta.country.values[ok]
     same_s = s[iu[0]] == s[iu[1]]
     same_c = c[iu[0]] == c[iu[1]]
-    cats = [("Within study", v[same_s], K.ROLE["study"]),
-            ("Between studies,\nsame country", v[~same_s & same_c], K.ROLE["country"]),
-            ("Between countries", v[~same_c], K.ROLE["continent"])]
+    cats = [("Within\nstudy", v[same_s], K.ROLE["study"]),
+            ("Same\ncountry", v[~same_s & same_c], K.ROLE["country"]),
+            ("Other\ncountry", v[~same_c], K.ROLE["continent"])]
     for i, (lab, vals, col) in enumerate(cats):
         y = len(cats) - 1 - i
         vp = ax.violinplot(vals, positions=[y], vert=False, widths=0.82, showextrema=False, bw_method=0.18)
@@ -230,7 +230,7 @@ def draw_d(fig, ss):
     ax.set_yticklabels([c_[0] for c_ in cats][::-1])
     ax.set_xlim(0, 1.0)
     ax.set_xticks([0, 0.5, 1.0])
-    ax.set_xlabel("Bray–Curtis dissimilarity")
+    ax.set_xlabel("Dissimilarity")
     ax.set_ylim(-0.6, len(cats) - 0.4)
     K.style(ax)
 
@@ -325,44 +325,44 @@ def _globe(ax, cx, cy, s):
                             lw=0.6, zorder=3))
 
 
-STAGES = [(_digester, "314 metagenomes\n41 studies"), (_views, "Four feature\ngroups"),
-          (_holdout, "Nested\nwithheld units"), (_experts, "Regime and\ntemperature"),
-          (_mechanism, "Adjusted regime\neffects"), (_globe, "External test,\n284 digesters"),
-          (_set, "Calibration by\nstudy or country")]
+STAGES = [(_digester, "Digester\narchive"), (_views, "Feature\ngroups"),
+          (_holdout, "Withheld\nunits"), (_experts, "Regime,\ntemperature"),
+          (_mechanism, "Adjusted\neffects"), (_globe, "External\ntest"),
+          (_set, "Calibrated\nsets")]
 
 
 def draw_e(fig, ss):
     ax = fig.add_subplot(ss)
-    step, s = 10.0, 1.0
+    step, s = 8.6, 1.0
     for i, (fn, lab) in enumerate(STAGES):
         cx = step * i + step / 2
         fn(ax, cx, 6.2, s)
-        ax.text(cx, 2.6, lab, ha="center", va="top", linespacing=1.15)
+        ax.text(cx, 3.0, lab, ha="center", va="top", linespacing=1.15)
         if i < len(STAGES) - 1:
-            ax.add_patch(FancyArrowPatch((cx + 3.1, 6.2), (cx + step - 3.1, 6.2), arrowstyle="-|>",
+            ax.add_patch(FancyArrowPatch((cx + 2.95, 6.2), (cx + step - 2.95, 6.2), arrowstyle="-|>",
                                          mutation_scale=14, color=K.INK, lw=1.6))
     ax.set_xlim(0, step * len(STAGES))
-    ax.set_ylim(-0.3, 9.4)
+    ax.set_ylim(-0.1, 9.9)
     ax.set_aspect("equal")
     ax.axis("off")
     ax.set_gid("fixed_aspect")
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c, "d": draw_d, "e": draw_e}
-SIZES = {"a": (13.0, 4.9), "b": (4.6, 3.9), "c": (4.6, 3.9), "d": (4.6, 3.9), "e": (13.0, 2.6)}
+SIZES = {"a": (9.3, 3.8), "b": (3.4, 3.9), "c": (3.9, 3.9), "d": (3.0, 3.9), "e": (9.3, 2.0)}
 
 
 def main():
     K.setup()
-    fig = plt.figure(figsize=(13.0, 12.6))
-    gs = fig.add_gridspec(3, 3, height_ratios=[5.0, 3.6, 2.35], hspace=0.20, wspace=0.42,
-                          left=0.035, right=0.99, top=0.985, bottom=0.01)
-    K.draw_panel(fig, gs[0, :], "a", draw_a)
-    K.draw_panel(fig, gs[1, 0], "b", draw_b)
-    K.draw_panel(fig, gs[1, 1], "c", draw_c)
-    K.draw_panel(fig, gs[1, 2], "d", draw_d)
-    K.draw_panel(fig, gs[2, :], "e", draw_e)
-    K.save(fig, OUT, STEM)
+    fig = plt.figure(figsize=(9.3, 11.4))
+    gs = fig.add_gridspec(3, 1, height_ratios=[3.5, 4.7, 1.75], hspace=0.13, left=0.035, right=0.99, top=0.985, bottom=0.01)
+    r2 = gs[1].subgridspec(1, 3, width_ratios=[1.0, 1.22, 0.92], wspace=0.17)
+    K.draw_panel(fig, gs[0], "a", draw_a)
+    K.draw_panel(fig, r2[0], "b", draw_b)
+    K.draw_panel(fig, r2[1], "c", draw_c)
+    K.draw_panel(fig, r2[2], "d", draw_d)
+    K.draw_panel(fig, gs[2], "e", draw_e)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "fig1.py",

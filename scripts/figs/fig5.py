@@ -101,11 +101,11 @@ def draw_a(fig, ss):
     _node(ax, 128.0, 18.0, "CH$_4$", 9.0)
     # top: acetoclastic Methanothrix
     _filament(ax, 62.0, yt, NEG)
-    ax.text(62.0, yt + 2.6, "Methanothrix", ha="center", va="bottom", style="italic")
+    ax.text(62.0, yt + 2.2, "Methanothrix", ha="center", va="bottom", style="italic")
     _arrow(ax, (27.0, 20.0), (53.6, yt), eff("Methanothrix (CLR)"), rad=-0.12)
     _arrow(ax, (70.6, yt), (123.2, 20.0))
     ax.text(40.5, 27.3, "−1.26", ha="center", va="bottom", color=K.INK)
-    ax.text(96.0, yt + 0.6, "aceticlastic route", ha="center", va="bottom", color=K.MUTED, rotation=-5.5,
+    ax.text(97.0, yt - 2.4, "aceticlastic route", ha="center", va="bottom", color=K.MUTED, rotation=-7.6,
             rotation_mode="anchor")
     # bottom: syntrophic acetate oxidation -> H2/CO2 -> Methanothermobacter
     _rods(ax, 50.0, yb + 0.6, K.PAL[2], n=2)
@@ -122,15 +122,16 @@ def draw_a(fig, ss):
     _arrow(ax, (109.0, yb + 1.2), (123.2, 16.0), eff("Methanothermobacter (CLR)"), rad=0.12)
     ax.text(113.0, 16.6, "+1.59", ha="right", va="bottom")
     # keys: colour and width
-    kx, ky = 141.0, 27.0
-    for i, (lab, col) in enumerate([("higher when thermophilic", POS), ("lower when thermophilic", NEG)]):
-        ax.plot([kx, kx + 5.0], [ky - i * 4.2] * 2, color=col, lw=5.2, solid_capstyle="butt")
-        ax.text(kx + 6.5, ky - i * 4.2, lab, ha="left", va="center")
+    ky = -5.5
+    for kx, lab, col in [(2.0, "higher when thermophilic", POS), (46.0, "lower when thermophilic", NEG)]:
+        ax.plot([kx, kx + 4.5], [ky] * 2, color=col, lw=5.2, solid_capstyle="butt")
+        ax.text(kx + 6.0, ky, lab, ha="left", va="center")
     for i, e in enumerate([0.5, 1.0, 1.5]):
-        ax.plot([kx, kx + 5.0], [ky - 10.5 - i * 3.6] * 2, color=K.MUTED, lw=1.5 + 3.6 * e, solid_capstyle="butt")
-        ax.text(kx + 6.5, ky - 10.5 - i * 3.6, f"{e:.1f} SD", ha="left", va="center")
-    ax.set_xlim(-0.5, 172)
-    ax.set_ylim(-0.5, 33.0)
+        kx = 89.0 + i * 15.5
+        ax.plot([kx, kx + 3.6], [ky] * 2, color=K.MUTED, lw=1.5 + 3.6 * e, solid_capstyle="butt")
+        ax.text(kx + 4.6, ky, f"{e:.1f} SD", ha="left", va="center")
+    ax.set_xlim(-0.5, 135)
+    ax.set_ylim(-7.5, 33.5)
     ax.set_aspect("equal")
     ax.axis("off")
     ax.set_gid("fixed_aspect")
@@ -168,8 +169,8 @@ def draw_b(fig, ss):
     ax.set_ylim(-0.6, n - 0.4)
     ax.set_xlim(-2.4, 3.6)
     ax.set_xticks([-2, -1, 0, 1, 2, 3])
-    ax.set_xlabel("Effect of thermophilic operation (SD)")
-    ax.legend(loc="lower center", bbox_to_anchor=(0.42, 1.0), ncol=2, handletextpad=0.3, columnspacing=1.0,
+    ax.set_xlabel("Thermophilic effect (SD)")
+    ax.legend(loc="lower center", bbox_to_anchor=(0.18, 1.0), ncol=2, handletextpad=0.2, columnspacing=0.8,
               labelspacing=0.3)
     K.style(ax)
 
@@ -195,10 +196,10 @@ def draw_c(fig, ss):
     ax.set_xticks([-1, 0, 1])
     ax.set_xlabel("Effect (SD)")
     hs = [Patch(facecolor=K.PAL[2], edgecolor=K.edge(K.PAL[2]), lw=0.6, label="Placebo 95%"),
-          Line2D([], [], marker="o", ls="none", ms=7.5, mfc=K.PAL[7], mec=K.edge(K.PAL[7]), label=r"Adjusted $\it{P}$ < 0.05"),
+          Line2D([], [], marker="o", ls="none", ms=7.5, mfc=K.PAL[7], mec=K.edge(K.PAL[7]), label=r"$\it{P}$ < 0.05"),
           Line2D([], [], marker="o", ls="none", ms=7.5, mfc="white", mec=K.edge(K.PAL[7]), label="≥ 0.05")]
-    ax.legend(handles=hs, loc="lower center", bbox_to_anchor=(0.3, 1.0), ncol=3, handletextpad=0.3,
-              columnspacing=0.9, labelspacing=0.3)
+    ax.legend(handles=hs, loc="lower center", bbox_to_anchor=(0.14, 1.0), ncol=3, handletextpad=0.4,
+              columnspacing=0.9, handlelength=1.0, labelspacing=0.3)
     K.style(ax)
 
 
@@ -223,7 +224,8 @@ def draw_d(fig, ss):
     rv_a = r.robustness_value
     ax.plot([0, 0.8], [0, 0.8], color=K.LIGHT, lw=1.0, zorder=0)
     ax.plot(rv_a, rv_a, "o", ms=8, mfc=K.PAL[6], mec=K.edge(K.PAL[6]), mew=1.0, zorder=4)
-    ax.text(rv_a + 0.03, rv_a - 0.012, f"RV {rv_a:.2f}", ha="left", va="top")
+    ax.text(rv_a + 0.03, rv_a - 0.012, f"RV {rv_a:.2f}", ha="left", va="top",
+            bbox=dict(facecolor="white", edgecolor="none", alpha=0.75, pad=1.0), zorder=3)
     ax.plot(0, 0, "o", ms=8, mfc=K.PAL[7], mec=K.INK, mew=1.0, zorder=4, clip_on=False)
     ax.text(0.03, 0.035, f"observed −{th:.2f} SD", ha="left", va="bottom",
             bbox=dict(facecolor="white", edgecolor="none", alpha=0.85, pad=1.5))
@@ -231,10 +233,10 @@ def draw_d(fig, ss):
     ax.set_ylim(0, 0.8)
     ax.set_xticks([0, 0.4, 0.8])
     ax.set_yticks([0, 0.4, 0.8])
-    ax.set_xlabel("Confounder partial R$^2$ with regime")
-    ax.set_ylabel("Partial R$^2$ with outcome")
+    ax.set_xlabel("Partial R$^2$, regime")
+    ax.set_ylabel("Partial R$^2$, outcome")
     hs = [Line2D([], [], color=K.INK, lw=1.8, ls="--", label="Estimate = 0"),
-          Line2D([], [], color=K.INK, lw=1.4, ls=":", label="95% CI includes 0")]
+          Line2D([], [], color=K.INK, lw=1.4, ls=":", label="CI includes 0")]
     ax.legend(handles=hs, loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=1, handlelength=2.2,
               labelspacing=0.3)
     K.style(ax)
@@ -242,7 +244,7 @@ def draw_d(fig, ss):
 
 # ---------------------------------------------------------------- e: propensity overlap + robustness values
 def draw_e(fig, ss):
-    g = ss.subgridspec(1, 2, width_ratios=[1.0, 1.15], wspace=0.95)
+    g = ss.subgridspec(1, 2, width_ratios=[1.0, 1.0], wspace=1.45)
     ax = fig.add_subplot(g[0])
     bins = np.linspace(0, 1, 21)
     for t, sign, col, lab in [(1, 1, POS, "Thermophilic"), (0, -1, NEG, "Cooler")]:
@@ -252,7 +254,7 @@ def draw_e(fig, ss):
         ax.axvline(v, color=K.MUTED, lw=1.0, ls=(0, (4, 3)))
     ax.axhline(0, color=K.INK, lw=0.9)
     inside = PROP.propensity_crossfit.between(0.05, 0.95).mean()
-    ax.text(0.5, 1.0, f"{inside * 100:.0f}% in [0.05, 0.95]", transform=ax.transAxes, ha="center", va="bottom")
+    ax.text(0.5, 1.0, f"{inside * 100:.0f}% in 0.05–0.95", transform=ax.transAxes, ha="center", va="bottom")
     ax.set_xlim(0, 1)
     ax.set_xticks([0, 0.5, 1])
     yl = np.abs(ax.get_ylim()).max() * 1.12
@@ -283,20 +285,23 @@ def draw_e(fig, ss):
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c, "d": draw_d, "e": draw_e}
-SIZES = {"a": (13.0, 3.2), "b": (6.6, 4.8), "c": (6.0, 5.4), "d": (4.6, 4.6), "e": (8.2, 4.6)}
+SIZES = {"a": (9.3, 3.1), "b": (4.6, 4.6), "c": (4.7, 5.0), "d": (3.2, 3.8), "e": (6.4, 3.8)}
 
 
 def main():
     K.setup()
-    fig = plt.figure(figsize=(13.0, 13.2))
-    gs = fig.add_gridspec(3, 12, height_ratios=[2.6, 5.4, 4.3], hspace=0.2, wspace=0.6,
-                          left=0.035, right=0.99, top=0.985, bottom=0.01)
-    K.draw_panel(fig, gs[0, :], "a", draw_a)
-    K.draw_panel(fig, gs[1, :6], "b", draw_b)
-    K.draw_panel(fig, gs[1, 6:], "c", draw_c)
-    K.draw_panel(fig, gs[2, :4], "d", draw_d)
-    K.draw_panel(fig, gs[2, 4:], "e", draw_e)
-    K.save(fig, OUT, STEM)
+    plt.rcParams.update({"mathtext.fontset": "custom", "mathtext.it": "Arial:italic", "mathtext.rm": "Arial",
+                         "mathtext.default": "regular"})
+    fig = plt.figure(figsize=(9.3, 11.1))
+    gs = fig.add_gridspec(3, 1, height_ratios=[2.9, 4.45, 3.5], hspace=0.12, left=0.035, right=0.99, top=0.985, bottom=0.01)
+    r2 = gs[1].subgridspec(1, 2, wspace=0.09)
+    r3 = gs[2].subgridspec(1, 2, width_ratios=[1.0, 2.1], wspace=0.1)
+    K.draw_panel(fig, gs[0], "a", draw_a)
+    K.draw_panel(fig, r2[0], "b", draw_b)
+    K.draw_panel(fig, r2[1], "c", draw_c)
+    K.draw_panel(fig, r3[0], "d", draw_d)
+    K.draw_panel(fig, r3[1], "e", draw_e)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "fig5.py",
