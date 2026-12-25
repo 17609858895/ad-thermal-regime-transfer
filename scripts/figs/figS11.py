@@ -77,6 +77,7 @@ def _balance():
 
 
 BAL = _balance()
+COVLAB = {"Feed: Unknown": "Unknown feed", "Scale: Full": "Full scale"}
 
 
 # ---------------------------------------------------------------- a: forest, all outcomes
@@ -107,7 +108,8 @@ def draw_a(fig, ss):
     ax.set_ylim(-0.6, n - 0.4)
     ax.set_xlim(-2.4, 3.6)
     ax.set_xticks([-2, -1, 0, 1, 2, 3])
-    ax.set_xlabel("Effect of thermophilic operation (SD)")
+    ax.text(0.99, 0.012, "* adjusted\nP < 0.05", transform=ax.transAxes, ha="right", va="bottom")
+    ax.set_xlabel("Thermophilic effect (SD)")
     ax.legend(loc="lower right", bbox_to_anchor=(1.0, 1.0), ncol=2, handletextpad=0.3, columnspacing=1.0,
               labelspacing=0.3)
     K.style(ax)
@@ -126,11 +128,11 @@ def draw_b(fig, ss):
             label="Propensity-weighted")
     ax.axvline(0.1, color=K.MUTED, lw=1.0, ls=(0, (4, 3)), zorder=0)
     ax.set_yticks(y)
-    ax.set_yticklabels(d.covariate)
+    ax.set_yticklabels([COVLAB.get(c, c.split(": ")[1] if c.startswith(("Feed", "Region")) else c) for c in d.covariate])
     ax.set_ylim(-0.6, len(d) - 0.4)
     ax.set_xlim(0, max(0.85, d.smd_raw.abs().max() * 1.08))
-    ax.set_xlabel("|Standardised mean difference|")
-    ax.legend(loc="lower right", bbox_to_anchor=(1.0, 0.0), handletextpad=0.2, labelspacing=0.3,
+    ax.set_xlabel("|Standardised difference|")
+    ax.legend(loc="lower right", bbox_to_anchor=(1.0, 1.0), ncol=2, handletextpad=0.2, columnspacing=0.9,
               borderaxespad=0.2)
     K.style(ax)
 
@@ -158,18 +160,18 @@ def draw_c(fig, ss):
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c}
-SIZES = {"a": (6.6, 8.6), "b": (6.0, 5.2), "c": (6.0, 4.8)}
+SIZES = {"a": (4.9, 8.4), "b": (4.3, 4.6), "c": (4.3, 3.8)}
 
 
 def main():
     K.setup()
-    fig = plt.figure(figsize=(13.0, 9.6))
-    gs = fig.add_gridspec(2, 12, height_ratios=[1.0, 0.95], hspace=0.14, wspace=0.6,
+    fig = plt.figure(figsize=(9.3, 8.7))
+    gs = fig.add_gridspec(2, 12, height_ratios=[1.0, 0.85], hspace=0.08, wspace=0.6,
                           left=0.035, right=0.99, top=0.985, bottom=0.01)
     K.draw_panel(fig, gs[:, :6], "a", draw_a)
     K.draw_panel(fig, gs[0, 6:], "b", draw_b)
     K.draw_panel(fig, gs[1, 6:], "c", draw_c)
-    K.save(fig, OUT, STEM)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "figS11.py",

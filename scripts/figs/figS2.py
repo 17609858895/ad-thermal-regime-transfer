@@ -24,8 +24,8 @@ TARGETS = [("temp_C", "Temperature", "reg", None), ("log_HRT", "HRT", "reg", Non
            ("NH4_gL", "Ammonium", "reg", None), ("regime2", "Thermal regime", "clf", 1 / 2),
            ("scale", "Scale", "clf", 1 / 2), ("reactor", "Reactor type", "clf", 1 / 3),
            ("feed6", "Feedstock", "clf", 1 / 6)]
-VIEWS = [("ARC", "Archaea"), ("FUN", "Function"), ("FAM", "MAG families"), ("DIV", "Diversity"),
-         ("ARC+FUN+DIV", "Without families"), ("ALL(+FAM)", "All four"), ("ALL(+MAG)", "All four + MAGs")]
+VIEWS = [("ARC", "Archaea"), ("FUN", "Function"), ("FAM", "Families"), ("DIV", "Diversity"),
+         ("ARC+FUN+DIV", "No families"), ("ALL(+FAM)", "All four"), ("ALL(+MAG)", "+ MAGs")]
 MODEL_NAME = {"Ridge": "Ridge", "Logit": "Logistic", "RF": "Random forest", "ET": "Extra trees", "LGBM": "LightGBM"}
 CMAP = LinearSegmentedColormap.from_list("pal_blue_white_purple", [K.PAL[1], "#FFFFFF", K.PAL[7]])
 NORM = TwoSlopeNorm(vmin=-0.5, vcenter=0, vmax=0.8)
@@ -59,21 +59,21 @@ def matrix(cv):
 
 
 def _heat(fig, ss, cv, labels):
-    g = ss.subgridspec(2, 1, height_ratios=[16, 0.32], hspace=0.10 if not labels else 0.10)
+    g = ss.subgridspec(2, 1, height_ratios=[16, 0.28], hspace=0.07)
     ax = fig.add_subplot(g[0])
     V, S = matrix(cv)
     im = ax.imshow(np.clip(S, -0.5, 0.8), cmap=CMAP, norm=NORM, aspect="auto", interpolation="nearest")
     for i in range(len(ROWS)):
         for j in range(len(VIEWS)):
             if np.isfinite(V[i, j]):
-                ax.text(j, i, f"{V[i, j]:.2f}".replace("-", "−"), ha="center", va="center", fontsize=K.FONT)
+                ax.text(j, i, (f"{V[i, j]:.1f}" if V[i, j] <= -10 else f"{V[i, j]:.2f}").replace("-", "−"), ha="center", va="center", fontsize=K.FONT)
     for j in range(1, len(VIEWS)):
         ax.axvline(j - 0.5, color="white", lw=1.0)
     for i in range(1, len(ROWS)):
         same = ROWS[i][0] == ROWS[i - 1][0]
         ax.axhline(i - 0.5, color="white" if same else K.INK, lw=1.0 if same else 1.3)
     ax.set_xticks(range(len(VIEWS)))
-    ax.set_xticklabels([n for _, n in VIEWS], rotation=35, ha="left", rotation_mode="anchor")
+    ax.set_xticklabels([n for _, n in VIEWS], rotation=90, ha="center", va="bottom")
     ax.xaxis.tick_top()
     ax.set_yticks(range(len(ROWS)))
     ax.set_yticklabels([MODEL_NAME[r[4]] for r in ROWS] if labels else [])
@@ -87,9 +87,9 @@ def _heat(fig, ss, cv, labels):
         for t, name, kind, chance in TARGETS:
             idx = [i for i, r in enumerate(ROWS) if r[0] == t]
             y0, y1 = min(idx) - 0.38, max(idx) + 0.38
-            ax.plot([-0.50, -0.53, -0.53, -0.50], [y0, y0, y1, y1], color=K.INK, lw=1.1, transform=tr,
+            ax.plot([-0.415, -0.44, -0.44, -0.415], [y0, y0, y1, y1], color=K.INK, lw=1.1, transform=tr,
                     clip_on=False)
-            ax.text(-0.56, (y0 + y1) / 2, name, ha="right", va="center", transform=tr)
+            ax.text(-0.455, (y0 + y1) / 2, name.replace(" ", "\n"), ha="right", va="center", ma="center", rotation=90, transform=tr)
     cax = fig.add_subplot(g[1])
     cb = fig.colorbar(im, cax=cax, orientation="horizontal")
     cb.set_ticks([-0.5, 0, 0.4, 0.8])
@@ -109,17 +109,17 @@ def draw_b(fig, ss):
 
 
 DRAW = {"a": draw_a, "b": draw_b}
-SIZES = {"a": (7.4, 11.0), "b": (5.0, 11.0)}
+SIZES = {"a": (5.2, 10.4), "b": (4.3, 10.4)}
 
 
 def main():
     K.setup()
-    fig = plt.figure(figsize=(13.0, 11.4))
-    gs = fig.add_gridspec(1, 2, width_ratios=[7.4, 5.0], wspace=0.10, left=0.035, right=0.99, top=0.985,
+    fig = plt.figure(figsize=(9.3, 10.6))
+    gs = fig.add_gridspec(1, 2, width_ratios=[4.95, 3.8], wspace=0.05, left=0.035, right=0.99, top=0.985,
                           bottom=0.02)
     K.draw_panel(fig, gs[0, 0], "a", draw_a)
     K.draw_panel(fig, gs[0, 1], "b", draw_b)
-    K.save(fig, OUT, STEM)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "figS2.py",

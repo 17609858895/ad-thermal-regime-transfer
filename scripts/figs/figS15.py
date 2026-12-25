@@ -88,8 +88,8 @@ def draw_a(fig, ss):
     hs = [Line2D([], [], color=SET_COL, lw=7.5, solid_capstyle="butt", label="90% prediction set")]
     hs += [Line2D([], [], marker="D", ls="none", ms=8.5, mfc=K.ROLE[r], mec=K.edge(K.ROLE[r]), mew=1.2,
                   label=f"Reported, {K.regime_label(r).replace(r, r.lower())}") for r in ["Mesophilic", "Thermophilic", "Psychrophilic"]]
-    ax.legend(handles=hs, loc="lower left", bbox_to_anchor=(-0.02, 1.0), ncol=2, borderaxespad=0.2,
-              handletextpad=0.4, columnspacing=1.2, labelspacing=0.3, handlelength=1.6)
+    ax.legend(handles=hs, loc="lower right", bbox_to_anchor=(1.02, 1.0), ncol=2, borderaxespad=0.2,
+              handletextpad=0.4, columnspacing=1.0, labelspacing=0.3, handlelength=1.6)
 
 
 def draw_b(fig, ss):
@@ -111,20 +111,20 @@ def draw_b(fig, ss):
                 dx, ha = (-8, "right")
             if st == "Tsapekos_2021":                  # above the point, clear of the axis title
                 dx, dy, ha, va = (0, 9, "center", "bottom")
-            ax.annotate(f"{_label(st)} ({int(r.out)}/{int(r.n)})", (r.n, r.out), xytext=(dx, dy),
+            ax.annotate(_label(st), (r.n, r.out), xytext=(dx, dy),
                         textcoords="offset points", ha=ha, va=va)
     ax.set_xscale("log")
-    ax.set_xlim(0.8, 80)
+    ax.set_xlim(0.8, 200)
     ax.set_ylim(-0.5, 8.0)
-    ax.set_xticks([1, 10])
-    ax.set_xticklabels(["1", "10"])
+    ax.set_xticks([1, 10, 100])
+    ax.set_xticklabels(["1", "10", "100"])
     ax.set_yticks([0, 2, 4, 6, 8])
     ax.set_xlabel("Labelled samples in study")
     ax.set_ylabel("Outside set")
     hs = [Line2D([], [], marker="o", ls="none", ms=8, mfc=SET_COL, mec=K.edge(SET_COL), label="≥ 1 outside"),
           Line2D([], [], marker="o", ls="none", ms=7.5, mfc="white", mec=K.MUTED, label="None outside")]
-    ax.legend(handles=hs, loc="lower left", bbox_to_anchor=(-0.02, 1.01), ncol=2, borderaxespad=0.2,
-              handlelength=1.4, handletextpad=0.4, columnspacing=1.0)
+    ax.legend(handles=hs, loc="lower right", bbox_to_anchor=(1.02, 1.01), ncol=2, borderaxespad=0.2,
+              handlelength=1.2, handletextpad=0.4, columnspacing=1.0)
     K.style(ax)
 
 
@@ -142,26 +142,25 @@ def draw_c(fig, ss):
     ax.text(0.97, 0.97, f"≤ 2 °C: {near}\n> 10 °C: {int((o.gap.abs() > 10).sum())}", transform=ax.transAxes,
             ha="right", va="top", linespacing=1.3)
     ax.set_xlim(-6.5, 20.5)
-    ax.set_xticks([-5, 0, 5, 10, 15, 20])
-    ax.set_xticklabels(["−5", "0", "5", "10", "15", "20"])
+    ax.set_xticks([0, 10, 20])
     ax.set_xlabel("Set boundary − reported (°C)")
     ax.set_ylabel("Samples")
     K.style(ax)
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c}
-SIZES = {"a": (7.4, 9.0), "b": (5.8, 4.3), "c": (5.0, 4.0)}
+SIZES = {"a": (5.3, 9.2), "b": (4.0, 4.7), "c": (4.0, 4.3)}
 
 
 def main():
     K.setup()
-    fig = plt.figure(figsize=(13.0, 9.4))
-    gs = fig.add_gridspec(2, 12, height_ratios=[1.0, 0.95], hspace=0.36, wspace=0.6,
-                          left=0.03, right=0.99, top=0.985, bottom=0.01)
+    fig = plt.figure(figsize=(9.3, 9.6))
+    gs = fig.add_gridspec(2, 12, height_ratios=[1.0, 0.92], hspace=0.08, wspace=0.6,
+                          left=0.035, right=0.99, top=0.985, bottom=0.01)
     K.draw_panel(fig, gs[:, :7], "a", draw_a)
     K.draw_panel(fig, gs[0, 7:], "b", draw_b)
     K.draw_panel(fig, gs[1, 7:], "c", draw_c)
-    K.save(fig, OUT, STEM)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "figS15.py",

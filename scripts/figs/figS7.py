@@ -43,7 +43,7 @@ def draw_a(fig, ss):
         m = reg == r
         c = K.ROLE[r]
         ax.scatter(y[m], p[m] - y[m], s=28, facecolor=c, edgecolor=K.edge(c), lw=0.7, zorder=3, label=REG_LAB[r])
-    ax.text(57.0, -21.5, f"lowest prediction\n{floor:.1f} °C", color=K.MUTED, ha="left", va="center",
+    ax.text(71.5, -17.8, f"lowest prediction\n{floor:.1f} °C", color=K.MUTED, ha="right", va="center",
             linespacing=1.2)
     ax.set_xlim(9, 72)
     ax.set_ylim(-30, 25)
@@ -73,7 +73,7 @@ def draw_b(fig, ss):
     ax.set_yticks(range(3))
     ax.set_yticklabels([REG_LAB[r] for r in REG])
     acc = np.trace(cm) / cm.sum()
-    ax.set_xlabel(f"Predicted regime (accuracy {acc:.2f})")
+    ax.set_xlabel(f"Predicted (accuracy {acc:.2f})")
     ax.set_ylabel("Reported")
     for s in ax.spines.values():
         s.set_visible(False)
@@ -94,14 +94,14 @@ def draw_c(fig, ss):
     ax.set_yticks(rows)
     ax.set_yticklabels([VAR_LAB.get(v, v) for v in VAR_ORDER])
     ax.set_xlim(0, 1.02)
-    ax.set_xticks([0, 0.25, 0.5, 0.75, 1.0])
-    ax.set_xticklabels(["0", "0.25", "0.50", "0.75", "1"])
+    ax.set_xticks([0, 0.5, 1.0])
+    ax.set_xticklabels(["0", "0.5", "1"])
     ax.set_ylim(-0.6, len(VAR_ORDER) - 0.4)
     ax.set_xlabel("Coverage of 90% sets")
     K.style(ax)
     handles = [Line2D([], [], marker="o", ls="", ms=8.5, mfc=lo_c, mec=K.edge(lo_c), label="≤ 25 °C (n = 36)"),
                Line2D([], [], marker="o", ls="", ms=8.5, mfc=hi_c, mec=K.edge(hi_c), label="> 25 °C (n = 252)")]
-    ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.45, -0.17), ncol=2, handletextpad=0.2,
+    ax.legend(handles=handles, loc="upper right", bbox_to_anchor=(1.02, -0.185), ncol=2, handletextpad=0.2,
               columnspacing=1.0, borderaxespad=0.1)
 
 
@@ -128,27 +128,27 @@ def draw_d(fig, ss):
     ax.set_xticks([0, 10, 20, 30, 40])
     ax.set_ylim(-0.6, len(per) - 0.3)
     ax.set_xlabel("Samples at ≤ 25 °C")
-    ax.legend(loc="upper center", bbox_to_anchor=(0.42, -0.32), ncol=2, handlelength=1.2, handletextpad=0.4,
+    ax.legend(loc="upper right", bbox_to_anchor=(1.02, -0.185), ncol=2, handlelength=1.2, handletextpad=0.4,
               columnspacing=1.0, borderaxespad=0.1)
     K.style(ax)
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c, "d": draw_d}
-SIZES = {"a": (7.6, 4.6), "b": (5.0, 4.6), "c": (6.4, 5.2), "d": (6.0, 3.6)}
+SIZES = {"a": (5.0, 4.0), "b": (4.1, 4.0), "c": (4.9, 4.4), "d": (4.2, 4.4)}
 
 
 def main():
     K.setup()
-    fig = plt.figure(figsize=(13.0, 10.4))
-    gs = fig.add_gridspec(2, 1, height_ratios=[1.0, 1.05], hspace=0.16, left=0.035, right=0.99, top=0.985,
+    fig = plt.figure(figsize=(9.3, 8.9))
+    gs = fig.add_gridspec(2, 1, height_ratios=[4.0, 4.4], hspace=0.09, left=0.035, right=0.99, top=0.985,
                           bottom=0.01)
-    r1 = gs[0].subgridspec(1, 2, width_ratios=[1.45, 1.0], wspace=0.22)
-    r2 = gs[1].subgridspec(1, 2, width_ratios=[1.05, 1.0], wspace=0.26)
+    r1 = gs[0].subgridspec(1, 2, width_ratios=[1.2, 1.0], wspace=0.09)
+    r2 = gs[1].subgridspec(1, 2, width_ratios=[1.15, 1.0], wspace=0.09)
     K.draw_panel(fig, r1[0], "a", draw_a)
     K.draw_panel(fig, r1[1], "b", draw_b)
     K.draw_panel(fig, r2[0], "c", draw_c)
     K.draw_panel(fig, r2[1], "d", draw_d)
-    K.save(fig, OUT, STEM)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "figS7.py",

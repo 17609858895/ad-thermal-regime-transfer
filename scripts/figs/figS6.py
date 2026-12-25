@@ -26,9 +26,9 @@ ENS = {"sel_rnd": ("Best learner (random CV)", K.ROLE["random"]),
        "stack_rnd": ("Stack, random folds", K.ROLE["random"]),
        "stack_grp": ("Stack, study folds", K.ROLE["study"]),
        "avg_all": ("Average of 20", K.PAL[6])}
-METH = [("rnd", "Sample-calibrated", K.ROLE["sample-calibrated"]),
-        ("grp", "Study-calibrated", K.ROLE["study"]),
-        ("grp_w", "Study-weighted", K.ROLE["study"])]
+METH = [("rnd", "By sample", K.ROLE["sample-calibrated"]),
+        ("grp", "By study", K.ROLE["study"]),
+        ("grp_w", "By study, weighted", K.ROLE["study"])]
 
 
 def _per_study():
@@ -83,8 +83,8 @@ def draw_a(fig, ss):
 # ---------------------------------------------------------------- b: conformal class-set summary
 def draw_b(fig, ss):
     ax = fig.add_subplot(ss)
-    metrics = [("coverage", "Coverage"), ("study_mean_coverage", "Study-mean\ncoverage"),
-               ("singleton_rate", "Single-class\nsets"), ("frac_studies_below_80", "Studies with\ncoverage < 0.8")]
+    metrics = [("coverage", "Samples\ncovered"), ("study_mean_coverage", "Study\nmean"),
+               ("singleton_rate", "One\nclass"), ("frac_studies_below_80", "Studies\n< 0.8")]
     x = np.arange(len(metrics))
     w = 0.26
     for j, (m, lab, col) in enumerate(METH):
@@ -92,15 +92,14 @@ def draw_b(fig, ss):
         hatch = "///" if m == "grp_w" else None
         ax.bar(x + (j - 1) * w, vals, width=w * 0.92, color="white" if hatch else col, edgecolor=K.edge(col),
                lw=0.9, hatch=hatch, label=lab, zorder=2)
-    ax.hlines(0.9, -0.45, 1.45, color=K.INK, lw=1.0, ls=(0, (4, 3)), zorder=3)
-    ax.text(1.47, 0.9, "0.90", va="center", ha="left")
+    ax.hlines(0.9, -0.45, 1.45, color=K.INK, lw=1.0, ls=(0, (4, 3)), zorder=3, label="Nominal 0.90")
     ax.set_xticks(x)
     ax.set_xticklabels([l for _, l in metrics])
     ax.set_ylim(0, 1.0)
     ax.set_yticks([0, 0.5, 1.0])
     ax.set_ylabel("Fraction")
     ax.set_xlim(-0.55, len(metrics) - 0.45)
-    ax.legend(loc="lower left", bbox_to_anchor=(0.0, 1.0), ncol=2, handletextpad=0.3, columnspacing=0.9,
+    ax.legend(loc="lower right", bbox_to_anchor=(1.0, 1.01), ncol=2, handlelength=1.2, handletextpad=0.4, columnspacing=0.9,
               labelspacing=0.3)
     K.style(ax)
 
@@ -120,7 +119,7 @@ def draw_c(fig, ss):
     ax.axhline(0.9, color=K.MUTED, lw=1.0, ls=(0, (4, 3)), zorder=0)
     ax.set_xticks(range(len(METH)))
     nb = [(PS[PS.method == m]["mean"] < 0.8).sum() for m, _, _ in METH]
-    ax.set_xticklabels([f"{l}\n{b}/{PS.study.nunique()} < 0.8" for (_, l, _), b in zip(METH, nb)])
+    ax.set_xticklabels([l.split(", ")[-1].capitalize() + f"\n{b}/{PS.study.nunique()} < 0.8" for (_, l, _), b in zip(METH, nb)])
     ax.set_xlim(-0.55, len(METH) - 0.45)
     ax.set_ylim(-0.04, 1.06)
     ax.set_yticks([0, 0.5, 1.0])
@@ -129,18 +128,18 @@ def draw_c(fig, ss):
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c}
-SIZES = {"a": (6.8, 8.0), "b": (6.0, 3.9), "c": (6.0, 4.2)}
+SIZES = {"a": (5.9, 7.8), "b": (4.3, 3.6), "c": (4.3, 4.0)}
 
 
 def main():
     K.setup()
-    fig = plt.figure(figsize=(13.0, 9.0))
-    gs = fig.add_gridspec(2, 12, height_ratios=[1.0, 1.08], hspace=0.16, wspace=0.6,
+    fig = plt.figure(figsize=(9.3, 8.0))
+    gs = fig.add_gridspec(2, 12, height_ratios=[1.0, 1.1], hspace=0.09, wspace=0.6,
                           left=0.035, right=0.99, top=0.985, bottom=0.01)
-    K.draw_panel(fig, gs[:, :6], "a", draw_a)
-    K.draw_panel(fig, gs[0, 6:], "b", draw_b)
-    K.draw_panel(fig, gs[1, 6:], "c", draw_c)
-    K.save(fig, OUT, STEM)
+    K.draw_panel(fig, gs[:, :7], "a", draw_a)
+    K.draw_panel(fig, gs[0, 7:], "b", draw_b)
+    K.draw_panel(fig, gs[1, 7:], "c", draw_c)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "figS6.py",

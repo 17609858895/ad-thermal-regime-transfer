@@ -116,7 +116,7 @@ def draw_b(fig, ss):
     ax.axhline(0.90, color=K.MUTED, ls=(0, (2, 2)), lw=1.0, zorder=0)
     ax.text(1.0, 0.905, "nominal 0.90", color=K.MUTED, va="bottom", ha="left")
     ax.set_xlim(0, 32)
-    ax.set_ylim(0.5, 1.0)
+    ax.set_ylim(0.42, 1.0)
     ax.set_xticks([0, 10, 20, 30])
     ax.set_yticks([0.5, 0.6, 0.7, 0.8, 0.9, 1.0])
     ax.set_xlabel("Mean set width (°C)")

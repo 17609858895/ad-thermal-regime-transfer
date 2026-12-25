@@ -20,8 +20,8 @@ RD = os.path.join(K.RES, "reg_temp_C_AGG_tf")
 SUMM = pd.read_csv(os.path.join(RD, "conformal_sets_summary.csv")).set_index("method")
 PER = pd.read_csv(os.path.join(RD, "conformal_sets_per_sample.csv"))
 METH = ["INT-rnd", "KDE-rnd", "INT-grp", "KDE-grp", "KDE-grp-w"]
-LAB = {"INT-rnd": "Interval, by sample", "KDE-rnd": "Kernel density, by sample", "INT-grp": "Interval, by study",
-       "KDE-grp": "Kernel density, by study", "KDE-grp-w": "Kernel density, study-weighted"}
+LAB = {"INT-rnd": "Interval, by sample", "KDE-rnd": "Kernel, by sample", "INT-grp": "Interval, by study",
+       "KDE-grp": "Kernel, by study", "KDE-grp-w": "Kernel, weighted"}
 TICK = {"INT-rnd": "Interval", "KDE-rnd": "Kernel", "INT-grp": "Interval", "KDE-grp": "Kernel",
         "KDE-grp-w": "Kernel,\nweighted"}
 COL = {"INT": K.ROLE["INT"], "KDE": K.PAL[5]}
@@ -47,7 +47,7 @@ def draw_a(fig, ss):
     ax.annotate("", xy=(b.mean_size_C + 0.35, b.coverage + 0.003), xytext=(a.mean_size_C - 0.35, a.coverage - 0.003),
                 arrowprops=dict(arrowstyle="-|>", color=K.INK, lw=1.0, mutation_scale=12))
     ax.text((a.mean_size_C + b.mean_size_C) / 2 + 0.3, (a.coverage + b.coverage) / 2 - 0.012,
-            f"{b.mean_size_C - a.mean_size_C:+.1f} °C", ha="left", va="top")
+            f"{b.mean_size_C - a.mean_size_C:+.1f} °C".replace("-", "−"), ha="left", va="top")
     ax.axhline(0.90, color=K.MUTED, ls=(0, (2, 2)), lw=1.0, zorder=0)
     ax.text(13.2, 0.905, "nominal 0.90", color=K.MUTED, ha="left", va="bottom")
     ax.set_xlim(13, 27.5)
@@ -61,7 +61,7 @@ def draw_a(fig, ss):
     for m in METH:
         c, mk, face, mec, mew = look(m)
         handles.append(Line2D([], [], marker=mk, ls="", ms=9, mfc=face, mec=mec, mew=mew, label=LAB[m]))
-    ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.45, -0.20), ncol=2, handletextpad=0.2,
+    ax.legend(handles=handles, loc="upper right", bbox_to_anchor=(1.0, -0.21), ncol=2, handletextpad=0.2,
               labelspacing=0.3, columnspacing=0.8, borderaxespad=0.1)
 
 
@@ -84,9 +84,9 @@ def draw_b(fig, ss):
     ax.set_xticks(range(len(METH)))
     ax.set_xticklabels([TICK[m] for m in METH])
     for lo_, hi_, txt in [(0, 1, "By sample"), (2, 4, "By study")]:
-        ax.plot([lo_ - 0.3, hi_ + 0.3], [-0.16, -0.16], color=K.INK, lw=1.0, transform=ax.get_xaxis_transform(),
+        ax.plot([lo_ - 0.3, hi_ + 0.3], [-0.185, -0.185], color=K.INK, lw=1.0, transform=ax.get_xaxis_transform(),
                 clip_on=False)
-        ax.text((lo_ + hi_) / 2, -0.19, txt, ha="center", va="top", transform=ax.get_xaxis_transform())
+        ax.text((lo_ + hi_) / 2, -0.205, txt, ha="center", va="top", transform=ax.get_xaxis_transform())
     ax.set_xlim(-0.6, len(METH) - 0.4)
     ax.set_ylim(-0.22, 1.06)
     ax.set_yticks([0, 0.25, 0.5, 0.75, 1.0])
@@ -104,12 +104,12 @@ def draw_c(fig, ss):
         w = PER[PER.method == m]["size"].values
         ax.hist(w, bins=bins, color=c, alpha=0.75 if m == "KDE-grp" else 0.85, edgecolor=K.edge(c), lw=0.7,
                 zorder=2 if m == "INT-grp" else 3, label=LAB[m])
-        ax.axvline(np.median(w), ymax=0.66, color=K.edge(c), lw=1.4, ls=(0, (4, 2)), zorder=4)
+        ax.axvline(np.median(w), ymax=0.62, color=K.edge(c), lw=1.4, ls=(0, (4, 2)), zorder=4)
     rr = {m: PER[PER.method == m].regime_resolved.mean() for m in ["INT-grp", "KDE-grp"]}
-    ax.text(0.03, 0.80, f"single-regime sets\ninterval {rr['INT-grp']:.0%}, kernel {rr['KDE-grp']:.0%}",
+    ax.text(0.03, 0.83, f"single-regime sets\ninterval {rr['INT-grp']:.0%}, kernel {rr['KDE-grp']:.0%}",
             transform=ax.transAxes, ha="left", va="top", linespacing=1.3)
     ax.set_xlim(8, 44)
-    ax.set_ylim(0, 175)
+    ax.set_ylim(0, 205)
     ax.set_yticks([0, 40, 80, 120])
     ax.set_xticks([10, 20, 30, 40])
     ax.set_xlabel("Set width (°C)")
@@ -156,25 +156,25 @@ def draw_d(fig, ss):
     ax.set_ylabel("Folds by selected set")
     h = [Line2D([], [], marker="s", ls="none", ms=8, mfc=K.ROLE["SEL"], mec=K.edge(K.ROLE["SEL"]), label="Selected per fold"),
          Line2D([], [], marker="D", ls="none", ms=8, mfc=K.ROLE["MIX2-H"], mec=K.edge(K.ROLE["MIX2-H"]),
-                label="Two-regime, scaled (fixed)")]
-    ax.legend(handles=h, loc="lower right", bbox_to_anchor=(1.02, 1.0), ncol=2, handletextpad=0.3,
+                label="Two-regime, scaled")]
+    ax.legend(handles=h, loc="lower right", bbox_to_anchor=(1.12, 1.0), ncol=2, handletextpad=0.3,
               columnspacing=0.8, borderaxespad=0.2)
     K.style(ax)
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c, "d": draw_d}
-SIZES = {"a": (4.6, 4.6), "b": (5.2, 4.6), "c": (4.6, 4.6), "d": (6.0, 4.6)}
+SIZES = {"a": (4.4, 4.8), "b": (4.9, 4.8), "c": (4.4, 4.0), "d": (4.9, 4.0)}
 
 
 def main():
     K.setup()
-    fig = plt.figure(figsize=(13.0, 9.6))
-    gs = fig.add_gridspec(2, 2, width_ratios=[1.0, 1.15], wspace=0.18, hspace=0.16, left=0.035, right=0.99, top=0.985, bottom=0.015)
+    fig = plt.figure(figsize=(9.3, 9.2))
+    gs = fig.add_gridspec(2, 2, height_ratios=[4.8, 4.0], width_ratios=[1.0, 1.12], wspace=0.09, hspace=0.08, left=0.035, right=0.99, top=0.985, bottom=0.015)
     K.draw_panel(fig, gs[0, 0], "a", draw_a)
     K.draw_panel(fig, gs[0, 1], "b", draw_b)
     K.draw_panel(fig, gs[1, 0], "c", draw_c)
     K.draw_panel(fig, gs[1, 1], "d", draw_d)
-    K.save(fig, OUT, STEM)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "figS9.py",

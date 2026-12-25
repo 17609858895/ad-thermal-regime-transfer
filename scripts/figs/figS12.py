@@ -51,8 +51,8 @@ def draw_a(fig, ss):
     ax.set_xticklabels(["1", "10²", "10⁴"])
     ax.set_xlabel("Reads on the 12 genera")
     ax.set_ylabel("Samples")
-    ax.legend(handles=hs, loc="lower left", bbox_to_anchor=(-0.02, 1.01), borderaxespad=0.2, handlelength=1.4,
-              labelspacing=0.3)
+    ax.legend(handles=hs, loc="lower right", bbox_to_anchor=(1.02, 1.01), borderaxespad=0.1, handlelength=1.2,
+              handletextpad=0.5, labelspacing=0.25)
     K.style(ax)
 
 
@@ -82,7 +82,7 @@ def draw_b(fig, ss):
     hs = [Line2D([], [], marker="o", ls="none", ms=7, mfc=K.ROLE[r], mec=K.edge(K.ROLE[r]), label=r) for r in LAB]
     hs += [Line2D([], [], color=K.INK, lw=1.1, label="1:1"),
            Line2D([], [], color=K.MUTED, lw=1.3, ls=(0, (5, 3)), label="Mean bias")]
-    ax.legend(handles=hs, loc="lower left", bbox_to_anchor=(-0.02, 1.01), ncol=2, borderaxespad=0.2,
+    ax.legend(handles=hs, loc="lower right", bbox_to_anchor=(1.02, 1.01), ncol=2, borderaxespad=0.1,
               handletextpad=0.3, labelspacing=0.3, handlelength=1.6, columnspacing=1.0)
     K.style(ax)
 
@@ -152,7 +152,7 @@ def _box(ax, data, x, c, width=0.8):
 
 
 def draw_d(fig, ss):
-    g = ss.subgridspec(1, 2, wspace=0.42)
+    g = ss.subgridspec(1, 2, wspace=0.45)
     dr = pd.read_csv(os.path.join(RCL, "recalibration_draws.csv"))
     dr = dr[(dr.region == "V35") & (dr.design == "proportional") & (dr.variant == "INT")]
     ks = [10, 20, 40]
@@ -208,10 +208,10 @@ def draw_e(fig, ss):
                 ax.annotate(", ".join(str(k) for k in ks), (x_, y_), xytext=(dx, 0), textcoords="offset points",
                             ha=ha, va="center", color=K.INK)
     ax.set_xlim(0.82, 1.0)
-    ax.set_ylim(0.36, 0.9)
+    ax.set_ylim(0.2, 0.9)
     ax.set_xticks([0.85, 0.9, 0.95, 1.0])
     ax.set_xticklabels(["0.85", "0.90", "0.95", "1"])
-    ax.set_yticks([0.4, 0.6, 0.8])
+    ax.set_yticks([0.2, 0.4, 0.6, 0.8])
     ax.set_xlabel("Specificity (mesophilic)")
     ax.set_ylabel("Sensitivity (thermophilic)")
     K.style(ax)
@@ -250,7 +250,7 @@ def _auc_ci(z, p, rng, n=2000):
 
 
 def draw_roc(fig, ss):
-    g = ss.subgridspec(1, 2, width_ratios=[1.0, 1.05], wspace=0.95)
+    g = ss.subgridspec(1, 2, width_ratios=[1.0, 0.75], wspace=0.85)
     ax = fig.add_subplot(g[0])
     rng = np.random.default_rng(SEED)
     for d, lab, col in [(V35P, "V3–V5", K.ROLE["external"]), (V4P, "V4", K.ROLE["INT"])]:
@@ -269,14 +269,14 @@ def draw_roc(fig, ss):
     ax.set_xlabel("False-positive rate")
     ax.set_ylabel("True-positive rate")
     ax.set_aspect("equal")
-    ax.legend(loc="lower right", title="AUC", title_fontsize=K.FONT, handlelength=1.4, borderaxespad=0.1,
+    ax.legend(loc="lower right", title="AUC", title_fontsize=K.FONT, handlelength=0.9, handletextpad=0.5, borderaxespad=0.1,
               alignment="right")
     K.style(ax)
     # AUC within countries (V3-V5)
     a2 = fig.add_subplot(g[1])
     d = V35P[V35P.Temperature_range.isin(LAB)].copy()
     d["z"] = (d.Temperature_range == "Thermophilic").astype(int)
-    rows = [("All", d), ("Without Denmark", d[d.Country != "Denmark"])]
+    rows = [("All", d), ("No Denmark", d[d.Country != "Denmark"])]
     names = {"Czech Republic": "Czechia"}
     for c in d[d.z == 1].Country.value_counts().index:
         rows.append((names.get(c, c), d[d.Country == c]))
@@ -284,17 +284,17 @@ def draw_roc(fig, ss):
     for y, (lab, dd) in zip(yy, rows):
         a = roc_auc_score(dd.z, dd.p_thermo)
         nt = int(dd.z.sum())
-        if lab in ("All", "Without Denmark"):
+        if lab in ("All", "No Denmark"):
             lo, hi = _auc_ci(dd.z.values, dd.p_thermo.values, rng)
             a2.hlines(y, lo, hi, color=K.edge(K.ROLE["external"]), lw=1.8)
         a2.plot(a, y, "o", ms=8.5, mfc=K.ROLE["external"] if nt > 1 else "white",
                 mec=K.edge(K.ROLE["external"]), mew=1.3, zorder=3)
-        a2.text(1.035, y, f"{nt}/{len(dd)}", ha="left", va="center")
+        a2.text(1.04, y, f"{nt}/{len(dd)}", ha="left", va="center", transform=a2.get_yaxis_transform())
     a2.axvline(0.8, color=K.MUTED, lw=1.0, ls=(0, (4, 3)))
     a2.axhline(len(rows) - 2.5, color=K.LIGHT, lw=1.2)
     a2.set_yticks(yy)
     a2.set_yticklabels([r[0] for r in rows])
-    a2.set_xlim(0.5, 1.02)
+    a2.set_xlim(0.5, 1.04)
     a2.set_xticks([0.6, 0.8, 1.0])
     a2.set_ylim(-0.6, len(rows) - 0.4)
     a2.set_xlabel("AUC (V3–V5)")
@@ -302,13 +302,13 @@ def draw_roc(fig, ss):
 
 
 DRAW = {"a": draw_roc, "b": draw_a, "c": draw_b, "d": draw_e, "e": draw_d, "f": draw_c}   # letters in reading order
-SIZES = {"a": (8.4, 4.4), "b": (4.4, 4.6), "c": (4.4, 4.6), "d": (4.6, 4.6), "e": (7.6, 5.4), "f": (5.0, 6.4)}
+SIZES = {"a": (6.0, 3.1), "b": (3.3, 3.3), "c": (4.5, 3.7), "d": (4.7, 3.7), "e": (5.5, 4.6), "f": (3.9, 4.7)}
 
 
 def main():
     K.setup()
-    fig = plt.figure(figsize=(13.0, 15.0))
-    gs = fig.add_gridspec(3, 12, height_ratios=[4.2, 4.6, 6.0], hspace=0.2, wspace=0.8,
+    fig = plt.figure(figsize=(9.3, 11.5))
+    gs = fig.add_gridspec(3, 12, height_ratios=[3.05, 3.5, 4.5], hspace=0.07, wspace=0.6,
                           left=0.035, right=0.99, top=0.985, bottom=0.01)
     K.draw_panel(fig, gs[0, :8], "a", draw_roc)
     K.draw_panel(fig, gs[0, 8:], "b", draw_a)
@@ -316,7 +316,7 @@ def main():
     K.draw_panel(fig, gs[1, 6:], "d", draw_e)
     K.draw_panel(fig, gs[2, :7], "e", draw_d)
     K.draw_panel(fig, gs[2, 7:], "f", draw_c)
-    K.save(fig, OUT, STEM)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "figS12.py",

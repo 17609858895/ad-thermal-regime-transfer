@@ -76,10 +76,10 @@ def draw_a(fig, ss):
     ax.set_xlabel("False-positive rate")
     ax.set_ylabel("True-positive rate")
 
-    ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.45, -0.2), handlelength=2.0)
+    ax.legend(handles=handles, loc="upper right", bbox_to_anchor=(1.03, -0.18), handlelength=1.6, handletextpad=0.5)
     K.style(ax)
     # reliability inset (all views)
-    ins = ax.inset_axes([0.55, 0.19, 0.40, 0.36])
+    ins = ax.inset_axes([0.65, 0.18, 0.33, 0.33])
     p = PRED.p_thermo_2.values
     z = (PRED.y > 45).astype(int).values
     bins = np.linspace(0, 1, 6)
@@ -101,7 +101,7 @@ def draw_a(fig, ss):
 
 # ---------------------------------------------------------------- d: feature-set ladder
 def draw_b(fig, ss):
-    g = ss.subgridspec(1, 3, width_ratios=[1.0, 0.85, 1.25], wspace=0.38)
+    g = ss.subgridspec(1, 3, width_ratios=[1.0, 0.85, 1.1], wspace=0.30)
     keys = ["AGG", "THERMO", "ARC16S"]
     ys = np.arange(len(keys))[::-1]
     axes = [fig.add_subplot(g[i]) for i in range(3)]
@@ -118,7 +118,7 @@ def draw_b(fig, ss):
         axes[2].plot(cs.loc["MIX2-H", "coverage"], y - 0.13, "o", ms=9, mfc=c, mec=K.edge(c), mew=1.0, zorder=3)
     axes[2].axvline(0.90, color=K.MUTED, lw=1.0, ls=(0, (4, 3)), zorder=1)
     specs = [((0.32, 0.88), [0.4, 0.8], "R²"), ((0.875, 1.012), [0.9, 1.0], "AUC"),
-             ((0.84, 0.93), [0.85, 0.90], "Coverage")]
+             ((0.84, 0.93), [0.86, 0.90], "Coverage")]
     for i, (ax, (lim, ticks, lab)) in enumerate(zip(axes, specs)):
         ax.set_xlim(*lim)
         ax.set_xticks(ticks)
@@ -133,35 +133,35 @@ def draw_b(fig, ss):
             ax.set_yticks([])
     handles = [Line2D([], [], marker="s", ls="", ms=8.5, mfc="white", mec=K.INK, mew=1.4, label="Interval"),
                Line2D([], [], marker="o", ls="", ms=9, mfc=K.MUTED, mec=K.INK, label="Two-regime, scaled")]
-    axes[1].legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, -0.30), ncol=2, handletextpad=0.3,
+    axes[1].legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, -0.18), ncol=2, handletextpad=0.3,
                    columnspacing=0.9)
 
 
 # ---------------------------------------------------------------- e: 25 learners + stacking ablation
 ABL_LAB = {"Proposed (study-OOF stack, all)": "Stack, study folds",
            "Conventional (random-OOF stack, all)": "Stack, random folds",
-           "w/o transfer functions": "Stack, no transfer functions",
+           "w/o transfer functions": "No transfer functions",
            "ML learners only (study-OOF)": "Stack, ML only",
-           "Transfer functions only": "Stack, transfer functions",
+           "Transfer functions only": "Transfer functions only",
            "Simple average (all)": "Average of 25",
            "Best single (inner study-CV)": "Best by study CV",
            "Best single (inner random-CV)": "Best by random CV"}
 
 
 def draw_c(fig, ss):
-    g = ss.subgridspec(1, 2, width_ratios=[1.15, 1.0], wspace=0.95)
+    g = ss.subgridspec(1, 2, width_ratios=[1.15, 1.0], wspace=1.0)
     ax = fig.add_subplot(g[0])
     d = LEARN.sort_values("R2")
     y = np.arange(len(d))
     for yi, (_, r) in zip(y, d.iterrows()):
         fam = "Transfer function" if r.family == "Transfer function" else ("Mixture" if r.family == "Mixture" else "ML")
         c = K.PAL[7] if r.learner == "LightGBM" else FAMILY_COL[fam]
-        ax.plot([max(r.R2_lo, -0.3), r.R2_hi], [yi, yi], color=K.edge(c), lw=1.3, zorder=2)
+        ax.plot([r.R2_lo, r.R2_hi], [yi, yi], color=K.edge(c), lw=1.3, zorder=2)
         ax.plot(r.R2, yi, "o", ms=7.5 if r.learner == "LightGBM" else 6, mfc=c, mec=K.edge(c), mew=0.9, zorder=3)
     ax.set_yticks(y)
     ax.set_yticklabels(d.learner.replace(K.LEARNER_NAME).values, fontsize=K.FONT)
-    ax.set_xlim(-0.3, 0.85)
-    ax.set_xticks([0, 0.4, 0.8])
+    ax.set_xlim(-0.72, 0.85)
+    ax.set_xticks([-0.4, 0, 0.4, 0.8])
     ax.set_xlabel("R² in withheld studies")
     ax.set_ylim(-0.8, len(d) - 0.2)
     K.style(ax)
@@ -182,26 +182,26 @@ def draw_c(fig, ss):
     bx.set_yticks(yb)
     bx.set_yticklabels([ABL_LAB[v] for v in a.variant])
     bx.set_xlim(-0.16, 0.02)
-    bx.set_xticks([-0.15, -0.1, -0.05, 0])
-    bx.set_xticklabels(["−0.15", "−0.10", "−0.05", "0"])
+    bx.set_xticks([-0.1, 0])
+    bx.set_xticklabels(["−0.1", "0"])
     bx.set_xlabel("ΔR² vs LightGBM")
     bx.set_ylim(-0.7, len(a) - 0.3)
     K.style(bx)
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c}
-SIZES = {"a": (4.4, 5.0), "b": (6.4, 4.2), "c": (10.5, 6.4)}
+SIZES = {"a": (3.7, 4.4), "b": (5.8, 3.8), "c": (9.3, 6.8)}
 
 
 def main():
     K.setup()
-    fig = plt.figure(figsize=(13.0, 11.6))
-    gs = fig.add_gridspec(2, 1, height_ratios=[4.6, 6.6], hspace=0.13, left=0.035, right=0.99, top=0.985, bottom=0.01)
-    r1 = gs[0].subgridspec(1, 2, width_ratios=[0.8, 1.35], wspace=0.18)
+    fig = plt.figure(figsize=(9.3, 11.2))
+    gs = fig.add_gridspec(2, 1, height_ratios=[4.2, 6.7], hspace=0.08, left=0.035, right=0.99, top=0.985, bottom=0.01)
+    r1 = gs[0].subgridspec(1, 2, width_ratios=[0.62, 1.0], wspace=0.08)
     K.draw_panel(fig, r1[0], "a", draw_a)
     K.draw_panel(fig, r1[1], "b", draw_b)
     K.draw_panel(fig, gs[1], "c", draw_c)
-    K.save(fig, OUT, STEM)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "figS3.py", "")

@@ -40,10 +40,10 @@ def draw_a(fig, ss):
     sel = GAP.loc["sel"]
     ax.plot([2.22, 2.22], [sel.R2_CI_lo, sel.R2_CI_hi], color=K.INK, lw=1.6, zorder=2)
     ax.plot(2.22, sel.outer_R2, "D", ms=10, mfc="white", mec=K.INK, mew=1.5, zorder=3)
-    ax.text(2.33, sel.outer_R2, f"inner-selected\n{sel.outer_R2:.2f}", ha="left", va="center", linespacing=1.2)
+    ax.text(2.38, sel.outer_R2, f"inner-\nselected\n{sel.outer_R2:.2f}", ha="left", va="center", linespacing=1.2)
     ax.set_xticks(xs)
     ax.set_xticklabels(["Training", "Inner\nstudy CV", "Withheld\nstudy"], linespacing=1.15)
-    ax.set_xlim(-0.25, 2.95)
+    ax.set_xlim(-0.25, 3.0)
     ax.set_ylim(0.45, 1.02)
     ax.set_yticks([0.5, 0.6, 0.7, 0.8, 0.9, 1.0])
     ax.set_ylabel("R²")
@@ -54,10 +54,9 @@ def draw_a(fig, ss):
 # ---------------------------------------------------------------- b: 25 learners, train vs held-out R²
 def draw_b(fig, ss):
     ax = fig.add_subplot(ss)
-    lo = -0.35
     for _, r in LEARN.iterrows():
         c = K.PAL[7] if r.learner == "LightGBM" else FAMILY_COL[r.family]
-        ax.plot([r.train_R2, r.train_R2], [max(r.R2_lo, lo), r.R2_hi], color=K.edge(c), lw=1.1, alpha=0.8,
+        ax.plot([r.train_R2, r.train_R2], [r.R2_lo, r.R2_hi], color=K.edge(c), lw=1.1, alpha=0.8,
                 zorder=2)
         ax.plot(r.train_R2, r.R2, "o", ms=8.5 if r.learner == "LightGBM" else 7, mfc=c, mec=K.edge(c), mew=0.9,
                 zorder=5 if r.learner == "LightGBM" else 3)
@@ -66,18 +65,17 @@ def draw_b(fig, ss):
     ax.plot(xx, xx - 0.3, color=K.MUTED, lw=1.0, ls=(0, (1, 2)), zorder=1)
     ax.text(0.585, 0.585 - 0.3 - 0.035, "gap 0.3", color=K.MUTED, ha="left", va="top", rotation=0)
     r = LEARN[LEARN.learner == "LightGBM"].iloc[0]
-    ax.annotate("LightGBM", xy=(r.train_R2, r.R2), xytext=(0.962, 0.85), ha="center", va="center",
+    ax.annotate("LightGBM", xy=(r.train_R2, r.R2), xytext=(0.935, 0.83), ha="center", va="center",
                 arrowprops=dict(arrowstyle="-", color=K.INK, lw=0.9, shrinkA=2, shrinkB=5))
     ax.set_xlim(0.55, 1.03)
-    ax.set_ylim(lo, 1.0)
-    ax.set_xticks([0.6, 0.7, 0.8, 0.9, 1.0])
-    ax.set_xticklabels(["0.6", "0.7", "0.8", "0.9", "1"])
-    ax.set_yticks([-0.2, 0.2, 0.6, 1.0])
+    ax.set_ylim(-0.7, 1.0)
+    ax.set_xticks([0.6, 0.8, 1.0])
+    ax.set_yticks([-0.6, -0.2, 0.2, 0.6, 1.0])
     ax.set_xlabel("Training R²")
     ax.set_ylabel("R² in withheld studies")
     handles = [Line2D([], [], marker="o", ls="", ms=7, mfc=FAMILY_COL[k], mec=K.edge(FAMILY_COL[k]), label=lab_)
                for k, lab_ in [("ML", "ML"), ("Transfer function", "Transfer function"), ("Mixture", "Mixture")]]
-    ax.legend(handles=handles, loc="upper left", handletextpad=0.2, labelspacing=0.25, borderaxespad=0.1)
+    ax.legend(handles=handles, loc="lower right", bbox_to_anchor=(1.0, 1.01), ncol=3, handletextpad=0.1, columnspacing=0.8, borderaxespad=0.1)
     K.style(ax)
 
 
@@ -100,25 +98,24 @@ def draw_c(fig, ss):
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c}
-SIZES = {"a": (5.2, 4.8), "b": (4.8, 4.8), "c": (4.2, 3.4)}
+SIZES = {"a": (4.6, 4.4), "b": (4.5, 4.4), "c": (9.3, 2.1)}
 
 
 def main():
     K.setup()
-    fig = plt.figure(figsize=(13.0, 5.0))
-    gs = fig.add_gridspec(1, 3, width_ratios=[1.12, 1.0, 0.78], wspace=0.30, left=0.035, right=0.99, top=0.97,
-                          bottom=0.03)
-    K.draw_panel(fig, gs[0], "a", draw_a)
-    K.draw_panel(fig, gs[1], "b", draw_b)
-    K.draw_panel(fig, gs[2], "c", draw_c)
-    K.save(fig, OUT, STEM)
+    fig = plt.figure(figsize=(9.3, 6.8))
+    gs = fig.add_gridspec(2, 2, height_ratios=[4.4, 2.0], width_ratios=[1.03, 1.0], hspace=0.11, wspace=0.09, left=0.035,
+                          right=0.99, top=0.985, bottom=0.01)
+    K.draw_panel(fig, gs[0, 0], "a", draw_a)
+    K.draw_panel(fig, gs[0, 1], "b", draw_b)
+    K.draw_panel(fig, gs[1, :], "c", draw_c)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "figS5.py",
                        "Panels a and c read the locked run (results/locked_v1_AGG: point_model_gap.csv, "
                        "fold_choices.csv). Panel b reads the exploratory 25-learner benchmark "
-                       "(results/reg_temp_C_AGG_tf/learner_metrics_with_gap.csv); lower interval ends below -0.35 "
-                       "are cut at the axis.")
+                       "(results/reg_temp_C_AGG_tf/learner_metrics_with_gap.csv).")
     print("Fig. S5 written to", OUT)
 
 

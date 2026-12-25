@@ -40,7 +40,7 @@ def draw_a(fig, ss):
                    label=f"{VNAME[v]} ({len(d)})")
     ax.text(0.98, 0.97, f"Spearman ρ = {RHO:.2f}\nP = {PVAL:.2f}, n = {len(FP)}", transform=ax.transAxes,
             ha="right", va="top")
-    ax.set_xlim(-0.12, 0.95)
+    ax.set_xlim(-0.17, 0.95)
     ax.set_ylim(0, 0.92)
     ax.set_xlabel("Study fingerprint (R$^2_{study}$ − R$^2_{temp}$)")
     ax.set_ylabel("Transfer gap (random − withheld-study R$^2$)")
@@ -68,7 +68,7 @@ def draw_b(fig, ss):
     ax.set_xlabel("Median across features")
     hs = [Line2D([], [], marker="o", ls="none", ms=9, mfc=K.MUTED, mec=K.INK, mew=1.0, label="Fingerprint"),
           Line2D([], [], marker="D", ls="none", ms=8, mfc=K.MUTED, mec=K.INK, mew=1.0, label="Transfer gap")]
-    ax.legend(handles=hs, loc="lower left", bbox_to_anchor=(0.0, 1.0), ncol=2, handletextpad=0.2,
+    ax.legend(handles=hs, loc="lower right", bbox_to_anchor=(1.0, 1.0), ncol=2, handletextpad=0.2,
               columnspacing=1.0)
     K.style(ax)
 
@@ -117,24 +117,24 @@ def draw_c(fig, ss):
     ax.set_yticklabels(["All features" if v == "ALL" else VNAME[v] for v in d.view])
     ax.set_ylim(-0.6, len(d) - 0.4)
     ax.set_xlim(-1.0, 1.0)
-    ax.set_xticks([-1, -0.5, 0, 0.5, 1])
-    ax.set_xlabel("Spearman ρ (fingerprint vs gap)")
+    ax.set_xticks([-1, 0, 1])
+    ax.set_xlabel("Spearman ρ")
     K.style(ax)
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c}
-SIZES = {"a": (6.8, 6.4), "b": (5.6, 3.6), "c": (5.6, 3.8)}
+SIZES = {"a": (4.8, 7.0), "b": (4.4, 3.4), "c": (4.4, 3.8)}
 
 
 def main():
     K.setup()
-    fig = plt.figure(figsize=(13.0, 7.6))
-    gs = fig.add_gridspec(2, 12, height_ratios=[1.0, 1.05], hspace=0.2, wspace=0.6,
+    fig = plt.figure(figsize=(9.3, 7.4))
+    gs = fig.add_gridspec(2, 12, height_ratios=[1.0, 1.1], hspace=0.09, wspace=0.6,
                           left=0.035, right=0.99, top=0.985, bottom=0.01)
     K.draw_panel(fig, gs[:, :6], "a", draw_a)
     K.draw_panel(fig, gs[0, 6:], "b", draw_b)
     K.draw_panel(fig, gs[1, 6:], "c", draw_c)
-    K.save(fig, OUT, STEM)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "figS10.py",

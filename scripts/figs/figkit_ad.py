@@ -1,6 +1,6 @@
 """Figure kit for the AD microbial-thermometer paper.
 
-Shared figure style: regular-weight Arial at >= 13 pt, the nature_new palette,
+Adapted from the user's HodgeMap figure kit (全球污水厂微生物多样性): regular-weight Arial at >= 13 pt, the nature_new palette,
 coast-only Robinson maps from Natural Earth, panels aligned by their complete outer visual bounds, and standalone
 subfigures re-rendered by the same drawing function (never cropped from the combined figure).
 """
@@ -52,7 +52,7 @@ SEQ_ROSE = LinearSegmentedColormap.from_list("pal_rose", ["#FFFFFF", PAL[0]])
 SEQ_PURPLE = LinearSegmentedColormap.from_list("pal_purple", ["#FFFFFF", PAL[7]])
 THERMAL = LinearSegmentedColormap.from_list("pal_thermal", [PAL[3], PAL[1], PAL[6], PAL[0]])  # cold -> hot
 FONT = 13.0
-PAGE_IN = 9.34   # width of a main figure in inches; at 146 mm in the manuscript 13 pt becomes 8 pt and 16.25 pt becomes 10 pt
+PAGE_IN = 9.34   # width of a figure in inches; at 146 mm in the manuscript 13 pt becomes 8 pt and 16.25 pt becomes 10 pt
 
 
 def setup():
@@ -220,7 +220,7 @@ def audit_style(fig):
 
 
 def _page_box(fig, pad=0.05):
-    """Tight box of a main figure with the fixed page width, so that the font size in the manuscript is exact."""
+    """Tight box of a figure with the fixed page width, so that the font size in the manuscript is exact."""
     fig.canvas.draw()
     b = fig.get_tightbbox(fig.canvas.get_renderer())
     if b.width > PAGE_IN:
@@ -244,7 +244,7 @@ def save(fig, folder, stem, letters=True, page=False):
         print(f"[warn] {stem}: {audit['n_unexpected']} unexpected colours, e.g. {audit['unexpected_colours'][:3]}")
     meta_png = {"Software": None}
     box = _page_box(fig) if page else "tight"
-    fig.savefig(os.path.join(folder, stem + ".png"), dpi=600, bbox_inches=box, pad_inches=0.06,
+    fig.savefig(os.path.join(folder, stem + ".png"), dpi=100 if os.environ.get("FIG_DRAFT") else 600, bbox_inches=box, pad_inches=0.06,
                 facecolor="white", metadata=meta_png)
     fig.savefig(os.path.join(folder, stem + ".pdf"), bbox_inches=box, pad_inches=0.06, facecolor="white",
                 metadata={"Creator": None, "Producer": None, "Title": stem})

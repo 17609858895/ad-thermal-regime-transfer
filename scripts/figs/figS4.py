@@ -56,12 +56,12 @@ def draw_a(fig, ss):
     ax.set_yticklabels([CONF_LAB[c] for c in CONF])
     ax.set_ylim(-0.55, len(CONF) - 0.45)
     ax.set_xlim(0.38, 0.84)
-    ax.set_xticks([0.4, 0.5, 0.6, 0.7, 0.8])
+    ax.set_xticks([0.4, 0.6, 0.8])
     ax.set_xlabel("R² in withheld studies")
     K.style(ax)
     handles = [Line2D([], [], marker="o", ls="-", lw=1.8, ms=7.5, color=K.edge(FSET_COL[k]), mfc=FSET_COL[k],
                       mec=K.edge(FSET_COL[k]), label=FSET_LAB[k]) for k in KEYS]
-    ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, -0.17), ncol=3, handlelength=1.4,
+    ax.legend(handles=handles, loc="lower right", bbox_to_anchor=(1.0, 1.01), ncol=2, handlelength=1.4,
               handletextpad=0.4, columnspacing=1.0, borderaxespad=0.1)
 
 
@@ -149,21 +149,21 @@ def draw_d(fig, ss):
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c, "d": draw_d}
-SIZES = {"a": (7.4, 4.8), "b": (5.4, 4.8), "c": (5.0, 4.8), "d": (7.6, 4.8)}
+SIZES = {"a": (4.6, 4.4), "b": (4.5, 4.4), "c": (4.3, 4.1), "d": (4.8, 4.1)}
 
 
 def main():
     K.setup()
-    fig = plt.figure(figsize=(13.0, 10.2))
-    gs = fig.add_gridspec(2, 1, height_ratios=[1.0, 1.0], hspace=0.16, left=0.035, right=0.99, top=0.985,
+    fig = plt.figure(figsize=(9.3, 8.9))
+    gs = fig.add_gridspec(2, 1, height_ratios=[4.4, 4.1], hspace=0.09, left=0.035, right=0.99, top=0.985,
                           bottom=0.01)
-    r1 = gs[0].subgridspec(1, 2, width_ratios=[1.35, 1.0], wspace=0.24)
-    r2 = gs[1].subgridspec(1, 2, width_ratios=[0.95, 1.4], wspace=0.24)
+    r1 = gs[0].subgridspec(1, 2, width_ratios=[1.03, 1.0], wspace=0.09)
+    r2 = gs[1].subgridspec(1, 2, width_ratios=[1.0, 1.12], wspace=0.09)
     K.draw_panel(fig, r1[0], "a", draw_a)
     K.draw_panel(fig, r1[1], "b", draw_b)
     K.draw_panel(fig, r2[0], "c", draw_c)
     K.draw_panel(fig, r2[1], "d", draw_d)
-    K.save(fig, OUT, STEM)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "figS4.py",

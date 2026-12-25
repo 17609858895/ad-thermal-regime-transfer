@@ -19,7 +19,7 @@ SENS = pd.read_csv(os.path.join(D, "offset_sensitivity.csv"))
 
 
 def draw_a(fig, ss):
-    g = ss.subgridspec(1, 2, width_ratios=[1, 0.03], wspace=0.04)
+    g = ss.subgridspec(1, 2, width_ratios=[1, 0.03], wspace=0.05)
     ax = fig.add_subplot(g[0])
     d = PAIRS[PAIRS.region == "V35"].copy()
     d[["n", "m"]] = d.pair.str.split(" / ", expand=True)
@@ -77,18 +77,18 @@ def draw_b(fig, ss):
 
 
 DRAW = {"a": draw_a, "b": draw_b}
-SIZES = {"a": (13.0, 7.4), "b": (13.0, 4.0)}
+SIZES = {"a": (9.3, 6.0), "b": (9.3, 3.1)}
 
 
 def main():
     K.setup()
     plt.rcParams.update({"mathtext.fontset": "custom", "mathtext.it": "Arial:italic", "mathtext.rm": "Arial",
                          "mathtext.default": "regular"})
-    fig = plt.figure(figsize=(13.0, 11.6))
-    gs = fig.add_gridspec(2, 1, height_ratios=[7.4, 3.9], hspace=0.12, left=0.035, right=0.99, top=0.985, bottom=0.01)
+    fig = plt.figure(figsize=(9.3, 9.2))
+    gs = fig.add_gridspec(2, 1, height_ratios=[6.0, 3.0], hspace=0.05, left=0.035, right=0.99, top=0.985, bottom=0.01)
     K.draw_panel(fig, gs[0], "a", draw_a)
     K.draw_panel(fig, gs[1], "b", draw_b)
-    K.save(fig, OUT, STEM)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "figS13.py", "")

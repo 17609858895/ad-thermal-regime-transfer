@@ -31,7 +31,7 @@ sets = pd.read_csv(os.path.join(RES, "locked_v1_AGG", "per_sample_sets_alpha010.
 
 
 def _label(s):
-    return s.replace("Unpublished_np", "Unpublished").replace("_np", ", unpublished").replace("_", " ")
+    return s.replace("Unpublished_np", "Unpublished").replace("_np", ", unpub.").replace("_", " ")
 
 
 def _study_table():
@@ -47,7 +47,7 @@ def _study_table():
 
 def draw_a(fig, ss):
     t = _study_table()
-    g = ss.subgridspec(1, 2, width_ratios=[len(COLS) * 0.55, 1.5], wspace=0.24)
+    g = ss.subgridspec(1, 2, width_ratios=[2.05, 0.6], wspace=0.14)
     ax = fig.add_subplot(g[0])
     norm = TwoSlopeNorm(vmin=0.0, vcenter=0.9, vmax=1.0)
     im = ax.imshow(t[COLS].values, aspect="auto", cmap=COV_CMAP, norm=norm, interpolation="none")
@@ -66,7 +66,7 @@ def draw_a(fig, ss):
         ax.axhline(b - 0.5, color=K.INK, lw=1.2)
     ax.axvline(1.5, color="white", lw=3.0)
     ax.axvline(7.5, color="white", lw=3.0)
-    lab_w = max(len(_label(s)) for s in t.index) * 7.4 + 12        # study-label width in points
+    lab_w = max(len(_label(s)) for s in t.index) * 6.4 + 10        # study-label width in points
     br = offset_copy(ax.get_yaxis_transform(), fig=fig, x=-lab_w, units="points")
     for lo, hi, c in zip(bounds[:-1], bounds[1:], countries):
         y = (lo + hi - 1) / 2
@@ -79,10 +79,10 @@ def draw_a(fig, ss):
         if not lab:
             continue
         ax.plot([x0 - 0.35, x1 + 0.35], [1.012, 1.012], color=K.INK, lw=1.2, transform=tr, clip_on=False)
-        ax.text((x0 + x1) / 2, 1.022, lab, ha="center", va="bottom", transform=tr)
+        ax.text((x0 + x1) / 2 - (0.8 if lab == "Study" else 0), 1.022, lab, ha="center", va="bottom", transform=tr)
     ax.set_xlim(-0.5, len(COLS) - 0.5)
     ax.set_ylim(n - 0.5, -0.5)
-    cax = ax.inset_axes([0.0, -0.265, 1.0, 0.016])
+    cax = ax.inset_axes([0.0, -0.262, 1.0, 0.016])
     cb = fig.colorbar(im, cax=cax, orientation="horizontal")
     cb.set_ticks([0, 0.5, 0.9, 1.0])
     cb.set_ticklabels(["0", "0.5", "0.9", "1"])
@@ -103,7 +103,7 @@ def draw_a(fig, ss):
     K.style(a2)
     a2.spines["left"].set_visible(False)
     a2.tick_params(axis="y", left=False, labelleft=False)
-    a2.legend(loc="lower left", bbox_to_anchor=(-0.05, 1.0), borderaxespad=0.2, handlelength=1.0,
+    a2.legend(loc="lower right", bbox_to_anchor=(1.05, 1.018), borderaxespad=0.1, handlelength=1.0,
               handletextpad=0.4, labelspacing=0.25)
 
 
@@ -173,9 +173,9 @@ def draw_b(fig, ss):
     hs = [Line2D([], [], marker="o", ls="none", ms=9, mfc=K.ROLE[v], mec=K.edge(K.ROLE[v]), mew=1.3,
                  label={"INT": "Interval", "MIX2-H": "Two-regime, scaled", "SEL": "Selected per fold"}[v])
           for v in VARS]
-    hs += [Line2D([], [], marker="o", ls="none", ms=9, mfc="white", mec=K.INK, mew=1.3, label="Study-calibrated"),
-           Line2D([], [], marker="o", ls="none", ms=9, mfc=K.INK, mec=K.INK, mew=1.3, label="Country-calibrated")]
-    ax.legend(handles=hs, loc="lower left", bbox_to_anchor=(-0.75, 1.01), ncol=2, borderaxespad=0.2,
+    hs += [Line2D([], [], marker="o", ls="none", ms=9, mfc="white", mec=K.INK, mew=1.3, label="By study"),
+           Line2D([], [], marker="o", ls="none", ms=9, mfc=K.INK, mec=K.INK, mew=1.3, label="By country")]
+    ax.legend(handles=hs, loc="lower right", bbox_to_anchor=(1.0, 1.01), ncol=2, borderaxespad=0.1,
               handletextpad=0.3, columnspacing=1.0, labelspacing=0.3)
 
 
@@ -191,18 +191,18 @@ def draw_c(fig, ss):
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c}
-SIZES = {"a": (6.6, 11.0), "b": (6.0, 5.6), "c": (6.0, 5.0)}
+SIZES = {"a": (5.6, 12.2), "b": (4.0, 5.9), "c": (4.0, 5.0)}
 
 
 def main():
     K.setup()
-    fig = plt.figure(figsize=(13.0, 11.6))
-    gs = fig.add_gridspec(2, 12, height_ratios=[1.2, 1.0], hspace=0.13, wspace=0.6,
-                          left=0.03, right=0.99, top=0.985, bottom=0.01)
+    fig = plt.figure(figsize=(9.3, 11.2))
+    gs = fig.add_gridspec(2, 12, height_ratios=[1.17, 1.0], hspace=0.06, wspace=0.5,
+                          left=0.035, right=0.99, top=0.985, bottom=0.01)
     K.draw_panel(fig, gs[:, :7], "a", draw_a)
     K.draw_panel(fig, gs[0, 7:], "b", draw_b)
     K.draw_panel(fig, gs[1, 7:], "c", draw_c)
-    K.save(fig, OUT, STEM)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "figS8.py",

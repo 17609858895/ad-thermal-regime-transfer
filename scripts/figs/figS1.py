@@ -49,10 +49,10 @@ def analysis_sets():
     dmls = m[m["sample"].isin(dml["sample"])]
     unrep = m[m.temp_C.isna()]
     rows = [("All metagenomes", m, m.study.nunique()),
-            ("Numeric temperature", num, num.study.nunique()),
-            ("Screening of the regime", scr, scr.study.nunique()),
+            ("With temperature", num, num.study.nunique()),
+            ("Regime screening", scr, scr.study.nunique()),
             ("Adjusted effects", dmls, dmls.study.nunique()),
-            ("No numeric temperature", unrep, unrep.study.nunique())]
+            ("No temperature", unrep, unrep.study.nunique())]
     out = [(name, _counts(d), f"{s} studies") for name, d, s in rows]
     for reg, lab in [("V35", "MiDAS 5, V3–V5"), ("V4", "MiDAS 5, V4")]:
         e = EXT[EXT.region == reg].copy()
@@ -76,11 +76,11 @@ def draw_a(fig, ss):
             c = K.ROLE[r]
             ax.barh(yi, v, left=left, height=0.66, color=c, edgecolor=K.edge(c), lw=0.8, zorder=2)
             left += v
-        ax.text(left + 6, yi, f"{left}  ·  {note}", va="center", ha="left")
+        ax.text(left + 8, yi, f"{left} · {note}", va="center", ha="left")
     ax.axhline(y[-2] + 0.72, color=K.LIGHT, lw=1.4, zorder=0)
     ax.set_yticks(y)
     ax.set_yticklabels([r[0] for r in rows])
-    ax.set_xlim(0, 450)
+    ax.set_xlim(0, 560)
     ax.set_xticks([0, 100, 200, 300])
     ax.spines["bottom"].set_bounds(0, 300)
     ax.set_xlabel("Samples or digesters")
@@ -92,8 +92,8 @@ def draw_a(fig, ss):
               columnspacing=1.2, borderaxespad=0.1)
 
 
-VIEWROWS = [("ARC", "ARC", "Archaeal genera (CLR) and modules"), ("ARCRAW", "ARC", "Archaeal genera (%)"),
-            ("FUN", "FUN", "Bacterial functions"), ("DIV", "DIV", "Diversity indices"),
+VIEWROWS = [("ARC", "ARC", "Archaea (CLR)"), ("ARCRAW", "ARC", "Archaea (%)"),
+            ("FUN", "FUN", "Functions"), ("DIV", "DIV", "Diversity"),
             ("FAM", "FAM", "MAG families"), ("MAG", "MAG", "MAGs")]
 # locked feature sets: main (121), sensitivity (+395 MAGs) and the 16S-compatible set (12 genera, CLR and %)
 SETS = [("Main", {"ARC", "ARCRAW", "FUN", "DIV", "FAM"}), ("+MAGs", {"ARC", "ARCRAW", "FUN", "DIV", "FAM", "MAG"}),
@@ -101,7 +101,7 @@ SETS = [("Main", {"ARC", "ARCRAW", "FUN", "DIV", "FAM"}), ("+MAGs", {"ARC", "ARC
 
 
 def draw_b(fig, ss):
-    g = ss.subgridspec(1, 3, width_ratios=[1.0, 0.55, 0.50], wspace=0.22)
+    g = ss.subgridspec(1, 3, width_ratios=[1.0, 0.62, 0.82], wspace=0.24)
     ax = fig.add_subplot(g[0])
     ax2 = fig.add_subplot(g[1], sharey=ax)
     ax3 = fig.add_subplot(g[2], sharey=ax)
@@ -111,19 +111,19 @@ def draw_b(fig, ss):
         c = K.ROLE[role]
         ax.barh(yi, n, height=0.62, color=c, edgecolor=K.edge(c), lw=0.8, zorder=2,
                 alpha=0.55 if v == "ARCRAW" else 1.0)
-        ax.text(n * 1.12, yi, str(n), va="center", ha="left")
+        ax.text(n * 1.2, yi, str(n), va="center", ha="left")
         zf = ZERO[v]
         ax2.plot([0, zf], [yi, yi], color=K.edge(c), lw=1.2, zorder=2)
-        ax2.scatter(zf, yi, s=70, color=c, edgecolor=K.edge(c), lw=0.9, zorder=3)
+        ax2.scatter(zf, yi, s=70, color=c, edgecolor=K.edge(c), lw=0.9, zorder=3, clip_on=False)
         for j, (sname, members) in enumerate(SETS):
             if v in members:
                 ax3.scatter(j, yi, s=95, color=K.INK, zorder=3)
             else:
                 ax3.scatter(j, yi, s=95, facecolor="white", edgecolor=K.MUTED, lw=1.0, zorder=3)
     ax.set_xscale("log")
-    ax.set_xlim(3, 2000)
-    ax.set_xticks([10, 100, 1000])
-    ax.set_xticklabels(["10", "100", "1,000"])
+    ax.set_xlim(3, 3500)
+    ax.set_xticks([10, 100])
+    ax.set_xticklabels(["10", "100"])
     ax.minorticks_off()
     ax.set_yticks(y)
     ax.set_yticklabels([r[2] for r in VIEWROWS])
@@ -133,9 +133,9 @@ def draw_b(fig, ss):
     ax.spines["left"].set_visible(False)
     ax.tick_params(axis="y", length=0)
     ax2.set_xlim(-0.05, 1.0)
-    ax2.set_xticks([0, 0.5, 1.0])
-    ax2.set_xticklabels(["0", "0.5", "1"])
-    ax2.set_xlabel("Zero fraction")
+    ax2.set_xticks([0, 1.0])
+    ax2.set_xticklabels(["0", "1"])
+    ax2.set_xlabel("Zeros")
     K.style(ax2)
     ax2.spines["left"].set_visible(False)
     ax2.tick_params(axis="y", length=0, labelleft=False)
@@ -144,13 +144,14 @@ def draw_b(fig, ss):
     ax3.set_xticks([])
     for j, (sname, _) in enumerate(SETS):
         ax3.text(j, -0.75, sname, ha="center", va="top", rotation=90)
+    ax3.text(1, len(VIEWROWS) - 0.4, "In set", ha="center", va="bottom")
 
 
 def draw_c(fig, ss):
     ax = fig.add_subplot(ss)
     m = meta.copy()
-    # three large countries first; the rest interleaved (two-study / one-study) so staggered labels do not touch
-    corder = ["China", "Denmark", "Germany", "Brazil", "Luxembourg", "Canada", "Poland", "Italy", "Spain", "Japan",
+    # three large countries first; the others in an order that keeps the two staggered rows of labels apart
+    corder = ["China", "Denmark", "Germany", "Brazil", "Luxembourg", "Canada", "Italy", "Poland", "Japan", "Spain",
               "Sweden"]
     assert set(corder) == set(m.country.unique())
     st = (m.groupby("study").agg(country=("country", "first"), depth=("reads_R1", "median"))
@@ -168,8 +169,9 @@ def draw_c(fig, ss):
         xs = [xpos[s] for s in dd.index]
         ax.plot([min(xs) - 0.35, max(xs) + 0.35], [-0.06, -0.06], color=K.INK, lw=1.1,
                 transform=ax.get_xaxis_transform(), clip_on=False)
-        low = len(xs) < 3 and i % 2 == 0                # stagger labels of countries with few studies
-        ax.text(np.mean(xs), -0.21 if low else -0.09, cty, ha="center", va="top",
+        low = i > 2 and i % 2 == 0                      # stagger labels of countries with few studies
+        dx = {"Luxembourg": -0.9, "Italy": 0.2, "Japan": -0.4, "Sweden": 0.2}.get(cty, 0)   # keep neighbours apart
+        ax.text(np.mean(xs) + dx, -0.185 if low else -0.085, cty, ha="center", va="top",
                 transform=ax.get_xaxis_transform())
     ax.set_yscale("log")
     ax.set_ylim(0.4, 300)
@@ -186,18 +188,18 @@ def draw_c(fig, ss):
 
 
 DRAW = {"a": draw_a, "b": draw_b, "c": draw_c}
-SIZES = {"a": (6.6, 4.4), "b": (6.2, 4.4), "c": (13.0, 4.0)}
+SIZES = {"a": (5.4, 3.7), "b": (4.6, 3.7), "c": (9.3, 3.9)}
 
 
 def main():
     K.setup()
-    fig = plt.figure(figsize=(13.0, 9.6))
-    gs = fig.add_gridspec(2, 2, height_ratios=[4.4, 4.0], width_ratios=[1.0, 1.0], hspace=0.12, wspace=0.12,
+    fig = plt.figure(figsize=(9.3, 7.9))
+    gs = fig.add_gridspec(2, 2, height_ratios=[3.7, 3.9], width_ratios=[1.2, 1.0], hspace=0.09, wspace=0.09,
                           left=0.035, right=0.99, top=0.985, bottom=0.02)
     K.draw_panel(fig, gs[0, 0], "a", draw_a)
     K.draw_panel(fig, gs[0, 1], "b", draw_b)
     K.draw_panel(fig, gs[1, :], "c", draw_c)
-    K.save(fig, OUT, STEM)
+    K.save(fig, OUT, STEM, page=True)
     for k, fn in DRAW.items():
         K.standalone(OUT, STEM, k, SIZES[k], fn)
     K.write_sub_readme(OUT, STEM, list(DRAW), "figS1.py")
