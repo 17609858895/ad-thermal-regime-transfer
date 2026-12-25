@@ -63,7 +63,7 @@ def _points(ax, d, s_in, s_ring, step):
         sc = ax.scatter(x[m], y[m], s=s_in, c=d.p_thermo.values[m], cmap=K.DIV_CMAP, vmin=0, vmax=1,
                         edgecolor="none", zorder=5 + 2 * z)
     miss = d.AD.isin(MISSED).values
-    ax.scatter(x[miss], y[miss], s=s_ring * 2.3, marker="s", facecolor="none", edgecolor=K.INK, lw=1.3, zorder=12)
+    ax.scatter(x[miss], y[miss], s=s_ring * 2.3, marker="s", facecolor="none", edgecolor=K.MUTED, lw=0.8, zorder=12)
     return sc
 
 
@@ -107,7 +107,7 @@ def draw_a(fig, ss):
     cax.set_title("P(thermophilic)", fontsize=K.FONT, pad=5)
     hs = [Line2D([], [], marker="o", ls="none", ms=9, mfc="white", mec=K.ROLE[r], mew=1.8, label=r)
           for r in ["Mesophilic", "Thermophilic", "Not reported"]]
-    hs.append(Line2D([], [], marker="s", ls="none", ms=11, mfc="none", mec=K.INK, mew=1.3,
+    hs.append(Line2D([], [], marker="s", ls="none", ms=11, mfc="none", mec=K.MUTED, mew=0.8,
                      label="Missed"))
     ax.legend(handles=hs, loc="lower left", bbox_to_anchor=(0.0, 0.0), handletextpad=0.3, labelspacing=0.3,
               borderaxespad=0.2)

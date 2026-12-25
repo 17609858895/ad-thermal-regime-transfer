@@ -66,7 +66,8 @@ def _heat(fig, ss, cv, labels):
     for i in range(len(ROWS)):
         for j in range(len(VIEWS)):
             if np.isfinite(V[i, j]):
-                ax.text(j, i, (f"{V[i, j]:.1f}" if V[i, j] <= -10 else f"{V[i, j]:.2f}").replace("-", "−"), ha="center", va="center", fontsize=K.FONT)
+                ax.text(j, i, (f"{V[i, j]:.1f}" if V[i, j] <= -10 else f"{V[i, j]:.2f}").replace("-", "−"), ha="center", va="center", fontsize=K.DENSE,
+                        gid="dense")
     for j in range(1, len(VIEWS)):
         ax.axvline(j - 0.5, color="white", lw=1.0)
     for i in range(1, len(ROWS)):

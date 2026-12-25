@@ -185,7 +185,8 @@ def draw_c(fig, ss):
     im = ax.imshow(np.clip(S, -0.5, 0.8), cmap=cmap, norm=norm, aspect="auto", interpolation="nearest")
     for i in range(len(rows)):
         for j in range(len(VIEWS)):
-            ax.text(j, i, f"{V[i, j]:.2f}".replace("-", "−"), ha="center", va="center", fontsize=K.FONT)
+            ax.text(j, i, f"{V[i, j]:.2f}".replace("-", "−"), ha="center", va="center", fontsize=K.DENSE,
+                    gid="dense")
     for j in range(1, len(VIEWS)):
         ax.axvline(j - 0.5, color="white", lw=1.0)
     for i in range(1, len(rows)):

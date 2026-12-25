@@ -52,6 +52,7 @@ SEQ_ROSE = LinearSegmentedColormap.from_list("pal_rose", ["#FFFFFF", PAL[0]])
 SEQ_PURPLE = LinearSegmentedColormap.from_list("pal_purple", ["#FFFFFF", PAL[7]])
 THERMAL = LinearSegmentedColormap.from_list("pal_thermal", [PAL[3], PAL[1], PAL[6], PAL[0]])  # cold -> hot
 FONT = 13.0
+DENSE = 11.4          # 7 pt in the manuscript, for the numbers inside narrow heat-map cells (gid "dense")
 PAGE_IN = 9.34   # width of a figure in inches; at 146 mm in the manuscript 13 pt becomes 8 pt and 16.25 pt becomes 10 pt
 
 
@@ -116,7 +117,7 @@ def refine_layout(fig, min_font=FONT):
     fig.canvas.draw()
     for txt in fig.findobj(Text):
         if txt.get_text():
-            txt.set_fontsize(max(min_font, txt.get_fontsize()))
+            txt.set_fontsize(max(DENSE if txt.get_gid() == "dense" else min_font, txt.get_fontsize()))
             txt.set_fontweight("normal")
     records = getattr(fig, "_panel_records", [])
     for rec in records:
